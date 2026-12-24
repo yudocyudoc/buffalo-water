@@ -1,0 +1,11096 @@
+{
+ "pronto": {
+  "0": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "1": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 6
+  },
+  "2": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "2"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "3": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-3",
+    "flujo sin declarar": "3"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "8": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.27,
+   "fallas": {
+    "otro": [
+     1.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "9": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1/4",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "10": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3000",
+    "deriva del medidor": "3000"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "11": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "4": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-6",
+    "flujo sin declarar": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "5": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "6": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": true,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     2.0,
+     -3.0
+    ],
+    "deriva": [
+     2.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "7": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-60",
+    "deriva del medidor": "40"
+   },
+   "desde": 20.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.72,
+   "fallas": {
+    "otro": [
+     7.0,
+     -3.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "16": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-20",
+    "deriva del medidor": "-40",
+    "flujo sin declarar": "-20"
+   },
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "17": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "18": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "19": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "-1"
+   },
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.14,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "20": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-6",
+    "deriva del medidor": "9"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "21": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     null,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "22": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "23": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-20"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "24": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "25": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/4"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "deriva otro": [
+     null,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "26": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-6"
+   },
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "27": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-3/4"
+   },
+   "desde": 16.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.14,
+   "fallas": {
+    "otro": [
+     4.0,
+     -3.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "12": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 16.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-3/4"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.38,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "13": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-40",
+    "deriva del medidor": "-40"
+   },
+   "desde": 18.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.62,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     5.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "14": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "15": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3",
+    "flujo sin declarar": "0"
+   },
+   "desde": 8.0,
+   "hasta": 10.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "28": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "-1"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "29": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-1000",
+    "flujo sin declarar": "1000"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "30": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "31": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "32": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 12.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "33": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "34": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 16.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "0"
+   },
+   "desde": 0.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "35": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-3000"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -3.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "36": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "37": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 10.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "38": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.8,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "39": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "40": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1/2",
+    "flujo sin declarar": "0"
+   },
+   "desde": 0.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "41": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "42": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-2"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "43": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": false,
+   "bolsa": 20
+  },
+  "44": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "45": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-80",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "46": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "-2"
+   },
+   "desde": 14.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "47": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 19.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "fijo": [
+     null,
+     12.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "48": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "49": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "50": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.4,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "51": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "52": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "53": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "54": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "55": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "56": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3000",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva otro": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "57": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "58": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 12.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-1000",
+    "flujo sin declarar": "1000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "59": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-6",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-6"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "60": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-40"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "61": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 12.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "62": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "63": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "3/4"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "64": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3/4"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "65": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "66": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 19.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "-3"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "67": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "68": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/2",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/2"
+   },
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "69": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 0.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva": [
+     null,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "70": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "71": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "76": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "77": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-60",
+    "deriva del medidor": "20"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "78": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "79": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     2.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "72": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "2",
+    "flujo sin declarar": "-2"
+   },
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.39,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "73": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 19.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-20",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 1.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "entrada": [
+     3.0,
+     -2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "74": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "0"
+   },
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "75": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "84": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "85": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     11.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "86": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "-1"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "87": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     2.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "88": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "89": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "3"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "90": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-12",
+    "deriva del medidor": "-9"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "91": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "92": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "93": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.31,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "94": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 16.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "95": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1000"
+   },
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     null,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "96": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "97": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     8.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "98": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva otro": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "99": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 12.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "1/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "80": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 22.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 2.48,
+   "fallas": {
+    "otro": [
+     9.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "81": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1000",
+    "deriva del medidor": "3000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "82": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "83": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": true,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     1.0,
+     -2.0
+    ],
+    "deriva": [
+     1.0,
+     2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "100": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-9",
+    "deriva del medidor": "9"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "101": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2000",
+    "deriva del medidor": "1000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "102": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 19.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-9",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     null,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "103": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "104": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "105": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "106": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/2",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/2"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "107": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "3"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "112": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1/4",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "1/4"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.19,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "113": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     5.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "114": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "115": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-40",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     null,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "116": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": true,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     10.0,
+     -3.0
+    ],
+    "deriva": [
+     10.0,
+     3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "117": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "-6",
+    "flujo sin declarar": "-3"
+   },
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "118": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "119": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "20",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 12.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "108": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 12.0,
+   "oculto": false,
+   "segundos": 0.74,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "entrada": [
+     1.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "109": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "110": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/2",
+    "deriva del medidor": "-1/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.14,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "111": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "0"
+   },
+   "desde": 20.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     8.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "120": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "121": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "122": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.21,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "123": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "2"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "128": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-3",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "129": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "130": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "131": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 6
+  },
+  "132": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "133": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-3/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "134": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 20.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.17,
+   "fallas": {
+    "otro": [
+     4.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "135": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-20",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "124": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 24.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.57,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "entrada": [
+     8.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "125": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3/2",
+    "deriva del medidor": "-6"
+   },
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "entrada": [
+     3.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "126": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva otro": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "127": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "1"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "136": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "137": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "138": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-9",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-9"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "139": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "140": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "141": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 8.0,
+   "hasta": 10.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "142": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3000",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-3000"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "143": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "9"
+   },
+   "desde": 14.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.14,
+   "fallas": {
+    "deriva": [
+     5.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "144": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "145": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "1/4"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "146": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-3"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "147": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1000",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "148": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": false,
+   "bolsa": 20
+  },
+  "149": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-4",
+    "deriva del medidor": "1"
+   },
+   "desde": 8.0,
+   "hasta": 10.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "150": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 6
+  },
+  "151": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "152": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "153": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3/4"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     null,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "154": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "155": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "160": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 18.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.17,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "161": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "entrada": [
+     2.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "162": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "-1"
+   },
+   "desde": 12.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "163": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2000",
+    "deriva del medidor": "2000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.19,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "156": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/2"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.35,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "157": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-4000",
+    "deriva del medidor": "1000"
+   },
+   "desde": 26.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.43,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     12.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "158": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-15",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "159": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1/4",
+    "deriva del medidor": "-3/4",
+    "flujo sin declarar": "1/4"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "164": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "2",
+    "flujo sin declarar": "-2"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "165": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "0"
+   },
+   "desde": 8.0,
+   "hasta": 10.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "166": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "9"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "167": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-9",
+    "flujo sin declarar": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "172": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "173": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.8,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "174": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-1"
+   },
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "175": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "168": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 19.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "169": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 19.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "20",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "170": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "20",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "171": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "176": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "177": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-3",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "178": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "179": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "180": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 10.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "181": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "182": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.2,
+   "fallas": {
+    "otro": [
+     9.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     9.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "183": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "184": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     null,
+     3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "185": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": false,
+   "bolsa": 6
+  },
+  "186": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "187": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "40",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "188": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-9",
+    "deriva del medidor": "9",
+    "flujo sin declarar": "-9"
+   },
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "189": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1/2"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "190": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "191": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "192": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-40",
+    "deriva del medidor": "20"
+   },
+   "desde": 16.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.7,
+   "fallas": {
+    "otro": [
+     3.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "193": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "194": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "195": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "196": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "197": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "198": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/2",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-3/2"
+   },
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     3.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "199": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-20"
+   },
+   "desde": 24.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.69,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "entrada": [
+     10.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  }
+ },
+ "tarde": {
+  "0": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "1": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 6
+  },
+  "2": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "2"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "3": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-3",
+    "flujo sin declarar": "3"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "4": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-6",
+    "flujo sin declarar": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "5": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "6": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2250",
+    "deriva del medidor": "2250"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     2.0,
+     -3.0
+    ],
+    "deriva": [
+     2.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "7": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     7.0,
+     -3.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "12": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-3/4"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.4,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "13": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     5.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "14": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "15": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "8": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.69,
+   "fallas": {
+    "otro": [
+     1.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "9": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1/4",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "10": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3000",
+    "deriva del medidor": "3000"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "11": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "20": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-6",
+    "deriva del medidor": "9"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "21": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     null,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "22": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "23": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-20"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "16": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-20",
+    "deriva del medidor": "-40"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "17": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "18": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "19": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "-1"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "28": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "-1"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "29": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-1000",
+    "flujo sin declarar": "1000"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "30": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "31": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "24": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "25": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/4"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "deriva otro": [
+     null,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "26": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-6"
+   },
+   "desde": 12.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "27": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     4.0,
+     -3.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "36": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "37": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "38": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.8,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "39": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.4,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "32": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "33": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "34": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 16.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "0"
+   },
+   "desde": 0.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "35": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-3000"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -3.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "44": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "45": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-80",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "46": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.8,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "47": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "fijo": [
+     null,
+     12.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "40": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1/2",
+    "flujo sin declarar": "0"
+   },
+   "desde": 0.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "41": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "42": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-2"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "43": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": false,
+   "bolsa": 20
+  },
+  "48": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "49": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "50": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.4,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "51": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "52": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "53": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "54": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "55": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "56": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3000",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva otro": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "57": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "58": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "-1000",
+    "flujo sin declarar": "1000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "59": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-6",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-6"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "60": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-40"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "61": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "62": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "63": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "3/4"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "68": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/2",
+    "deriva del medidor": "1/2"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "69": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 0.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     null,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "70": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "71": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "64": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3/4"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "65": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "66": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "-3"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "67": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "76": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "77": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-60",
+    "deriva del medidor": "20"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "78": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "79": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "otro": [
+     2.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "72": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "2",
+    "flujo sin declarar": "-2"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.42,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "73": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 12.0,
+   "oculto": false,
+   "segundos": 0.22,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "entrada": [
+     3.0,
+     -2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "74": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1000",
+    "deriva del medidor": "0"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "75": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "84": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "85": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     11.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "86": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "-1"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "87": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     2.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "88": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "89": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "3"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "90": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-12",
+    "deriva del medidor": "-9"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "91": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.14,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "92": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "93": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.24,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "94": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "95": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1000"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     null,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "96": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "97": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     8.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "98": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "99": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "1/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.16,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "100": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-9",
+    "deriva del medidor": "9"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "101": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2000",
+    "deriva del medidor": "1000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "102": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 19.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-9",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.18,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     null,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "103": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "104": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "105": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "106": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/2",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/2"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "107": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "3"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "108": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 12.0,
+   "oculto": false,
+   "segundos": 0.19,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "entrada": [
+     1.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "109": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "110": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/2",
+    "deriva del medidor": "-1/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.2,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "111": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 20.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     8.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "80": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 10.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 22.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 2.49,
+   "fallas": {
+    "otro": [
+     9.0,
+     -2.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "81": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 12.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1000",
+    "deriva del medidor": "3000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.17,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "82": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "83": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-13/28",
+    "deriva del medidor": "13/28",
+    "flujo sin declarar": "-13/28"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.17,
+   "fallas": {
+    "otro": [
+     1.0,
+     -2.0
+    ],
+    "deriva": [
+     1.0,
+     2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "116": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1125",
+    "deriva del medidor": "1125"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     10.0,
+     -3.0
+    ],
+    "deriva": [
+     10.0,
+     3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "117": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3",
+    "deriva del medidor": "-6"
+   },
+   "desde": 12.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "118": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "119": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "20",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "112": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 12.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1/4",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "1/4"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.23,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "113": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     5.0,
+     -1.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "114": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "115": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-40",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     null,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "120": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "121": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "122": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.22,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "123": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "2"
+   },
+   "desde": 14.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     null,
+     2.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "128": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-3"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "129": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "130": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "131": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 6
+  },
+  "132": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "133": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-3/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "134": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 20.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.19,
+   "fallas": {
+    "otro": [
+     4.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "135": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-20",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "124": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 2.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 24.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.59,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "entrada": [
+     8.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "125": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.8,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "entrada": [
+     3.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "126": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva otro": [
+     null,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "127": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "1"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.18,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "136": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "137": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva otro": [
+     0.0,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "138": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-9",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-9"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.17,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "139": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "140": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "141": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2000"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "142": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3000",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "-3000"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.17,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "143": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     5.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "144": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "deriva": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "145": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-3/4",
+    "deriva del medidor": "1/4"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "146": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-3"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "147": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1000",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "entrada": [
+     0.0,
+     -1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "148": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": false,
+   "bolsa": 20
+  },
+  "149": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-4",
+    "deriva del medidor": "1"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "150": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 6
+  },
+  "151": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "152": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.08,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "153": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3/4"
+   },
+   "desde": 10.0,
+   "hasta": 18.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     null,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "154": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "155": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "160": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 16.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.2,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "161": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 14.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "entrada": [
+     2.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "162": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "-1"
+   },
+   "desde": 12.0,
+   "hasta": 22.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     12.0
+    ],
+    "fijo otro": [
+     null,
+     -7.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "163": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "2000",
+    "deriva del medidor": "2000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.23,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "164": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 9.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-2",
+    "deriva del medidor": "2",
+    "flujo sin declarar": "-2"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "165": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1",
+    "deriva del medidor": "0",
+    "flujo sin declarar": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.07,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "166": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "9"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.11,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "167": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 13.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-9",
+    "flujo sin declarar": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "156": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1/4",
+    "deriva del medidor": "1/2",
+    "flujo sin declarar": "-1/2"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.38,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     2.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "157": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 26.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.7,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     12.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "158": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-15",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "entrada": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "159": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 12.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "1/4",
+    "deriva del medidor": "-3/4",
+    "flujo sin declarar": "1/4"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "172": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "173": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.8,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 6
+  },
+  "174": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 9.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-1",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 30.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     -9.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "175": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1/4",
+    "flujo sin declarar": "0"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "168": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.2,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-1",
+    "flujo sin declarar": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "169": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 17.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "20",
+    "flujo sin declarar": "0"
+   },
+   "desde": 18.0,
+   "hasta": 34.0,
+   "oculto": false,
+   "segundos": 0.14,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ],
+    "fijo": [
+     null,
+     -4.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "170": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "20",
+    "deriva del medidor": "0"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.09,
+   "fallas": {
+    "entrada": [
+     0.0,
+     1.0
+    ],
+    "deriva otro": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "171": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ],
+    "deriva otro": [
+     null,
+     1.0
+    ],
+    "fijo otro": [
+     null,
+     6.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "176": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "177": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "3",
+    "deriva del medidor": "-3",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "178": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "-2"
+   },
+   "desde": 16.0,
+   "hasta": 32.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "179": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "180": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "otro": [
+     0.0,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "181": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 20
+  },
+  "182": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.4,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.21,
+   "fallas": {
+    "otro": [
+     9.0,
+     -1.0
+    ],
+    "entrada": [
+     0.0,
+     -2.0
+    ],
+    "deriva": [
+     9.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "183": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 0,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.01,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     -1.0
+    ],
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "184": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 7.6,
+   "acciones": 0,
+   "afirma": {},
+   "desde": 0.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ],
+    "deriva": [
+     null,
+     3.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 10
+  },
+  "185": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": false,
+   "bolsa": 6
+  },
+  "186": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 8.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "ajuste": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": false,
+   "bolsa": 15
+  },
+  "187": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 15.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "40",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "188": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 14.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "-9",
+    "deriva del medidor": "9",
+    "flujo sin declarar": "-9"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     0.0,
+     -3.0
+    ],
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "189": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1/2"
+   },
+   "desde": 12.0,
+   "hasta": 24.0,
+   "oculto": false,
+   "segundos": 0.05,
+   "fallas": {
+    "deriva": [
+     0.0,
+     2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "190": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "1"
+   },
+   "desde": 10.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.04,
+   "fallas": {
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "191": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.06,
+   "fallas": {
+    "deriva": [
+     0.0,
+     -1.0
+    ],
+    "fijo": [
+     null,
+     5.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 6
+  },
+  "192": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 14.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.13,
+   "fallas": {
+    "otro": [
+     3.0,
+     -2.0
+    ],
+    "deriva": [
+     0.0,
+     1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 10
+  },
+  "193": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "acierta"
+   },
+   "gasto": 11.0,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "3000",
+    "flujo sin declarar": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.1,
+   "fallas": {
+    "deriva": [
+     0.0,
+     3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "194": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {
+    "deriva otro": [
+     null,
+     -2.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 20
+  },
+  "195": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 6.8,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 14.0,
+   "hasta": 28.0,
+   "oculto": false,
+   "segundos": 0.03,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 15
+  },
+  "196": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 10
+  },
+  "197": {
+   "juicio": {
+    "cambio del agua": "acierta",
+    "deriva del medidor": "acierta",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 5.6,
+   "acciones": 1,
+   "afirma": {
+    "cambio del agua": "0",
+    "deriva del medidor": "0"
+   },
+   "desde": 8.0,
+   "hasta": 16.0,
+   "oculto": false,
+   "segundos": 0.02,
+   "fallas": {},
+   "calibra": true,
+   "bolsa": 20
+  },
+  "198": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.8,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 18.0,
+   "hasta": 20.0,
+   "oculto": false,
+   "segundos": 0.12,
+   "fallas": {
+    "otro": [
+     3.0,
+     -3.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  },
+  "199": {
+   "juicio": {
+    "cambio del agua": "no afirma",
+    "deriva del medidor": "no afirma",
+    "flujo sin declarar": "no afirma"
+   },
+   "gasto": 4.0,
+   "acciones": 1,
+   "afirma": {},
+   "desde": 24.0,
+   "hasta": 26.0,
+   "oculto": false,
+   "segundos": 0.15,
+   "fallas": {
+    "otro": [
+     0.0,
+     1.0
+    ],
+    "entrada": [
+     10.0,
+     -1.0
+    ],
+    "deriva": [
+     0.0,
+     -1.0
+    ]
+   },
+   "calibra": true,
+   "bolsa": 15
+  }
+ }
+}

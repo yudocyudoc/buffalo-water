@@ -1,0 +1,7 @@
+ocultos [('6', {'otro': [2.0, -3.0], 'deriva': [2.0, 3.0]}), ('83', {'otro': [1.0, -2.0], 'deriva': [1.0, 2.0], 'fijo': [None, 12.0]}), ('116', {'otro': [10.0, -3.0], 'deriva': [10.0, 3.0], 'fijo': [None, -9.0]})]
+sin afirmar agua pudiendo calibrar [('8', 10, {'otro': [1.0, 1.0], 'deriva': [0.0, -2.0]}, False), ('5', 6, {'entrada': [0.0, -1.0], 'fijo': [None, -4.0]}, False), ('6', 6, {'otro': [2.0, -3.0], 'deriva': [2.0, 3.0]}, True), ('61', 6, {'deriva': [None, 2.0]}, False), ('79', 15, {'otro': [2.0, -1.0], 'fijo': [None, -9.0]}, False), ('83', 15, {'otro': [1.0, -2.0], 'deriva': [1.0, 2.0], 'fijo': [None, 12.0]}, True), ('113', 15, {'otro': [5.0, -1.0], 'deriva': [None, 2.0]}, False), ('116', 10, {'otro': [10.0, -3.0], 'deriva': [10.0, 3.0], 'fijo': [None, -9.0]}, True), ('108', 10, {'otro': [0.0, -2.0], 'entrada': [1.0, -2.0]}, False), ('191', 6, {'deriva': [0.0, -1.0], 'fijo': [None, 5.0]}, False)]
+afirmaciones alteradas detectadas 49 de 49
+con patrón defectuoso Counter({'FALSO': 161, 'no afirma': 3})
+sigue igual en el horizonte siguiente Counter({True: 152, False: 2})
+pronto Counter({'verdad entre las más simples': 145, 'NO está': 16, 'oculto': 3})
+tarde Counter({'verdad entre las más simples': 141, 'NO está': 23})

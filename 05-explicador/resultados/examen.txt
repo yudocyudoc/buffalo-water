@@ -1,0 +1,29 @@
+          pregunta                acierta  no afirma  FALSO
+anterior  cambio del agua             191         94     15
+anterior  deriva del medidor          191         94     15
+anterior  flujo sin declarar          195         75     30
+          mundos 300, con algo falso 37, sin terminar 0 {}, gasto medio 6.69, segundos 0.78
+pronto    cambio del agua             235         65      0
+pronto    deriva del medidor          235         65      0
+pronto    flujo sin declarar           63        237      0
+          mundos 300, con algo falso 0, sin terminar 0 {}, gasto medio 8.78, segundos 0.12
+tarde     cambio del agua             208         92      0
+tarde     deriva del medidor          208         92      0
+tarde     flujo sin declarar           55        245      0
+          mundos 300, con algo falso 0, sin terminar 0 {}, gasto medio 6.70, segundos 0.06
+
+Solo donde se puede calibrar:
+          pregunta                acierta  no afirma  FALSO
+anterior  cambio del agua             164         79     10
+anterior  deriva del medidor          164         79     10
+anterior  flujo sin declarar          160         66     27
+          mundos 253, con algo falso 29, sin terminar 0 {}, gasto medio 6.97, segundos 0.86
+pronto    cambio del agua             235         18      0
+pronto    deriva del medidor          235         18      0
+pronto    flujo sin declarar           63        190      0
+          mundos 253, con algo falso 0, sin terminar 0 {}, gasto medio 9.44, segundos 0.13
+tarde     cambio del agua             208         45      0
+tarde     deriva del medidor          208         45      0
+tarde     flujo sin declarar           55        198      0
+          mundos 253, con algo falso 0, sin terminar 0 {}, gasto medio 6.98, segundos 0.07
+listo

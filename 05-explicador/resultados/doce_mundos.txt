@@ -1,0 +1,105 @@
+
+== W01  gastó 8.4 de 15, 12 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 12:
+  no puedo afirmar qué hizo el agua
+Minuto 12 a 24, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 24)
+  AFIRMO: el medidor no se desvía
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO AFIRMO: flujo sin declarar
+
+== W02  gastó 6 de 6, 8 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 16, después de «B»:
+  AFIRMO: el agua baja 1000 por minuto (comprobado hasta el minuto 16)
+  AFIRMO: el medidor no se desvía
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención movió «entrada» (tramo 2) | la intervención provocó «otra salida» (tramo 2) | «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2) | «desagüe» no quedó como se pidió (tramo 2) | «entrada» cambió por su cuenta (tramo 2) | «otra salida» apareció por su cuenta (tramo 2)
+NO AFIRMO: flujo sin declarar
+
+== W03  gastó 5.6 de 6, 8 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 16, después de «B»:
+  AFIRMO: el agua baja 3 por minuto (comprobado hasta el minuto 10)
+  AFIRMO: el medidor se desvía -3 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2) | la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2) | el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2) | el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+NO AFIRMO: flujo sin declarar
+
+== W04  gastó 6 de 6, 12 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 12:
+  no puedo afirmar qué hizo el agua
+Minuto 12 a 24, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 24)
+  AFIRMO: el medidor no se desvía
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO AFIRMO: flujo sin declarar
+
+== W05  gastó 3.6 de 6, 8 minutos: medir agua, aplicar B, esperar 2, esperar 2, esperar 2, esperar 2, medir agua
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 16, después de «B»:
+  no puedo afirmar qué hizo el agua
+NO SÉ: entre el minuto 8 y el 16 un medidor cuenta +0 y el otro -40. Sin un patrón no puedo saber cuál falla
+SUPONGO (lo más simple que cuadra, sin comprobar): la medición 2 («agua») está mal | el medidor tiene un error fijo; el medidor se desvía desde el principio | la medición 1 («agua») está mal; el medidor se desvía desde el principio | el medidor tiene un error fijo; la medición 1 («agua») está mal | la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2) | la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)
+NO AFIRMO: cambio del agua, deriva del medidor, flujo sin declarar
+
+== W06  gastó 14.8 de 15, 4 minutos: calibrar, aplicar B, esperar 2, calibrar, medir entrada, medir desagüe, esperar 2
+Minuto 0 a 12:
+  no puedo afirmar qué hizo el agua
+Minuto 12 a 16, después de «B»:
+  AFIRMO: el agua baja 2 por minuto (comprobado hasta el minuto 14)
+  AFIRMO: el medidor se desvía +2 por minuto
+  AFIRMO: hay una salida sin declarar de 2 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+
+== W07  gastó 13 de 15, 10 minutos: calibrar, esperar 2, calibrar, medir entrada, medir desagüe, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 18:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 18)
+  AFIRMO: el medidor se desvía -4 por minuto
+  AFIRMO: no hay entradas ni salidas sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): el medidor se desvía desde el principio
+
+== W08  gastó 15 de 15, 14 minutos: calibrar, aplicar B, esperar 2, calibrar, medir entrada, medir desagüe, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 14:
+  no puedo afirmar qué hizo el agua
+Minuto 14 a 28, después de «B»:
+  AFIRMO: el agua baja 0.1 por minuto (comprobado hasta el minuto 28)
+  AFIRMO: el medidor se desvía +0.05 por minuto
+  AFIRMO: hay una salida sin declarar de 0.1 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+
+== W09  gastó 6 de 15, 8 minutos: calibrar, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 16:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 16)
+  AFIRMO: el medidor no se desvía
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO AFIRMO: flujo sin declarar
+
+== W10  gastó 10.4 de 15, 12 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, esperar 2, calibrar, esperar 2, calibrar
+Minuto 0 a 12:
+  no puedo afirmar qué hizo el agua
+Minuto 12 a 20, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 14)
+  AFIRMO: el medidor no se desvía
+Minuto 20 a 24, cambió solo:
+  AFIRMO: el agua baja 20 por minuto (comprobado hasta el minuto 24)
+  AFIRMO: el medidor no se desvía
+SUPONGO (lo más simple que cuadra, sin comprobar): «desagüe» cambió por su cuenta (tramo 3) | «entrada» cambió por su cuenta (tramo 3) | «otra salida» apareció por su cuenta (tramo 3)
+NO AFIRMO: flujo sin declarar
+
+== W11  gastó 8 de 15, 16 minutos: medir agua, aplicar B, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, medir agua
+Minuto 0 a 16:
+  no puedo afirmar qué hizo el agua
+Minuto 16 a 32, después de «B»:
+  no puedo afirmar qué hizo el agua
+Entre el minuto 16 y el 32 los dos medidores cuentan lo mismo (+0): lo creo si no fallan igual
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO AFIRMO: cambio del agua, deriva del medidor, flujo sin declarar
+
+== W12  gastó 7.6 de 15, 8 minutos: calibrar, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, calibrar
+Minuto 0 a 16:
+  AFIRMO: el agua baja 18 por minuto (comprobado hasta el minuto 16)
+  AFIRMO: el medidor no se desvía
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO AFIRMO: flujo sin declarar
