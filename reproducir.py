@@ -43,11 +43,13 @@ def texto(orden, guardado, donde="."):
     return lambda t: ejecutar(t, orden, donde).split() == (RAIZ / guardado).read_text(encoding="utf-8").split()
 
 
-def datos(orden, sale, guardado, donde=".", partes=None):
+def datos(orden, sale, guardado, donde=".", partes=None, con_limite=False):
     def comparar(t):
         (t / donde / sale).unlink(missing_ok=True)                    # que no se compare una copia vieja
         ejecutar(t, orden, donde); leer = lambda p: sin_tiempos(json.loads(Path(p).read_text(encoding="utf-8")))
-        a, b = leer(t / donde / sale), leer(RAIZ / guardado); return all(a[k] == b[k] for k in partes) if partes else a == b
+        a, b = leer(t / donde / sale), leer(RAIZ / guardado)
+        if con_limite: partes_ = [k for k in b if "error" not in a[k] and "error" not in b[k]]; return set(a) == set(b) and all(a[k] == b[k] for k in partes_)      # las que topan con el límite dependen de la máquina
+        return all(a[k] == b[k] for k in partes) if partes else a == b
     return comparar
 
 
@@ -62,7 +64,7 @@ def pruebas_del_nucleo(t):
 P, S = "Buffalo-E1-v0.2.1", f"{E2}/paquete/salidas"
 PRUEBAS = [     # etapa, qué se comprueba, ¿rápida?, cómo
     ("nucleo", "las pruebas del núcleo", False, pruebas_del_nucleo),
-    ("01", "la sonda: ocho mundos, cuatro modos", False, datos(["investigar_solo.py", "sonda.json"], "sonda.json", f"01-sonda/{R}/resultados_sonda.json")),
+    ("01", "la sonda: ocho mundos, cuatro modos", False, datos(["investigar_solo.py", "sonda.json"], "sonda.json", f"01-sonda/{R}/resultados_sonda.json", con_limite=True)),
     ("02", "los mundos gemelos no se distinguen en 37,448 secuencias", True, texto(["gemelos.py"], f"{S}/gemelos.txt", P)),
     ("02", "la pérdida por nivel y por tiempo sí se distinguen", True, texto(["mecanismos.py"], f"{S}/mecanismos.txt", P)),
     ("02", "las tablas de los mundos conocidos", True, lambda t: all(texto(["comparar.py", f"salidas/conocidos_{b}.json"], f"{S}/tabla_{b}.txt", P)(t) for b in (15, 6))),

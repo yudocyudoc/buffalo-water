@@ -12,6 +12,8 @@ Hasta aquí Buffalo respondía casos con guion. Un bucle externo le preguntó qu
 
 **Resultado:** Buffalo cierra en falso. Solo considera los resultados que predicen sus propias explicaciones. Medirlo todo no lo arregló en M5: culpó a la medición buena.
 
+**Límite de cálculo.** Dos de las 32 investigaciones (explicar M3) no terminaron en 240 segundos. Al repetirlas después sí terminaron, casi en el límite, sin llegar a una sola explicación: "indistinguibilidad". Se conserva el resultado original; `reproducir.py` no compara esas dos si alguna corrida topa con el límite.
+
 **De aquí salieron:**
 
 - `revision_como_se_investiga.md`: qué dice la literatura. `heuristicas_kekada.md`: qué aporta KEKADA.
