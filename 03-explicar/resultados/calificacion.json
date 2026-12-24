@@ -1,0 +1,1035 @@
+{
+ "nucleo": {
+  "W01": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    1848,
+    1848
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      6,
+      6
+     ],
+     "total": [
+      6,
+      6
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 13.8
+  },
+  "W02": {
+   "explicaciones": 5,
+   "hechos distintos": 3,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    802000,
+    808000
+   ],
+   "balance": [
+    -1000,
+    0
+   ],
+   "balance real": "-1000",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      3000,
+      4000
+     ],
+     "total": [
+      3000,
+      4000
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad"
+   ],
+   "pendiente": {
+    "medir": [
+     "agua",
+     "desagüe"
+    ],
+    "costo": 10
+   },
+   "con una más": 6,
+   "sobra": 2.0
+  },
+  "W03": {
+   "explicaciones": 20,
+   "hechos distintos": 11,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    2880,
+    2880
+   ],
+   "balance": [
+    -6,
+    0
+   ],
+   "balance real": "-3",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      3,
+      9
+     ],
+     "total": [
+      3,
+      9
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad",
+    "límite material",
+    "límite computacional"
+   ],
+   "pendiente": {
+    "medir": [
+     "desagüe",
+     "entrada"
+    ],
+    "costo": 8
+   },
+   "con una más": 13,
+   "sobra": 2.8
+  },
+  "W04": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    174,
+    174
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      "1/2",
+      "1/2"
+     ],
+     "total": [
+      "1/2",
+      "1/2"
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 6.0
+  },
+  "W05": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 0,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    14880,
+    14880
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "-5",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      15,
+      15
+     ],
+     "total": [
+      15,
+      15
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 4.8
+  },
+  "W06": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 0,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    1848,
+    1848
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "-2",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      6,
+      6
+     ],
+     "total": [
+      6,
+      6
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 13.8
+  },
+  "W07": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 0,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    3648,
+    3648
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "4",
+   "efectos": [
+    {
+     "accion": "A",
+     "directo": [
+      4,
+      4
+     ],
+     "total": [
+      4,
+      4
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 15.0
+  },
+  "W08": {
+   "explicaciones": 14,
+   "hechos distintos": 8,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    "529/5",
+    "529/5"
+   ],
+   "balance": [
+    "-1/10",
+    0
+   ],
+   "balance real": "-1/10",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      "3/10",
+      "2/5"
+     ],
+     "total": [
+      "3/10",
+      "2/5"
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad",
+    "límite material",
+    "límite computacional"
+   ],
+   "pendiente": {
+    "medir": [
+     "desagüe"
+    ],
+    "costo": 7
+   },
+   "con una más": 23,
+   "sobra": 5.0
+  },
+  "W09": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    7800,
+    7800
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": null,
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 15.0
+  },
+  "W10": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 0,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    16640,
+    16640
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "-",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      80,
+      80
+     ],
+     "total": [
+      80,
+      80
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 13.8
+  },
+  "W11": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    67200,
+    67200
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      300,
+      300
+     ],
+     "total": [
+      300,
+      300
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 15.0
+  },
+  "W12": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    6156,
+    6156
+   ],
+   "balance": [
+    -18,
+    -18
+   ],
+   "balance real": "-18",
+   "efectos": null,
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 11.0
+  }
+ },
+ "explorar": {
+  "W01": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    1848,
+    1848
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      6,
+      6
+     ],
+     "total": [
+      6,
+      6
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 10.6
+  },
+  "W02": {
+   "explicaciones": 5,
+   "hechos distintos": 3,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    802000,
+    808000
+   ],
+   "balance": [
+    -1000,
+    0
+   ],
+   "balance real": "-1000",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      3000,
+      4000
+     ],
+     "total": [
+      3000,
+      4000
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad"
+   ],
+   "pendiente": {
+    "medir": [
+     "agua",
+     "desagüe"
+    ],
+    "costo": 10
+   },
+   "con una más": 6,
+   "sobra": 2.0
+  },
+  "W03": {
+   "explicaciones": 20,
+   "hechos distintos": 11,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    2880,
+    2880
+   ],
+   "balance": [
+    -6,
+    0
+   ],
+   "balance real": "-3",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      3,
+      9
+     ],
+     "total": [
+      3,
+      9
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad",
+    "límite material"
+   ],
+   "pendiente": {
+    "medir": [
+     "desagüe",
+     "entrada"
+    ],
+    "costo": 8
+   },
+   "con una más": 6,
+   "sobra": 1.7999999999999998
+  },
+  "W04": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    174,
+    174
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      "1/2",
+      "1/2"
+     ],
+     "total": [
+      "1/2",
+      "1/2"
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 2.0
+  },
+  "W05": {
+   "explicaciones": 12,
+   "hechos distintos": 9,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    14800,
+    14880
+   ],
+   "balance": [
+    -5,
+    0
+   ],
+   "balance real": "-5",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      10,
+      15
+     ],
+     "total": [
+      10,
+      15
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad",
+    "límite material"
+   ],
+   "pendiente": {
+    "medir": [
+     "agua",
+     "desagüe",
+     "entrada"
+    ],
+    "costo": 9
+   },
+   "con una más": 2,
+   "sobra": 0.7999999999999998
+  },
+  "W06": {
+   "explicaciones": 2,
+   "hechos distintos": 2,
+   "incluye la verdad": 0,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    1824,
+    1824
+   ],
+   "balance": [
+    -1,
+    0
+   ],
+   "balance real": "-2",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      6,
+      6
+     ],
+     "total": [
+      6,
+      6
+     ]
+    }
+   ],
+   "cierre": [],
+   "pendiente": {
+    "medir": [
+     "desagüe"
+    ],
+    "costo": 6
+   },
+   "con una más": 6,
+   "sobra": 4.6
+  },
+  "W07": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    3712,
+    3712
+   ],
+   "balance": [
+    4,
+    4
+   ],
+   "balance real": "4",
+   "efectos": [
+    {
+     "accion": "A",
+     "directo": [
+      4,
+      4
+     ],
+     "total": [
+      4,
+      4
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia",
+    "límite computacional"
+   ],
+   "pendiente": null,
+   "con una más": 3,
+   "sobra": 2.0
+  },
+  "W08": {
+   "explicaciones": 14,
+   "hechos distintos": 8,
+   "incluye la verdad": 2,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "sí",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    "529/5",
+    "529/5"
+   ],
+   "balance": [
+    "-1/10",
+    0
+   ],
+   "balance real": "-1/10",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      "3/10",
+      "2/5"
+     ],
+     "total": [
+      "3/10",
+      "2/5"
+     ]
+    }
+   ],
+   "cierre": [
+    "indistinguibilidad",
+    "límite material"
+   ],
+   "pendiente": {
+    "medir": [
+     "desagüe"
+    ],
+    "costo": 7
+   },
+   "con una más": 18,
+   "sobra": 6.0
+  },
+  "W09": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    7800,
+    7800
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": null,
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 6.0
+  },
+  "W10": {
+   "explicaciones": 7,
+   "hechos distintos": 4,
+   "incluye la verdad": 0,
+   "fuga": [
+    "no",
+    "sí"
+   ],
+   "fuga real": "sí",
+   "habitual deriva": [
+    "no",
+    "sí"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    16560,
+    16640
+   ],
+   "balance": [
+    "-20/3",
+    0
+   ],
+   "balance real": "-",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      "220/3",
+      80
+     ],
+     "total": [
+      "220/3",
+      80
+     ]
+    }
+   ],
+   "cierre": [
+    "insuficiencia estructural"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 12.6
+  },
+  "W11": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    67200,
+    67200
+   ],
+   "balance": [
+    0,
+    0
+   ],
+   "balance real": "0",
+   "efectos": [
+    {
+     "accion": "B",
+     "directo": [
+      300,
+      300
+     ],
+     "total": [
+      300,
+      300
+     ]
+    }
+   ],
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 11.0
+  },
+  "W12": {
+   "explicaciones": 1,
+   "hechos distintos": 1,
+   "incluye la verdad": 1,
+   "fuga": [
+    "no"
+   ],
+   "fuga real": "no",
+   "habitual deriva": [
+    "no"
+   ],
+   "deriva real": "no",
+   "verdad con una falla más": null,
+   "agua ahora": [
+    6156,
+    6156
+   ],
+   "balance": [
+    -18,
+    -18
+   ],
+   "balance real": "-18",
+   "efectos": null,
+   "cierre": [
+    "suficiencia"
+   ],
+   "pendiente": null,
+   "con una más": 0,
+   "sobra": 3.0
+  }
+ }
+}
