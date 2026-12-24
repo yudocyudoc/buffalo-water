@@ -26,11 +26,29 @@ Cada regla protege una propiedad general. Ninguna menciona una semilla ni un err
 | SIL-01 | No calla si le quedaba con qué averiguarlo | Pregunta al propio programa si tenía un plan concluyente y pagable al cerrar | No ve el dinero gastado mal antes de cerrar | Nueva, por la pregunta de KEKADA |
 | PER-01 | Un error de 0,01 no cambia una conclusión tajante | Añade ese error a un solo instrumento, en 60 mundos | El README ya declara lecturas exactas: es un límite, no un incumplimiento | PRE-01 |
 
-## Lo que no se rescató
+## El linter científico de buffalo-lab, en el agua (`cientifico.py`)
 
-- **JUS-01, OBS-01, REF-01, CUA-01 y VIA-01** dependen de los censos, lemas y vías de adjudicación de buffalo-lab. Aquí no tienen a qué aplicarse.
-- **DIM-01** (cambiar de unidad no cambia la conclusión) sí serviría. Queda pendiente.
-- Los adaptadores están atados a commits antiguos de buffalo-lab. Se tomó la disciplina, no el código: códigos de salida 0, 1 y 2, contar lo que no se completó y exigir a cada regla un caso que deba pasar.
+Sus [once reglas](https://github.com/yudocyudoc/buffalo-lab/blob/auditoria/linter-cientifico/linter_cientifico/REGLAS.md), con el mismo identificador. **EVI-01 y ALC-01 se llaman igual que dos reglas de arriba, pero miran otra cosa**: aquella EVI-01 mira las preguntas del examen y aquella ALC-01, la redacción.
+
+| Regla | Propiedad | Precondiciones | Cómo busca el contraejemplo | Qué NO debe señalar (intento de refutarla) |
+| --- | --- | --- | --- | --- |
+| ID-01 | Cambiar nombres u orden no cambia lo que se concluye ni lo que se hace | Mismo mundo, precios, acciones y dinero | Renombra flujos, depósito y acciones; invierte el orden en que se presentan; reparte la entrada en dos tomas para tener un orden que invertir; intercambia dos mediciones del mismo instante | Cambiar qué hace una acción es otro experimento. El número de «medición 1» depende del orden: se compara por su minuto |
+| OBS-01 | Quitar un dato ajeno no cambia lo que se calcula con los otros | El dato no es operando: ni calibración, ni extremo, ni borde de tramo | Quita una lectura intermedia, o los caudales, y vuelve a deducir | Quitar un operando sí debe cambiarlo |
+| REF-01 | Una contradicción a la vista pesa más que un dato que falta | Frase que necesita que nada cambie; quedan los tres datos que no están en línea | Abre un hueco en otro minuto y mira si la frase sobrevive | Si se quita el propio contraejemplo, la refutación puede desaparecer |
+| PRE-01 | Todo supuesto del que depende una frase va escrito | Los mundos del sorteo que dan los mismos datos | Entre los mundos donde se cumple lo que la frase declara, busca uno donde sea falsa, y dice qué supuesto añadido la salvaría | El diccionario tiene tres supuestos: si ninguno basta, lo dice |
+| JUS-01 | La frase dice lo mismo que prueba la cuenta | Dos calibraciones prueban un promedio | Mantiene la cuenta y cambia el predicado: ¿hay un mundo con los mismos datos donde «cada minuto» sea falso? | «En promedio» está justificado y pasa |
+| EVI-01 | Una copia del mismo dato no es otra prueba | Mismo instrumento, instante y valor | Repite una medición ya hecha y vuelve a deducir | Dos mediciones iguales en minutos distintos sí son dos pruebas |
+| ALC-01 | Un dato de otro lapso no cambia lo dicho de este, y una frase se apoya en datos de su lapso | Frase sobre un lapso ya cerrado | Altera la última calibración; mira de qué minuto son los caudales usados | Alterar la calibración propia sí debe cambiarla: también se comprueba |
+| CUA-01 | «Cuadra una» no es «no hay otra», y «suma cero» no es «no hay» | Texto del informe | Compara las hipótesis calculadas con las escritas; busca «no hay» donde solo se probó una suma | Una entrada y una salida ocultas iguales dan los mismos datos que ninguna. Decir «en total» basta |
+| VIA-01 | Si dos caminos discrepan, se conserva lo que sostiene cada uno | Al menos dos calibraciones | Con una contradicción, ¿sigue la resta de calibraciones? El flujo calculado, ¿cabe en alguna hipótesis del propio informe? | Callar el camino que sí falló es correcto |
+| DIM-01 | Cambiar de unidad, de reloj o de nivel de referencia no cambia la conclusión | Conversión exacta, también en precios por unidad y objetivo | Pasa a galones, multiplica por mil, empieza una hora después, mide desde otro nivel | Cambiar solo la etiqueta sí se nota. No se cambia la escala del tiempo: el contrato fija pasos de 2 minutos, y otro paso es otro experimento |
+| LIM-01 | «No me alcanzó» no se confunde con «no se puede saber» | Mismo mundo con otro presupuesto | Si calla, repite con $999. Con $6, comprueba que no diga lo contrario del mismo lapso | Callar sin patrón diciendo que sin él no se sabe está bien |
+
+Las once tienen a qué aplicarse. Se había escrito aquí que JUS-01, OBS-01, REF-01, CUA-01 y VIA-01 no: era un error. Se confundió la propiedad con los censos y lemas en los que nació.
+
+**Qué se sabía al escribirlas.** PRE-01 incluye en su diccionario el supuesto que falla en el PR 2, y la mitad de ALC-01 que mira los minutos de los caudales se escribió conociendo ese error. Que lo encuentren prueba que funcionan, no que lo habrían descubierto. ID-01 y CUA-01 se escribieron sabiendo que el informe corta la lista en ocho; que el corte dependa de los nombres salió al correrlas.
+
+**Límites.** PRE-01 y JUS-01 solo conocen los mundos del sorteo. LIM-01 no distingue por qué el programa calla teniendo dinero: puede ser imposible o que no lo intentara. CUA-01 y LIM-01 leen el texto y dependen de su redacción.
 
 ## Añadir una regla
 

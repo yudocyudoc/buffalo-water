@@ -1,9 +1,10 @@
 # 07 · Método
 
-¿Cómo encontrar de forma sistemática los errores que hasta ahora aparecían uno a uno? Dos piezas:
+¿Cómo encontrar de forma sistemática los errores que hasta ahora aparecían uno a uno? Tres piezas:
 
 - **[PROMPT.md](PROMPT.md)**: cuatro roles para cuatro hilos (verificar, corroborar, contrastar, contraponer) y un cruce final. Para lo que pide juicio.
 - **`linter.py`**: catorce [reglas](REGLAS.md) que buscan contraejemplos. Para lo que se puede programar.
+- **`cientifico.py`**: las once reglas del linter científico de buffalo-lab, llevadas al agua. Permuta, renombra, cambia de unidad, quita y repite datos.
 
 No modifica el explicador, el evaluador ni los resultados guardados.
 
@@ -82,6 +83,34 @@ Al repetir la primera lista en las semillas 5000 a 5047 detecta 21 de 29, escapa
 En el explicador real las tres reglas nuevas no encuentran nada que no se supiera: el evaluador califica bien 3,931 de 3,931 respuestas de prueba, el texto coincide con lo calculado y solo la semilla 1098 es falsa.
 
 **Todavía se escapa:** informar una sola hipótesis y callar las otras, no partir el tramo cuando algo cambia, un sorteo que deja de producir derivas y lo que solo pasa en dos o tres mundos de la muestra.
+
+## El linter científico: permutar, renombrar, quitar y repetir
+
+```powershell
+python reproducir.py usar cientifico.py 10000000 300                    # etapa 05, unos cinco minutos
+python reproducir.py usar cientifico.py 10000000 300 --programa 08      # la segunda versión, si la etapa 08 está en el repositorio
+python reproducir.py usar probar_cientifico.py                          # sus pruebas
+```
+
+Las reglas se fijaron en el commit fae2192, antes de correr estas semillas. Contraejemplos sobre casos:
+
+| Regla | Etapa 05 | Etapa 08 (PR 2, 7d760ff) | Qué señala |
+| --- | ---: | ---: | --- |
+| ID-01 | 174 de 8,040 | 186 de 8,334 | Con otros nombres, el informe escribe otras hipótesis. Lo que hace, afirma y calcula no cambia |
+| OBS-01 | 0 de 1,281 | 0 de 1,310 | |
+| REF-01 | 0 de 3,608 | 0 de 821 | |
+| PRE-01 | 51 de 82 | 18 de 165 | 05: no escribe que da los flujos por constantes. 08: no escribe que da por buenos en el lapso caudales medidos después |
+| JUS-01 | 127 de 642 | 0 de 1,099 | 05: prueba un promedio y dice «por minuto». La 08 lo corrige |
+| EVI-01 | 36 de 1,248 | 38 de 1,432 | Repetir la misma medición descarta la hipótesis de que esté mal. Hoy el explicador no repite ninguna |
+| ALC-01 | 64 de 367 | 106 de 627 | 05: una calibración posterior que contradice borra lo ya medido. Las dos usan caudales de fuera del lapso |
+| CUA-01 | 71 de 329 | 128 de 382 | «No hay» cuando solo probó que suma cero. Corta la lista en ocho hipótesis sin avisar |
+| VIA-01 | 9 de 344 | 0 de 427 | 05: ante una contradicción calla también la resta de calibraciones. La 08 lo corrige |
+| DIM-01 | 0 de 4,800 | 0 de 4,800 | |
+| LIM-01 | 203 de 541 | 175 de 884 | Calla sin decir si le faltó dinero o si no se puede saber |
+
+**La permutación llevó a un fallo con consecuencias.** `redactar` escribe solo las ocho primeras hipótesis, en orden alfabético, y no dice que hay más. En los 262 mundos con patrón la 08 corta la lista en 30, y en 7 de ellos la que se corta es la cierta (semillas 10000002, 10000003, 10000114, 10000120, 10000220, 10000262 y 10000271). En la 05 pasa en 3 de 26. Esa comparación con la verdad se hizo aparte: el linter no la da.
+
+Los casos se repiten entre variantes de un mismo mundo: las cifras no son tasas de error.
 
 ## Límites
 

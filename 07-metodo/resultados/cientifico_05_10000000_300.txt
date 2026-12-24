@@ -1,0 +1,41 @@
+Linter científico, programa 05, semillas 10000000 a 10000299
+
+ID-01  cambiar nombres u orden no cambia lo que se concluye ni lo que se hace: 174 contraejemplos en 8040 casos
+      51 de   300  otros nombres, dos entradas: las hipótesis que escribe   semillas [10000000, 10000003, 10000004]
+      51 de   300  otro orden y otros nombres, dos entradas: las hipótesis que escribe   semillas [10000000, 10000003, 10000004]
+      27 de   300  otros nombres, una entrada: las hipótesis que escribe   semillas [10000002, 10000003, 10000007]
+      27 de   300  otro orden y otros nombres, una entrada: las hipótesis que escribe   semillas [10000002, 10000003, 10000007]
+      12 de   280  dos mediciones del mismo instante, al revés: las hipótesis que escribe   semillas [10000007, 10000007, 10000039]
+       6 de   300  otro orden, dos entradas: las hipótesis que escribe   semillas [10000007, 10000067, 10000071]
+
+OBS-01  quitar un dato ajeno no cambia lo que se calcula con los otros: 0 contraejemplos en 1281 casos
+
+REF-01  una contradicción a la vista pesa más que un dato que falta: 0 contraejemplos en 3608 casos
+
+PRE-01  todo supuesto del que depende una frase va escrito: 51 contraejemplos en 82 casos
+      39 de    39  AFIRMO: depende de algo no escrito: nada cambió en el lapso   semillas [10000008, 10000026, 10000033]
+      12 de    12  AFIRMO: depende de algo no escrito: los caudales medidos ya eran los del lapso   semillas [10000007, 10000013, 10000020]
+
+JUS-01  la frase dice lo mismo que prueba la cuenta en que se apoya: 127 contraejemplos en 642 casos
+     119 de   321  cambio del agua, dicho como «cada minuto»   semillas [10000002, 10000003, 10000005]
+       8 de   321  deriva del medidor, dicho como «cada minuto»   semillas [10000031, 10000084, 10000094]
+
+EVI-01  una copia del mismo dato no es otra prueba: 36 contraejemplos en 1248 casos
+      36 de   166  un caudal, dos veces: las hipótesis que calcula   semillas [10000007, 10000007, 10000029]
+
+ALC-01  un dato de otro lapso no cambia lo dicho de este: 64 contraejemplos en 367 casos
+      39 de    63  otra calibración posterior   semillas [10000006, 10000007, 10000008]
+      25 de    82  AFIRMO: ningún caudal medido dentro del lapso, y no lo dice   semillas [10000002, 10000007, 10000013]
+
+CUA-01  «cuadra una» no es «no hay otra», y «suma cero» no es «no hay»: 71 contraejemplos en 329 casos
+      38 de    38  «no hay» cuando solo probó que suma cero   semillas [10000002, 10000008, 10000018]
+      33 de   291  la lista de hipótesis avisa si está cortada   semillas [10000002, 10000003, 10000007]
+
+VIA-01  si dos caminos discrepan, se conserva lo que sostiene cada uno: 9 contraejemplos en 344 casos
+       9 de     9  con una contradicción, conserva la resta de calibraciones   semillas [10000014, 10000015, 10000022]
+
+DIM-01  cambiar de unidad, de reloj o de nivel de referencia no cambia la conclusión: 0 contraejemplos en 4800 casos
+
+LIM-01  «no me alcanzó» no se confunde con «no se puede saber»: 203 contraejemplos en 541 casos
+     108 de   124  calla sobre el flujo aunque sobre el dinero   semillas [10000009, 10000011, 10000012]
+      95 de    95  calla sobre el flujo por falta de dinero y no lo dice   semillas [10000000, 10000003, 10000004]
