@@ -1,18 +1,19 @@
 """¿El linter nota un error que nadie le contó? Mete errores, de uno en uno, en copias temporales del explicador, del evaluador y del sorteo.
 
-    python reproducir.py usar errores_a_proposito.py 4000 60 salida.json          unos diez minutos
+    python reproducir.py usar errores_a_proposito.py 5000 48 salida.json          unos diez minutos
     python reproducir.py usar errores_a_proposito.py revisar                      solo comprueba que cada cambio se puede aplicar
 
-La lista, lo que se espera de cada uno y la forma de contar se fijaron ANTES de correr. Las reglas del linter no se tocan durante la prueba.
+Cada lista, y lo que se espera de cada error, se fijó ANTES de correrla. La primera (P, E, M, C) sirvió para corregir el linter: que ahora la
+detecte prueba poco. La segunda (N y K) se escribió después de corregirlo y antes de correr: es la que cuenta.
 
-El programa sin alterar ya da contraejemplos, así que el código de salida no sirve para distinguir. Se compara con el original en las mismas semillas:
-  detectado   alguna regla señala, en neto, al menos un 5 % más de mundos (10 % en PER-01), o un contraejemplo más si la regla mira el conjunto
-  se cae      el linter no termina: avisa de que algo va mal, pero no de qué
-  escapa      nada de lo anterior, aunque el cambio sí altera lo que se hace, se informa o se califica
-  sin efecto  en estas semillas no altera nada: no cuenta"""
+El programa sin alterar ya da contraejemplos, así que se compara con él en las mismas semillas, con `linter.py --contra`:
+  detectado   algo empeoró            se cae      el linter no termina: avisa de que algo va mal, pero no de qué
+  escapa      nada empeoró, aunque el cambio altera lo que se hace, se informa o se califica
+  sin efecto  nada empeoró y en estas semillas no altera nada. Un evaluador roto puede salir así si el programa no dice nada falso"""
 import json, os, shutil, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+import linter
 
 X, E, M = "explicador.py", "evaluar.py", "mundos_azar.py"
 FIRME = "return r[0] if r and r[0] is not None and r[0] == r[1] else None"
@@ -62,7 +63,31 @@ INOCUOS = [
     ("C07", E, "return sum(xs) / len(xs) if xs else None", "return sum(xs, xs[0] * 0) / len(xs) if xs else None", "suma igual, escrito de otra forma", None),
     ("C08", E, "LIMITE = 60", "LIMITE = 90", "espera más antes de rendirse", None),
 ]
-CONJUNTO = ("EVI-01", "RIV-01", "GEN-01")
+NUEVOS = [
+    ("N01", X, '"deriva del medidor": {f"{DESVIO}·{k}": 1}', '"deriva del medidor": {f"{DESVIO}·{k}": -1}', "da la deriva con el signo cambiado", "FAL-01"),
+    ("N02", X, '{"desde": inicio,', '{"desde": max(inicio - 4, 0),', "dice que lo comprobado empieza 4 minutos antes", "FAL-01"),
+    ("N03", X, DUDOSOS, DUDOSOS + ' "otra entrada" not in s and', "descarta sin medir que haya una entrada oculta", "FAL-01"),
+    ("N04", X, 'f = lambda x: f"{float(x):g}"; o = []', 'f = lambda x: f"{float(x):.0f}"; o = []', "redondea las cifras al escribirlas", "TXT-01"),
+    ("N05", X, "'entrada' if x > 0 else 'salida'", "'salida' if x > 0 else 'entrada'", "escribe «entrada» donde calculó una salida", "TXT-01"),
+    ("N06", X, "dict(env.lecturas)[t] - v) for t", "v - dict(env.lecturas)[t]) for t", "guarda al revés el error del medidor", "escapa"),
+    ("N07", X, '"minutos": float(env.ahora - env._t0)', '"minutos": float(env.ahora)', "cuenta mal cuánto duró la investigación", "escapa"),
+    ("N08", X, 'self.comprar("calibrar", "¿el medidor dice la verdad antes de actuar?")', '[self.comprar("calibrar", "¿el medidor dice la verdad antes de actuar?") for _ in range(2) if self.pagable(env.costo_calibrar)]', "calibra dos veces en el mismo minuto y tira el dinero", "escapa"),
+    ("N09", E, "if afirma[q] == real else", "if round(afirma[q]) == round(real) else", "compara redondeando", "JUE-01"),
+    ("N10", E, "real = media(m.historia, desde, hasta, q)", "real = media(m.historia, 0, hasta, q)", "juzga desde el minuto 0 y no desde el tramo", "JUE-01"),
+    ("N11", E, "if afirma[q] == real else", "if afirma[q] >= real else", "da por bueno exagerar", "JUE-01"),
+    ("N12", E, JUICIO, JUICIO.replace('"no afirma" if', '"FALSO" if'), "castiga callar como si fuera falso", "JUE-01"),
+    ("N13", E, "env = Entorno(m, m.bolsa); b = V.Explicador", "env = Entorno(m, m.bolsa - 2); b = V.Explicador", "le da menos dinero al Buffalo anterior", "SIM-01"),
+    ("N14", E, "{c['FALSO']:7}", "{0:7}", "la tabla siempre imprime 0 falsos", "escapa"),
+    ("N15", M, "else self.flujos()[q] * self.u", 'else (self.flujos()[q] + (q == "entrada")) * self.u', "el caudalímetro de la entrada marca uno de más", "FAL-01"),
+]
+NUEVOS_INOCUOS = [
+    ("K01", X, '"no cambia" if v == 0', '"sigue igual" if v == 0', "dice lo mismo con otra palabra", None),
+    ("K02", X, "for d in range(0, int(env.H) + 1, 2)]", "for d in range(2, int(env.H) + 1, 2)]", "nunca planea calibrar sin esperar", None),
+    ("K03", X, "for q in qs: self.comprar(q, por)", "for q in reversed(qs): self.comprar(q, por)", "mide los flujos en otro orden", None),
+    ("K04", X, "return self.hipotesis() != [frozenset()]", "return True", "pregunta siempre por el flujo oculto, aunque no vea nada raro", None),
+    ("K05", E, "if afirma[q] == real else", "if afirma[q] - real == 0 else", "compara igual, escrito de otra forma", None),
+    ("K06", X, "for _ in range(6):", "for _ in range(2):", "se permite menos vueltas", None),
+]
 HUELLA = '''
 import json, sys
 import adaptador as A
@@ -90,7 +115,7 @@ def alterar(origen, cambio):
 def correr(origen, cambio, desde, cuantos):
     t = alterar(origen, cambio)
     try:
-        r = subprocess.run([sys.executable, "linter.py", desde, cuantos, "--imprecisos", "20", "--json", "l.json"], cwd=t, capture_output=True, text=True, encoding="utf-8")
+        r = subprocess.run([sys.executable, "linter.py", desde, cuantos, "--imprecisos", "0", "--json", "l.json"], cwd=t, capture_output=True, text=True, encoding="utf-8")
         h = subprocess.run([sys.executable, "huella.py", desde, cuantos], cwd=t, capture_output=True, text=True, encoding="utf-8")
         l = json.loads((t / "l.json").read_text(encoding="utf-8")) if (t / "l.json").exists() else None
         return {"linter": l, "huella": json.loads(h.stdout) if h.returncode == 0 else None, "salida": r.returncode, "error": "" if l else (r.stderr.strip().splitlines() or ["?"])[-1][:200]}
@@ -100,25 +125,19 @@ def correr(origen, cambio, desde, cuantos):
 def comparar(base, r, cuantos):
     h, b = r["huella"], base["huella"]; efecto = cuantos if h is None else sum(h[s][0] != b[s][0] for s in b); falsas = None if h is None else sum(x[1] for x in h.values()) - sum(x[1] for x in b.values())
     if r["linter"] is None: return {"veredicto": "se cae", "avisos": {}, "mundos alterados": efecto, "falsas de más": falsas, "error": r["error"]}
-    avisos, rastro = {}, {}
-    for k, x in r["linter"].items():
-        y = base["linter"][k]; n = x["contraejemplos"] - y["contraejemplos"] if k in CONJUNTO else len(x["mundos con contraejemplo"]) - len(y["mundos con contraejemplo"])
-        minimo = 1 if k in CONJUNTO else 2 if k == "PER-01" else max(1, round(cuantos * .05))
-        if n >= minimo: avisos[k] = n
-        elif n > 0: rastro[k] = n
-        if x["sin completar"] > y["sin completar"]: rastro[k + " sin completar"] = x["sin completar"] - y["sin completar"]
-    return {"veredicto": "detectado" if avisos else "escapa" if efecto else "sin efecto", "avisos": avisos, "rastro": rastro, "mundos alterados": efecto, "falsas de más": falsas}
+    avisos = linter.comparar(base["linter"], r["linter"], cuantos)
+    return {"veredicto": "detectado" if avisos else "escapa" if efecto else "sin efecto", "avisos": avisos, "mundos alterados": efecto, "falsas de más": falsas}
 
 
 if __name__ == "__main__":
     if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
-    aqui = os.getcwd(); todos = ERRORES + INOCUOS
+    aqui = os.getcwd(); todos = NUEVOS + NUEVOS_INOCUOS + ERRORES + INOCUOS
     if sys.argv[1:] == ["revisar"]:
         for c in todos: shutil.rmtree(alterar(aqui, c))
-        print(f"{len(ERRORES)} errores y {len(INOCUOS)} cambios inocuos se aplican"); sys.exit()
+        print(f"{len(ERRORES + NUEVOS)} errores y {len(INOCUOS + NUEVOS_INOCUOS)} cambios inocuos se aplican"); sys.exit()
     desde, cuantos, destino = sys.argv[1:4]; t0 = time.time(); base = correr(aqui, None, desde, cuantos); n = int(cuantos); out = {}
     with ThreadPoolExecutor(2) as p:
         for c, r in zip(todos, p.map(lambda c: correr(aqui, c, desde, cuantos), todos)):
             v = out[c[0]] = {"qué es": c[4], "se esperaba": c[5], **comparar(base, r, n)}
-            print(f"{c[0]}  {v['veredicto']:11}{'esperado: ' + c[5] if c[5] else 'inocuo':20} altera {v['mundos alterados']:3} mundos, falsas {v['falsas de más'] if v['falsas de más'] is not None else '?':>4}  {v['avisos'] or ''} {'rastro ' + str(v['rastro']) if v.get('rastro') else ''} {v.get('error', '')}  {c[4]}", flush=True)
+            print(f"{c[0]}  {v['veredicto']:11}{'esperado: ' + c[5] if c[5] else 'inocuo':20} altera {v['mundos alterados']:3} mundos, falsas {v['falsas de más'] if v['falsas de más'] is not None else '?':>4}  {v['avisos'] or ''} {v.get('error', '')}  {c[4]}", flush=True)
     json.dump({"semillas": [int(desde), n], "casos": out}, open(destino, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(f"{time.time() - t0:.0f} s", file=sys.stderr)

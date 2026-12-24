@@ -26,6 +26,23 @@ def de_informe(r):
     return out
 
 
+def escrito(r, env):
+    """¿Lo que se lee en el informe es lo que se calculó y lo que se hizo? Devuelve (qué se compara, ¿no coincide?, detalle)."""
+    g = lambda x: f"{float(x):g}"; out = []
+    for k, t in enumerate(r["tramos"]):
+        lineas = X.redactar({**r, "tramos": [t], "cambio oculto": False, "dos medidores": None, "en palabras": [], "falta": []}).splitlines()
+        for q, v in t["afirma"].items():
+            l = next((l for l in lineas if "AFIRMO" in l and FRASES[q] in l), ""); numero = v == 0 or g(abs(v)) in l.split("(")[0]
+            sentido = {AGUA: ("sube" in l, "baja" in l), MEDIDOR: (" +" in l, " -" in l), OTRO: ("una entrada" in l, "una salida" in l)}[q]
+            out.append((f"{q}: sentido y cantidad", sentido != (v > 0, v < 0) or not numero, {"calculado": float(v), "escrito": l.strip()}))
+        hechas = [x["operacion"][8:] for x in env.registro if x["operacion"].startswith("aplicar") and k and x["minuto"] == float(t["desde"])]
+        dicha = [t["accion"]] if t["accion"] and t["accion"] != "no hacer nada" else []; out.append(("acción aplicada", dicha != hechas, {"dice": dicha, "hizo": hechas}))
+    out.append(("gasto", r["gasto"] != sum(x["costo"] for x in env.registro if not x["operacion"].startswith("aplicar")), {"dice": r["gasto"], "gastó": float(env.gasto_info)}))
+    calla = [q for q in E.PREGUNTAS if q not in r["tramos"][-1]["afirma"]]; ultima = next((l for l in X.redactar(r).splitlines() if l.startswith("NO AFIRMO")), "")
+    if not r["cambio oculto"]: out.append(("lo que no pudo saber", [q for q in E.PREGUNTAS if q in ultima] != calla, {"calla": calla, "escrito": ultima}))
+    return out
+
+
 def explicador(m, espera="pronto"):
     env = Entorno(m, m.bolsa); e = X.Explicador(env, espera); r = e.investigar()
     return env, de_informe(r), {"informe": r, "nada raro": not r["cambio oculto"] and not e.algo_raro(), "plan": None if r["cambio oculto"] else e.plan_para([OTRO])}
@@ -104,3 +121,13 @@ def por_la_otra_puerta(s, evaluador=E):
     original = V.Explicador; V.Explicador = ConOtroNombre
     try: return evaluador.una((s, "anterior"))[2]
     finally: V.Explicador = original
+
+
+def dinero_recibido(s, puerta, evaluador=E):
+    """Con cuánto presupuesto se presenta el mundo a cada programa."""
+    visto, original = [], evaluador.Entorno
+    def espia(m, presupuesto): visto.append(presupuesto); return original(m, presupuesto)
+    evaluador.Entorno = espia
+    try: por_la_otra_puerta(s, evaluador) if puerta == "anterior" else evaluador.una((s, puerta))
+    finally: evaluador.Entorno = original
+    return visto

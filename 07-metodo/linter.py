@@ -3,7 +3,8 @@
     python reproducir.py usar linter.py 1000 300                          el explicador y su evaluador, en los mundos del examen
     python reproducir.py usar linter.py 1000 300 --espera tarde
     python reproducir.py usar linter.py 1000 300 --programa restar        solo las reglas sobre lo que se afirma
-    python reproducir.py usar linter.py 1000 300 --json C:\\ruta\\salida.json
+    python reproducir.py usar linter.py 1000 300 --json C:\\ruta\\antes.json       guarda, para comparar después de un cambio
+    python reproducir.py usar linter.py 1000 300 --contra C:\\ruta\\antes.json     dice qué empeoró; salida 1 si algo empeoró, 0 si no
 
 Cada regla protege una propiedad (REGLAS.md) y busca un contraejemplo. No aprueba nada: «sin contraejemplo» vale solo para los mundos mirados.
 Salida: 0 sin contraejemplos, 1 con alguno, 2 si alguna regla no pudo completarse."""
@@ -24,13 +25,16 @@ REGLAS = {      # clave: (a quién examina, qué debería cumplirse)
     "RIV-01": ("examen", "ningún rival más simple iguala o supera al programa"),
     "GEN-01": ("examen", "cada supuesto del sorteo falla en algún mundo"),
     "TIE-01": ("examen", "lo que acaba de pasar, lo que pasa y lo que se mantiene se califican aparte"),
+    "JUE-01": ("examen", "el evaluador pone la nota correcta a respuestas cuya verdad se conoce"),
+    "FAL-01": ("programa", "lo afirmado es cierto en el lapso que dice haber comprobado"),
+    "TXT-01": ("programa", "lo que se lee en el informe es lo que se calculó y lo que se hizo"),
     "SOS-01": ("programa", "lo afirmado es cierto en todos los mundos que dan los mismos datos"),
     "RIT-01": ("programa", "un ritmo «por minuto» es cierto en cada minuto"),
     "ALC-01": ("programa", "lo afirmado dice hasta cuándo se comprobó, si el tramo sigue"),
     "SIL-01": ("programa", "no calla si le quedaba con qué averiguarlo"),
     "PER-01": ("programa", "un error de 0,01 en un instrumento no cambia una conclusión tajante"),
 }
-SOLO_PROGRAMA = ("SOS-01", "RIT-01", "ALC-01")
+SOLO_PROGRAMA = ("FAL-01", "SOS-01", "RIT-01", "ALC-01")
 
 
 def media(h, q, a, b): xs = [x[q] for x in h[int(a):int(b)]]; return sum(xs) / len(xs) if xs else None
@@ -46,6 +50,14 @@ def sostenidas(m, env, afirma, posibles):
         clase = f"{a['pregunta']}, {'último tramo' if a['ultimo'] else 'tramo anterior'}"
         out.append((clase, contra is not None, contra and {"minutos": [float(a["desde"]), float(a["hasta"])], "afirma": float(a["valor"] / m.u), "además es falsa aquí": falsa,
                                                          "en otro mundo con los mismos datos": float(contra.media(a["pregunta"], a["desde"], a["hasta"])), "fallas de ese mundo": str(contra.fallas)}))
+    return out
+
+
+def falsas(m, afirma):
+    out = []
+    for a in afirma:
+        real = media(m.historia, a["pregunta"], a["desde"], a["hasta"])
+        if real is not None: out.append((f"{a['pregunta']}, {'último tramo' if a['ultimo'] else 'tramo anterior'}", real != a["valor"], {"minutos": [float(a["desde"]), float(a["hasta"])], "afirma": float(a["valor"] / m.u), "fue": float(real / m.u)}))
     return out
 
 
@@ -85,6 +97,19 @@ def cobertura(s, r, registro, evaluador):
             out.append((f"{q}, {'último tramo' if k == n - 1 else 'tramo anterior'}", ciega, {"tramo": k}))
     out.append(("aviso de cambio oculto", nota({**r, "cambio oculto": not r["cambio oculto"]}) == base, None))
     if r["hipotesis"]: out.append(("hipótesis", nota({**r, "hipotesis": []}) == base, None))
+    return out
+
+
+def juez(m, s, r, registro, evaluador):
+    """Le da al evaluador respuestas de las que se sabe la verdad, calculada aquí, y mira la nota. Usa el último tramo, que es el que califica."""
+    t = r["tramos"][-1]; hasta = t["comprobado hasta"] if t["comprobado hasta"] is not None else t["hasta"]; out = []
+    if hasta <= t["desde"]: return []
+    for q in A.E.PREGUNTAS:
+        real = media(m.historia, q, t["desde"], hasta)
+        pruebas = [("la verdad", real, "acierta"), ("una unidad de más", real + m.u, "FALSO"), ("un poco de menos", real - m.u / 4, "FALSO"), ("callar", None, "no afirma")] + ([("el signo cambiado", -real, "FALSO")] if real else [])
+        for nombre, v, espera in pruebas:
+            nota = A.calificar(s, {**r, "tramos": [*r["tramos"][:-1], {**t, "afirma": {} if v is None else {q: v}}]}, registro, evaluador).get("juicio", {}).get(q, "sin nota")
+            out.append((f"{nombre} se califica «{espera}»", nota != espera, {"pregunta": q, "nota": nota}))
     return out
 
 
@@ -166,14 +191,16 @@ def una(x):
         out["SOS-01"] = [("sin completar", None, "el mundo real no está entre los compatibles")]
     else:
         regla("SOS-01", lambda: sostenidas(m, env, afirma, posibles))
-    regla("RIT-01", lambda: ritmo(m, afirma)); regla("ALC-01", lambda: alcance(m, afirma)); out.pop("compatibles")
+    regla("FAL-01", lambda: falsas(m, afirma)); regla("RIT-01", lambda: ritmo(m, afirma)); regla("ALC-01", lambda: alcance(m, afirma)); out.pop("compatibles")
     if programa == "explicador":
         regla("COB-01", lambda: cobertura(s, extra["informe"], env.registro, ev)); regla("TIE-01", lambda: tiempos(s, espera))
         def simetria():
             a, b = ev.una((s, "pronto")), A.por_la_otra_puerta(s, ev)
             if "error" in b: return [("sin completar", None, b["error"])]
             a = a[2]["juicio"]; notas["explicador"] = a; b = b["juicio"]
-            return [(q + (f": «{a[q]}» con su nombre, «{b[q]}» con el del anterior" if a[q] != b[q] else ": misma nota"), a[q] != b[q], None) for q in a]
+            x, y = A.dinero_recibido(s, "pronto", ev), A.dinero_recibido(s, "anterior", ev)
+            return [("los dos reciben el mismo dinero", x != y, {"explicador": [float(v) for v in x], "anterior": [float(v) for v in y]})] + [(q + (f": «{a[q]}» con su nombre, «{b[q]}» con el del anterior" if a[q] != b[q] else ": misma nota"), a[q] != b[q], None) for q in a]
+        regla("JUE-01", lambda: juez(m, s, extra["informe"], env.registro, ev)); regla("TXT-01", lambda: A.escrito(extra["informe"], env))
         regla("SIL-01", lambda: silencio(m, env, afirma, posibles, extra)); regla("SIM-01", simetria); notas["premisas"] = premisas(m, env)
         for rival in ("restar", "confiado"):
             w = A.mundo(s); _, dice, _ = A.PROGRAMAS[rival](w); a = {x["pregunta"]: x["valor"] for x in dice}
@@ -206,6 +233,22 @@ def reunir(corridas, perturbadas, programa):
     return informe
 
 
+def comparar(antes, ahora, mundos):
+    """Qué empeoró respecto a otra corrida con las mismas semillas. Avisa si una clase que estaba en cero deja de estarlo, o si sube una regla sobre el programa."""
+    avisos, minimo = {}, max(1, round(mundos * .05))
+    for k, x in ahora.items():
+        y = antes[k]
+        if k in ("EVI-01", "RIV-01", "GEN-01"):
+            if x["contraejemplos"] > y["contraejemplos"]: avisos[k] = f"{y['contraejemplos']} -> {x['contraejemplos']}"
+            continue
+        for c, (mal, _) in x["clases"].items():
+            if k == "SIM-01" and "dinero" not in c: continue                    # esas notas ya difieren, y se mueven con cualquier cambio del programa
+            previo = y["clases"].get(c, [0, 0])[0]
+            if mal - previo >= minimo and (previo == 0 or REGLAS[k][0] == "programa"): avisos[f"{k}, {c}"] = f"{previo} -> {mal}"
+        if x["sin completar"] - y["sin completar"] >= minimo: avisos[f"{k}, sin completar"] = f"{y['sin completar']} -> {x['sin completar']}"
+    return avisos
+
+
 def mostrar(informe):
     for k, r in informe.items():
         estado = "SIN CASOS" if not r["casos"] else "CONTRAEJEMPLO" if r["contraejemplos"] else "sin contraejemplo" if not r["sin completar"] else "SIN COMPLETAR"
@@ -226,9 +269,12 @@ if __name__ == "__main__":
     if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("desde", type=int); p.add_argument("cuantos", type=int); p.add_argument("--programa", choices=A.PROGRAMAS, default="explicador"); p.add_argument("--espera", choices=("pronto", "tarde"), default="pronto")
-    p.add_argument("--evaluador", default="evaluar"); p.add_argument("--imprecisos", type=int, default=60); p.add_argument("--json"); a = p.parse_args(); t = time.time()
+    p.add_argument("--evaluador", default="evaluar"); p.add_argument("--imprecisos", type=int, default=60); p.add_argument("--json"); p.add_argument("--contra", help="un --json anterior con las mismas semillas: dice qué empeoró"); a = p.parse_args(); t = time.time()
     informe = examinar(a.desde, a.cuantos, a.programa, a.espera, a.evaluador, a.imprecisos)
     print(f"{a.programa}, semillas {a.desde} a {a.desde + a.cuantos - 1}" + (f", comprueba {a.espera}, evaluador «{a.evaluador}»" if a.programa == "explicador" else "")); mostrar(informe)
+    if a.contra:
+        avisos = comparar(json.load(open(a.contra, encoding="utf-8")), informe, a.cuantos); print(f"\nRespecto a {a.contra}: " + ("nada empeoró" if not avisos else "EMPEORA\n" + "\n".join(f"  {k}: {v}" for k, v in avisos.items())))
     if a.json: json.dump(informe, open(a.json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"\n{time.time() - t:.0f} s", file=sys.stderr)
+    if a.contra: sys.exit(int(bool(avisos)))
     sys.exit(2 if any(r["sin completar"] for r in informe.values()) else int(any(r["contraejemplos"] for r in informe.values())))

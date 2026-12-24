@@ -65,6 +65,10 @@ class Examen(unittest.TestCase):
         self.assertEqual({c for c, (mal, _) in self.bueno["COB-01"]["clases"].items() if mal}, {"hipótesis"})
         self.assertEqual(self.bueno["SIM-01"]["contraejemplos"], 0); self.assertGreater(self.bueno["SIM-01"]["casos"], 60)
 
+    def test_el_original_pasa_las_reglas_que_cumple(self):
+        for k in ("JUE-01", "TXT-01"): self.assertEqual(self.malo[k]["contraejemplos"], 0); self.assertGreater(self.malo[k]["casos"], 100)
+        self.assertEqual(self.malo["SIM-01"]["clases"]["los dos reciben el mismo dinero"][0], 0); self.assertEqual(L.comparar(self.malo, self.malo, len(SEMILLAS)), {})
+
     def test_el_evaluador_original_no_pasa(self):
         self.assertTrue(self.malo["COB-01"]["contraejemplos"] and self.malo["SIM-01"]["contraejemplos"])
 
