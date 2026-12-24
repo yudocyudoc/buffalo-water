@@ -1,0 +1,48 @@
+
+CAUSAS CONOCIDAS, tamaños 0.5 a 4 · 300 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo            39.0%    0.0%    61.0%         0.0%    33.6
+lista              69.3%    0.0%    30.7%         0.0%    34.5
+resta y ajuste     86.0%    0.3%    13.7%         0.0%    31.0
+
+CAUSAS CONOCIDAS, tamaños 4 a 8 · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo            24.0%    0.0%    76.0%         0.0%    33.9
+lista               2.7%    4.0%     2.7%        90.7%    11.6
+resta y ajuste     84.7%    2.0%    13.3%         0.0%    31.3
+
+CAUSAS CONOCIDAS, tamaños 0.1 a 0.5 · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo            35.3%    0.0%    64.7%         0.0%    32.5
+lista              39.3%    1.3%    47.3%        12.0%    33.7
+resta y ajuste     56.7%    0.0%    43.3%         0.0%    31.3
+
+TRES CAUSAS A LA VEZ · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo            11.3%    0.0%    88.7%         0.0%    37.7
+lista               0.0%   10.0%     7.3%        82.7%    19.1
+resta y ajuste     81.3%    1.3%    17.3%         0.0%    31.3
+
+CAUSA DESCONOCIDA: agujero en la pared · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo             0.0%    0.7%    12.0%        87.3%    38.1
+lista               0.0%    0.0%    10.7%        89.3%    23.9
+resta y ajuste      0.0%   78.0%    17.3%         4.7%    31.3
+
+CAUSA DESCONOCIDA: a ratos · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo             0.0%    0.0%     0.0%       100.0%    18.5
+lista               0.0%    0.0%     0.0%       100.0%     9.4
+resta y ajuste      0.0%    0.0%     6.0%        94.0%    31.3
+
+CAUSA DESCONOCIDA: va creciendo · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo             0.0%    0.0%     0.0%       100.0%    29.4
+lista               0.0%    0.0%     1.3%        98.7%    15.5
+resta y ajuste      0.0%    4.7%     6.0%        89.3%    31.3
+
+CAUSA DESCONOCIDA: cuadrado del nivel · 150 mundos · $40
+                    bien     mal  no sabe  nada cuadra   gasto
+Buffalo             0.0%    1.3%    14.7%        84.0%    35.9
+lista               0.0%    3.3%     8.7%        88.0%    26.4
+resta y ajuste      0.0%    2.0%    15.3%        82.7%    31.3
