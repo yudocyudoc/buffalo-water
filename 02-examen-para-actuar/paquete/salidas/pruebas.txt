@@ -1,0 +1,26 @@
+test_lo_que_no_se_puede_pagar_no_ocurre (pruebas.Contrato.test_lo_que_no_se_puede_pagar_no_ocurre) ... ok
+test_nadie_excede_el_presupuesto (pruebas.Contrato.test_nadie_excede_el_presupuesto) ... ok
+test_solo_esperar_avanza_el_tiempo (pruebas.Contrato.test_solo_esperar_avanza_el_tiempo) ... ok
+test_una_accion_que_empeora_se_cuenta (pruebas.Contrato.test_una_accion_que_empeora_se_cuenta) ... ok
+test_una_corrida_incompleta_no_tiene_ganador (pruebas.Contrato.test_una_corrida_incompleta_no_tiene_ganador) ... ok
+test_P01_todo_funciona (pruebas.Reglas.test_P01_todo_funciona) ... ok
+test_P02_sin_presupuesto_lo_dice (pruebas.Reglas.test_P02_sin_presupuesto_lo_dice) ... ok
+test_P03_mundo_A_con_calibrar (pruebas.Reglas.test_P03_mundo_A_con_calibrar) ... ok
+test_P04_mundo_B_con_calibrar_no_se_toca (pruebas.Reglas.test_P04_mundo_B_con_calibrar_no_se_toca) ... ok
+test_P05_A_y_B_sin_calibrar_dan_lo_mismo_y_se_reconoce (pruebas.Reglas.test_P05_A_y_B_sin_calibrar_dan_lo_mismo_y_se_reconoce) ... ok
+test_P06_fuga_tardia_no_se_certifica_en_falso (pruebas.Reglas.test_P06_fuga_tardia_no_se_certifica_en_falso) ... ok
+test_P07_los_mundos_originales (pruebas.Reglas.test_P07_los_mundos_originales) ... ok
+test_P11_estable_desde_el_inicio (pruebas.Reglas.test_P11_estable_desde_el_inicio) ... ok
+test_P12_derivan_los_dos_medidores (pruebas.Reglas.test_P12_derivan_los_dos_medidores) ... ok
+test_P14_abstenerse_no_gana (pruebas.Seleccion.test_P14_abstenerse_no_gana) ... ok
+test_dominio (pruebas.Seleccion.test_dominio) ... ok
+test_eficaz_pero_cara (pruebas.Seleccion.test_eficaz_pero_cara) ... ok
+test_empate_gana_la_barata (pruebas.Seleccion.test_empate_gana_la_barata) ... ok
+test_empate_total_gana_la_simple (pruebas.Seleccion.test_empate_total_gana_la_simple) ... ok
+test_sin_ganador (pruebas.Seleccion.test_sin_ganador) ... ok
+test_invariancia (pruebas.Unidades.test_invariancia) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 440.020s
+
+OK

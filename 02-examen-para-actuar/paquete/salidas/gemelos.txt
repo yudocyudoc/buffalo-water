@@ -1,0 +1,2 @@
+secuencias de 1 a 5 operaciones: 37448; distintas: 0
+con calibrar se separan: True

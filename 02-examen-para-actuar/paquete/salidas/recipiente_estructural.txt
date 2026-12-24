@@ -1,0 +1,8 @@
+nivel                                      pruebas  1  invisibles []  indistinguibles [('fuga', 'ajuste'), ('fuga', 'cambio_entrada'), ('fuga', 'deriva'), ('ajuste', 'cambio_entrada'), ('ajuste', 'deriva'), ('cambio_entrada', 'deriva')]  deriva+fuga parece una sola: ['fuga', 'ajuste', 'cambio_entrada', 'deriva']
+nivel + otro nivel                         pruebas  3  invisibles []  indistinguibles [('fuga', 'ajuste'), ('fuga', 'cambio_entrada'), ('ajuste', 'cambio_entrada')]  deriva+fuga parece una sola: []
+nivel + entrada                            pruebas  3  invisibles []  indistinguibles [('fuga', 'ajuste'), ('fuga', 'deriva'), ('ajuste', 'deriva')]  deriva+fuga parece una sola: ['fuga', 'ajuste', 'deriva']
+nivel + desagüe                            pruebas  3  invisibles []  indistinguibles [('fuga', 'cambio_entrada'), ('fuga', 'deriva'), ('cambio_entrada', 'deriva')]  deriva+fuga parece una sola: ['fuga', 'cambio_entrada', 'deriva']
+nivel + otro nivel + entrada               pruebas  6  invisibles []  indistinguibles [('fuga', 'ajuste')]  deriva+fuga parece una sola: []
+nivel + otro nivel + desagüe               pruebas  6  invisibles []  indistinguibles [('fuga', 'cambio_entrada')]  deriva+fuga parece una sola: []
+nivel + entrada + desagüe                  pruebas  6  invisibles []  indistinguibles [('fuga', 'deriva')]  deriva+fuga parece una sola: ['fuga', 'deriva']
+nivel + otro nivel + entrada + desagüe     pruebas 11  invisibles []  indistinguibles []  deriva+fuga parece una sola: []

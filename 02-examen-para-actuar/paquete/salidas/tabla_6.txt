@@ -1,0 +1,10 @@
+presupuesto 6
+                   logro abst_justif abst_injust       falso perjudicial    aciertos       danos        info    acciones     minutos  desviacion      limite
+abstenerse             0           3          11           0           0           3           0           0           0           0           0           0
+historico              8           1           2           3           0           9           3      0.3571       7.214       6.429       2.948           0
+operaciones            9           1           2           2           0          10           2           1       7.214       9.571       3.662           0
+posibles               8           3           3           0           0          11           0       2.714       7.214          11       4.377           0
+sencilla              11           3           0           0           0          14           0       3.357       8.286          15       6.699           0
+medir_todo             1           3          10           0           0           4           0       4.143           0           0           0           0
+
+Gana «sencilla».

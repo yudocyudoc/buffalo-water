@@ -1,0 +1,6 @@
+nivel/40                 primeros 12 min iguales a nivel/40: True   minuto 24: 85.4916  razón antes: 0.950625  después: 0.950625  -> compatible con el nivel
+2·(39/40)^t              primeros 12 min iguales a nivel/40: True   minuto 24: 91.5713  razón antes: 0.950625  después: varía  -> no la explica solo el nivel, en forma lineal
+constante 1              primeros 12 min iguales a nivel/40: False  minuto 24: 104.0000  razón antes: 1.0  después: 1.0  -> no la explica solo el nivel, en forma lineal
+empieza en el minuto 5   primeros 12 min iguales a nivel/40: False  minuto 24: 109.0000  razón antes: varía  después: 1.0  -> no la explica solo el nivel, en forma lineal
+nivel/40 + 1/2           primeros 12 min iguales a nivel/40: False  minuto 24: 76.3844  razón antes: 0.950625  después: 0.950625  -> compatible con el nivel
+raíz del nivel           primeros 12 min iguales a nivel/40: False  minuto 24: 83.5210  razón antes: varía  después: varía  -> no la explica solo el nivel, en forma lineal
