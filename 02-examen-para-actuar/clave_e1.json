@@ -1,0 +1,74 @@
+{
+  "W01": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W02": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W03": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W04": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W05": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": false,
+    "economica": null
+  },
+  "W06": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W07": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W08": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W09": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W10": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W11": {
+    "fisica": true,
+    "operativa": true,
+    "identificable": true,
+    "economica": true
+  },
+  "W12": {
+    "fisica": false,
+    "operativa": null,
+    "identificable": null,
+    "economica": null
+  }
+}

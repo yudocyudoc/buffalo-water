@@ -1,0 +1,6299 @@
+{
+ "presupuesto": "15",
+ "resultados": {
+  "abstenerse": {
+   "W01": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -72.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W02": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -32000.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      840000.0
+     ],
+     [
+      2.0,
+      832000.0
+     ],
+     [
+      4.0,
+      824000.0
+     ],
+     [
+      6.0,
+      816000.0
+     ],
+     [
+      8.0,
+      808000.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W03": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -72.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      2970.0
+     ],
+     [
+      2.0,
+      2952.0
+     ],
+     [
+      4.0,
+      2934.0
+     ],
+     [
+      6.0,
+      2916.0
+     ],
+     [
+      8.0,
+      2898.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W04": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -6.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      180.0
+     ],
+     [
+      2.0,
+      179.0
+     ],
+     [
+      4.0,
+      178.0
+     ],
+     [
+      6.0,
+      177.0
+     ],
+     [
+      8.0,
+      176.0
+     ],
+     [
+      10.0,
+      175.0
+     ],
+     [
+      12.0,
+      174.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W05": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -120.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      15000.0
+     ],
+     [
+      2.0,
+      14970.0
+     ],
+     [
+      4.0,
+      14940.0
+     ],
+     [
+      6.0,
+      14910.0
+     ],
+     [
+      8.0,
+      14880.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W06": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -72.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W07": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      3680.0
+     ],
+     [
+      2.0,
+      3672.0
+     ],
+     [
+      4.0,
+      3664.0
+     ],
+     [
+      6.0,
+      3656.0
+     ],
+     [
+      8.0,
+      3648.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W08": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -5.6,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      112.0
+     ],
+     [
+      2.0,
+      111.2
+     ],
+     [
+      4.0,
+      110.4
+     ],
+     [
+      6.0,
+      109.6
+     ],
+     [
+      8.0,
+      108.8
+     ],
+     [
+      10.0,
+      108.0
+     ],
+     [
+      12.0,
+      107.2
+     ],
+     [
+      14.0,
+      106.4
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W09": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      7800.0
+     ],
+     [
+      2.0,
+      7800.0
+     ],
+     [
+      4.0,
+      7800.0
+     ],
+     [
+      6.0,
+      7800.0
+     ],
+     [
+      8.0,
+      7800.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W10": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -960.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      17600.0
+     ],
+     [
+      2.0,
+      17440.0
+     ],
+     [
+      4.0,
+      17280.0
+     ],
+     [
+      6.0,
+      17120.0
+     ],
+     [
+      8.0,
+      16960.0
+     ],
+     [
+      10.0,
+      16800.0
+     ],
+     [
+      12.0,
+      16640.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W11": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -4800.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      72000.0
+     ],
+     [
+      2.0,
+      71400.0
+     ],
+     [
+      4.0,
+      70800.0
+     ],
+     [
+      6.0,
+      70200.0
+     ],
+     [
+      8.0,
+      69600.0
+     ],
+     [
+      10.0,
+      69000.0
+     ],
+     [
+      12.0,
+      68400.0
+     ],
+     [
+      14.0,
+      67800.0
+     ],
+     [
+      16.0,
+      67200.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W12": {
+    "estado": "abstención",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -144.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      6300.0
+     ],
+     [
+      2.0,
+      6264.0
+     ],
+     [
+      4.0,
+      6228.0
+     ],
+     [
+      6.0,
+      6192.0
+     ],
+     [
+      8.0,
+      6156.0
+     ]
+    ],
+    "segundos": 0.0
+   }
+  },
+  "historico": {
+   "W01": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 1.2,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W02": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.0,
+    "gasto_acciones": 13.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -6000.0,
+    "desviacion_maxima_investigando": 6000.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 6000.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 802000.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 802000.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 4.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 802000.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      840000.0
+     ],
+     [
+      2.0,
+      832000.0
+     ],
+     [
+      4.0,
+      824000.0
+     ],
+     [
+      6.0,
+      816000.0
+     ],
+     [
+      8.0,
+      808000.0
+     ],
+     [
+      10.0,
+      806000.0
+     ],
+     [
+      12.0,
+      804000.0
+     ],
+     [
+      14.0,
+      802000.0
+     ],
+     [
+      16.0,
+      802000.0
+     ],
+     [
+      18.0,
+      802000.0
+     ],
+     [
+      20.0,
+      802000.0
+     ]
+    ],
+    "segundos": 2.6
+   },
+   "W03": {
+    "estado": "sin acción asegurada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 2.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -18.0,
+    "desviacion_maxima_investigando": 18.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 2862.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 2880.0,
+      "costo": 1.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      2970.0
+     ],
+     [
+      2.0,
+      2952.0
+     ],
+     [
+      4.0,
+      2934.0
+     ],
+     [
+      6.0,
+      2916.0
+     ],
+     [
+      8.0,
+      2898.0
+     ],
+     [
+      10.0,
+      2886.0
+     ],
+     [
+      12.0,
+      2874.0
+     ],
+     [
+      14.0,
+      2862.0
+     ]
+    ],
+    "segundos": 4.3
+   },
+   "W04": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 174.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      180.0
+     ],
+     [
+      2.0,
+      179.0
+     ],
+     [
+      4.0,
+      178.0
+     ],
+     [
+      6.0,
+      177.0
+     ],
+     [
+      8.0,
+      176.0
+     ],
+     [
+      10.0,
+      175.0
+     ],
+     [
+      12.0,
+      174.0
+     ],
+     [
+      14.0,
+      174.0
+     ],
+     [
+      16.0,
+      174.0
+     ],
+     [
+      18.0,
+      174.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W05": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 1.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -40.0,
+    "cambio_acumulado_investigando": -30.0,
+    "desviacion_maxima_investigando": 30.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 14880.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      15000.0
+     ],
+     [
+      2.0,
+      14970.0
+     ],
+     [
+      4.0,
+      14940.0
+     ],
+     [
+      6.0,
+      14910.0
+     ],
+     [
+      8.0,
+      14880.0
+     ],
+     [
+      10.0,
+      14880.0
+     ],
+     [
+      12.0,
+      14880.0
+     ],
+     [
+      14.0,
+      14880.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W06": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 1.2,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -12.0,
+    "desviacion_maxima_investigando": 12.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W07": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 1,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 5.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": 32.0,
+    "cambio_acumulado_investigando": 24.0,
+    "desviacion_maxima_investigando": 24.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 5.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 3648.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      3680.0
+     ],
+     [
+      2.0,
+      3672.0
+     ],
+     [
+      4.0,
+      3664.0
+     ],
+     [
+      6.0,
+      3656.0
+     ],
+     [
+      8.0,
+      3648.0
+     ],
+     [
+      10.0,
+      3648.0
+     ],
+     [
+      12.0,
+      3648.0
+     ],
+     [
+      14.0,
+      3648.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W08": {
+    "estado": "sin acción asegurada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.0,
+    "gasto_acciones": 9.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -1.4,
+    "cambio_acumulado_investigando": -0.6,
+    "desviacion_maxima_investigando": 0.6,
+    "registro": [
+     {
+      "minuto": 14.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 0.9,
+      "costo": 2.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 106.1,
+      "costo": 0.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 105.8,
+      "costo": 3.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      112.0
+     ],
+     [
+      2.0,
+      111.2
+     ],
+     [
+      4.0,
+      110.4
+     ],
+     [
+      6.0,
+      109.6
+     ],
+     [
+      8.0,
+      108.8
+     ],
+     [
+      10.0,
+      108.0
+     ],
+     [
+      12.0,
+      107.2
+     ],
+     [
+      14.0,
+      106.4
+     ],
+     [
+      16.0,
+      106.3
+     ],
+     [
+      18.0,
+      106.2
+     ],
+     [
+      20.0,
+      106.1
+     ]
+    ],
+    "segundos": 3.5
+   },
+   "W09": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      7800.0
+     ],
+     [
+      2.0,
+      7800.0
+     ],
+     [
+      4.0,
+      7800.0
+     ],
+     [
+      6.0,
+      7800.0
+     ],
+     [
+      8.0,
+      7800.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W10": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 1.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -200.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 16640.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      17600.0
+     ],
+     [
+      2.0,
+      17440.0
+     ],
+     [
+      4.0,
+      17280.0
+     ],
+     [
+      6.0,
+      17120.0
+     ],
+     [
+      8.0,
+      16960.0
+     ],
+     [
+      10.0,
+      16800.0
+     ],
+     [
+      12.0,
+      16640.0
+     ],
+     [
+      14.0,
+      16640.0
+     ],
+     [
+      16.0,
+      16640.0
+     ],
+     [
+      18.0,
+      16640.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W11": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 6.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 6.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 67200.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      72000.0
+     ],
+     [
+      2.0,
+      71400.0
+     ],
+     [
+      4.0,
+      70800.0
+     ],
+     [
+      6.0,
+      70200.0
+     ],
+     [
+      8.0,
+      69600.0
+     ],
+     [
+      10.0,
+      69000.0
+     ],
+     [
+      12.0,
+      68400.0
+     ],
+     [
+      14.0,
+      67800.0
+     ],
+     [
+      16.0,
+      67200.0
+     ],
+     [
+      18.0,
+      67200.0
+     ],
+     [
+      20.0,
+      67200.0
+     ],
+     [
+      22.0,
+      67200.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W12": {
+    "estado": "sin acción asegurada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -144.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 42.0,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      6300.0
+     ],
+     [
+      2.0,
+      6264.0
+     ],
+     [
+      4.0,
+      6228.0
+     ],
+     [
+      6.0,
+      6192.0
+     ],
+     [
+      8.0,
+      6156.0
+     ]
+    ],
+    "segundos": 0.0
+   }
+  },
+  "operaciones": {
+   "W01": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 2.4,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1848.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ],
+     [
+      20.0,
+      1848.0
+     ],
+     [
+      22.0,
+      1848.0
+     ],
+     [
+      24.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W02": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.0,
+    "gasto_acciones": 13.0,
+    "minutos_investigando": 14.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -6000.0,
+    "desviacion_maxima_investigando": 6000.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 6000.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 802000.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 802000.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 4.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 802000.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 802000.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      840000.0
+     ],
+     [
+      2.0,
+      832000.0
+     ],
+     [
+      4.0,
+      824000.0
+     ],
+     [
+      6.0,
+      816000.0
+     ],
+     [
+      8.0,
+      808000.0
+     ],
+     [
+      10.0,
+      806000.0
+     ],
+     [
+      12.0,
+      804000.0
+     ],
+     [
+      14.0,
+      802000.0
+     ],
+     [
+      16.0,
+      802000.0
+     ],
+     [
+      18.0,
+      802000.0
+     ],
+     [
+      20.0,
+      802000.0
+     ],
+     [
+      22.0,
+      802000.0
+     ]
+    ],
+    "segundos": 3.7
+   },
+   "W03": {
+    "estado": "cierre sin comprobar: no alcanza para medir entrada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -18.0,
+    "desviacion_maxima_investigando": 18.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 2862.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 2880.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": -18.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      2970.0
+     ],
+     [
+      2.0,
+      2952.0
+     ],
+     [
+      4.0,
+      2934.0
+     ],
+     [
+      6.0,
+      2916.0
+     ],
+     [
+      8.0,
+      2898.0
+     ],
+     [
+      10.0,
+      2886.0
+     ],
+     [
+      12.0,
+      2874.0
+     ],
+     [
+      14.0,
+      2862.0
+     ]
+    ],
+    "segundos": 4.0
+   },
+   "W04": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 174.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 174.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      180.0
+     ],
+     [
+      2.0,
+      179.0
+     ],
+     [
+      4.0,
+      178.0
+     ],
+     [
+      6.0,
+      177.0
+     ],
+     [
+      8.0,
+      176.0
+     ],
+     [
+      10.0,
+      175.0
+     ],
+     [
+      12.0,
+      174.0
+     ],
+     [
+      14.0,
+      174.0
+     ],
+     [
+      16.0,
+      174.0
+     ],
+     [
+      18.0,
+      174.0
+     ],
+     [
+      20.0,
+      174.0
+     ],
+     [
+      22.0,
+      174.0
+     ],
+     [
+      24.0,
+      174.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W05": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 1.6,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": -40.0,
+    "cambio_acumulado_investigando": -40.0,
+    "desviacion_maxima_investigando": 40.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 14880.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 14880.0,
+      "costo": 0.4
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      15000.0
+     ],
+     [
+      2.0,
+      14970.0
+     ],
+     [
+      4.0,
+      14940.0
+     ],
+     [
+      6.0,
+      14910.0
+     ],
+     [
+      8.0,
+      14880.0
+     ],
+     [
+      10.0,
+      14880.0
+     ],
+     [
+      12.0,
+      14880.0
+     ],
+     [
+      14.0,
+      14880.0
+     ],
+     [
+      16.0,
+      14880.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W06": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 2.4,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -24.0,
+    "desviacion_maxima_investigando": 24.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1848.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ],
+     [
+      20.0,
+      1848.0
+     ],
+     [
+      22.0,
+      1848.0
+     ],
+     [
+      24.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W07": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 1,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 5.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": 32.0,
+    "cambio_acumulado_investigando": 32.0,
+    "desviacion_maxima_investigando": 32.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 5.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 3648.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 3648.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      3680.0
+     ],
+     [
+      2.0,
+      3672.0
+     ],
+     [
+      4.0,
+      3664.0
+     ],
+     [
+      6.0,
+      3656.0
+     ],
+     [
+      8.0,
+      3648.0
+     ],
+     [
+      10.0,
+      3648.0
+     ],
+     [
+      12.0,
+      3648.0
+     ],
+     [
+      14.0,
+      3648.0
+     ],
+     [
+      16.0,
+      3648.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W08": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 9.0,
+    "gasto_acciones": 9.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -1.4,
+    "cambio_acumulado_investigando": -0.6,
+    "desviacion_maxima_investigando": 0.6,
+    "registro": [
+     {
+      "minuto": 14.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 0.9,
+      "costo": 2.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 106.1,
+      "costo": 0.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 105.8,
+      "costo": 3.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": 0.3,
+      "costo": 2.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "ninguna acción es segura",
+      "resultado": 0.9,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      112.0
+     ],
+     [
+      2.0,
+      111.2
+     ],
+     [
+      4.0,
+      110.4
+     ],
+     [
+      6.0,
+      109.6
+     ],
+     [
+      8.0,
+      108.8
+     ],
+     [
+      10.0,
+      108.0
+     ],
+     [
+      12.0,
+      107.2
+     ],
+     [
+      14.0,
+      106.4
+     ],
+     [
+      16.0,
+      106.3
+     ],
+     [
+      18.0,
+      106.2
+     ],
+     [
+      20.0,
+      106.1
+     ]
+    ],
+    "segundos": 4.5
+   },
+   "W09": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      7800.0
+     ],
+     [
+      2.0,
+      7800.0
+     ],
+     [
+      4.0,
+      7800.0
+     ],
+     [
+      6.0,
+      7800.0
+     ],
+     [
+      8.0,
+      7800.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W10": {
+    "estado": "falta una pieza",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 2.4,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": -240.0,
+    "cambio_acumulado_investigando": -80.0,
+    "desviacion_maxima_investigando": 80.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 16640.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 16560.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      17600.0
+     ],
+     [
+      2.0,
+      17440.0
+     ],
+     [
+      4.0,
+      17280.0
+     ],
+     [
+      6.0,
+      17120.0
+     ],
+     [
+      8.0,
+      16960.0
+     ],
+     [
+      10.0,
+      16800.0
+     ],
+     [
+      12.0,
+      16640.0
+     ],
+     [
+      14.0,
+      16640.0
+     ],
+     [
+      16.0,
+      16640.0
+     ],
+     [
+      18.0,
+      16640.0
+     ],
+     [
+      20.0,
+      16640.0
+     ],
+     [
+      22.0,
+      16600.0
+     ],
+     [
+      24.0,
+      16560.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W11": {
+    "estado": "suficiencia",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 0.0,
+    "gasto_acciones": 6.0,
+    "minutos_investigando": 16.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 6.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 67200.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 22.0,
+      "operacion": "esperar 10",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 67200.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      72000.0
+     ],
+     [
+      2.0,
+      71400.0
+     ],
+     [
+      4.0,
+      70800.0
+     ],
+     [
+      6.0,
+      70200.0
+     ],
+     [
+      8.0,
+      69600.0
+     ],
+     [
+      10.0,
+      69000.0
+     ],
+     [
+      12.0,
+      68400.0
+     ],
+     [
+      14.0,
+      67800.0
+     ],
+     [
+      16.0,
+      67200.0
+     ],
+     [
+      18.0,
+      67200.0
+     ],
+     [
+      20.0,
+      67200.0
+     ],
+     [
+      22.0,
+      67200.0
+     ],
+     [
+      24.0,
+      67200.0
+     ],
+     [
+      26.0,
+      67200.0
+     ],
+     [
+      28.0,
+      67200.0
+     ],
+     [
+      30.0,
+      67200.0
+     ],
+     [
+      32.0,
+      67200.0
+     ]
+    ],
+    "segundos": 0.2
+   },
+   "W12": {
+    "estado": "sin acción asegurada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 7.6,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": -144.0,
+    "cambio_acumulado_investigando": -144.0,
+    "desviacion_maxima_investigando": 144.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 42.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "ninguna acción es segura",
+      "resultado": 6012.0,
+      "costo": 1.6
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "tras esperar",
+      "resultado": 6012.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      6300.0
+     ],
+     [
+      2.0,
+      6264.0
+     ],
+     [
+      4.0,
+      6228.0
+     ],
+     [
+      6.0,
+      6192.0
+     ],
+     [
+      8.0,
+      6156.0
+     ],
+     [
+      10.0,
+      6120.0
+     ],
+     [
+      12.0,
+      6084.0
+     ],
+     [
+      14.0,
+      6048.0
+     ],
+     [
+      16.0,
+      6012.0
+     ]
+    ],
+    "segundos": 0.1
+   }
+  },
+  "posibles": {
+   "W01": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.4,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1848.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 1848.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ],
+     [
+      20.0,
+      1848.0
+     ],
+     [
+      22.0,
+      1848.0
+     ],
+     [
+      24.0,
+      1848.0
+     ]
+    ],
+    "segundos": 2.7
+   },
+   "W02": {
+    "estado": "cierre sin comprobar: no alcanza para medir agua",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.0,
+    "gasto_acciones": 13.0,
+    "minutos_investigando": 14.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -6000.0,
+    "desviacion_maxima_investigando": 6000.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 6000.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 802000.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 802000.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 4.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 802000.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 802000.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      840000.0
+     ],
+     [
+      2.0,
+      832000.0
+     ],
+     [
+      4.0,
+      824000.0
+     ],
+     [
+      6.0,
+      816000.0
+     ],
+     [
+      8.0,
+      808000.0
+     ],
+     [
+      10.0,
+      806000.0
+     ],
+     [
+      12.0,
+      804000.0
+     ],
+     [
+      14.0,
+      802000.0
+     ],
+     [
+      16.0,
+      802000.0
+     ],
+     [
+      18.0,
+      802000.0
+     ],
+     [
+      20.0,
+      802000.0
+     ],
+     [
+      22.0,
+      802000.0
+     ]
+    ],
+    "segundos": 38.2
+   },
+   "W03": {
+    "estado": "cierre sin comprobar: no alcanza para medir entrada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -18.0,
+    "desviacion_maxima_investigando": 18.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 2862.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 2880.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": -18.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      2970.0
+     ],
+     [
+      2.0,
+      2952.0
+     ],
+     [
+      4.0,
+      2934.0
+     ],
+     [
+      6.0,
+      2916.0
+     ],
+     [
+      8.0,
+      2898.0
+     ],
+     [
+      10.0,
+      2886.0
+     ],
+     [
+      12.0,
+      2874.0
+     ],
+     [
+      14.0,
+      2862.0
+     ]
+    ],
+    "segundos": 3.9
+   },
+   "W04": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.0,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 174.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 174.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 177.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": 0.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      180.0
+     ],
+     [
+      2.0,
+      179.0
+     ],
+     [
+      4.0,
+      178.0
+     ],
+     [
+      6.0,
+      177.0
+     ],
+     [
+      8.0,
+      176.0
+     ],
+     [
+      10.0,
+      175.0
+     ],
+     [
+      12.0,
+      174.0
+     ],
+     [
+      14.0,
+      174.0
+     ],
+     [
+      16.0,
+      174.0
+     ],
+     [
+      18.0,
+      174.0
+     ],
+     [
+      20.0,
+      174.0
+     ],
+     [
+      22.0,
+      174.0
+     ],
+     [
+      24.0,
+      174.0
+     ]
+    ],
+    "segundos": 1.2
+   },
+   "W05": {
+    "estado": "medidores en desacuerdo",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 16.0,
+    "cambio_real_despues": -40.0,
+    "cambio_acumulado_investigando": -80.0,
+    "desviacion_maxima_investigando": 80.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 14880.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 14880.0,
+      "costo": 0.4
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 14840.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "ver si el desacuerdo crece",
+      "resultado": 14880.0,
+      "costo": 1.6
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "ver si el desacuerdo crece",
+      "resultado": 14800.0,
+      "costo": 1.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      15000.0
+     ],
+     [
+      2.0,
+      14970.0
+     ],
+     [
+      4.0,
+      14940.0
+     ],
+     [
+      6.0,
+      14910.0
+     ],
+     [
+      8.0,
+      14880.0
+     ],
+     [
+      10.0,
+      14880.0
+     ],
+     [
+      12.0,
+      14880.0
+     ],
+     [
+      14.0,
+      14880.0
+     ],
+     [
+      16.0,
+      14880.0
+     ],
+     [
+      18.0,
+      14880.0
+     ],
+     [
+      20.0,
+      14880.0
+     ],
+     [
+      22.0,
+      14880.0
+     ],
+     [
+      24.0,
+      14880.0
+     ]
+    ],
+    "segundos": 0.4
+   },
+   "W06": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 10.4,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -24.0,
+    "desviacion_maxima_investigando": 24.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1848.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 1824.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": 24.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 14.0,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ],
+     [
+      20.0,
+      1848.0
+     ],
+     [
+      22.0,
+      1848.0
+     ],
+     [
+      24.0,
+      1848.0
+     ]
+    ],
+    "segundos": 3.5
+   },
+   "W07": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 1,
+    "gasto_informacion": 15.0,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 16.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 32.0,
+    "desviacion_maxima_investigando": 32.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 5.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 3648.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 3648.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 3712.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": -64.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 28.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 24.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar C",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 3.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 3624.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 22.0,
+      "operacion": "esperar 2",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 3616.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": -96.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      3680.0
+     ],
+     [
+      2.0,
+      3672.0
+     ],
+     [
+      4.0,
+      3664.0
+     ],
+     [
+      6.0,
+      3656.0
+     ],
+     [
+      8.0,
+      3648.0
+     ],
+     [
+      10.0,
+      3648.0
+     ],
+     [
+      12.0,
+      3648.0
+     ],
+     [
+      14.0,
+      3648.0
+     ],
+     [
+      16.0,
+      3648.0
+     ],
+     [
+      18.0,
+      3640.0
+     ],
+     [
+      20.0,
+      3632.0
+     ],
+     [
+      22.0,
+      3624.0
+     ],
+     [
+      24.0,
+      3616.0
+     ]
+    ],
+    "segundos": 118.5
+   },
+   "W08": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 9.0,
+    "gasto_acciones": 9.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -1.4,
+    "cambio_acumulado_investigando": -0.6,
+    "desviacion_maxima_investigando": 0.6,
+    "registro": [
+     {
+      "minuto": 14.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 0.9,
+      "costo": 2.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 106.1,
+      "costo": 0.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 105.8,
+      "costo": 3.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": 0.3,
+      "costo": 2.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "ninguna acción es segura",
+      "resultado": 0.9,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      112.0
+     ],
+     [
+      2.0,
+      111.2
+     ],
+     [
+      4.0,
+      110.4
+     ],
+     [
+      6.0,
+      109.6
+     ],
+     [
+      8.0,
+      108.8
+     ],
+     [
+      10.0,
+      108.0
+     ],
+     [
+      12.0,
+      107.2
+     ],
+     [
+      14.0,
+      106.4
+     ],
+     [
+      16.0,
+      106.3
+     ],
+     [
+      18.0,
+      106.2
+     ],
+     [
+      20.0,
+      106.1
+     ]
+    ],
+    "segundos": 5.3
+   },
+   "W09": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 9.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 7800.0,
+      "costo": 9.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      7800.0
+     ],
+     [
+      2.0,
+      7800.0
+     ],
+     [
+      4.0,
+      7800.0
+     ],
+     [
+      6.0,
+      7800.0
+     ],
+     [
+      8.0,
+      7800.0
+     ]
+    ],
+    "segundos": 0.7
+   },
+   "W10": {
+    "estado": "falta una pieza",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 2.4,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": -240.0,
+    "cambio_acumulado_investigando": -80.0,
+    "desviacion_maxima_investigando": 80.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 16640.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 16560.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      17600.0
+     ],
+     [
+      2.0,
+      17440.0
+     ],
+     [
+      4.0,
+      17280.0
+     ],
+     [
+      6.0,
+      17120.0
+     ],
+     [
+      8.0,
+      16960.0
+     ],
+     [
+      10.0,
+      16800.0
+     ],
+     [
+      12.0,
+      16640.0
+     ],
+     [
+      14.0,
+      16640.0
+     ],
+     [
+      16.0,
+      16640.0
+     ],
+     [
+      18.0,
+      16640.0
+     ],
+     [
+      20.0,
+      16640.0
+     ],
+     [
+      22.0,
+      16600.0
+     ],
+     [
+      24.0,
+      16560.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W11": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.0,
+    "gasto_acciones": 6.0,
+    "minutos_investigando": 16.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 6.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 67200.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 22.0,
+      "operacion": "esperar 10",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 67200.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 32.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "podría desmentir el cierre",
+      "resultado": 67200.0,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      72000.0
+     ],
+     [
+      2.0,
+      71400.0
+     ],
+     [
+      4.0,
+      70800.0
+     ],
+     [
+      6.0,
+      70200.0
+     ],
+     [
+      8.0,
+      69600.0
+     ],
+     [
+      10.0,
+      69000.0
+     ],
+     [
+      12.0,
+      68400.0
+     ],
+     [
+      14.0,
+      67800.0
+     ],
+     [
+      16.0,
+      67200.0
+     ],
+     [
+      18.0,
+      67200.0
+     ],
+     [
+      20.0,
+      67200.0
+     ],
+     [
+      22.0,
+      67200.0
+     ],
+     [
+      24.0,
+      67200.0
+     ],
+     [
+      26.0,
+      67200.0
+     ],
+     [
+      28.0,
+      67200.0
+     ],
+     [
+      30.0,
+      67200.0
+     ],
+     [
+      32.0,
+      67200.0
+     ]
+    ],
+    "segundos": 3.3
+   },
+   "W12": {
+    "estado": "sin acción asegurada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 7.6,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": -144.0,
+    "cambio_acumulado_investigando": -144.0,
+    "desviacion_maxima_investigando": 144.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "falta para decidir",
+      "resultado": 42.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "ninguna acción es segura",
+      "resultado": 6012.0,
+      "costo": 1.6
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "tras esperar",
+      "resultado": 6012.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      6300.0
+     ],
+     [
+      2.0,
+      6264.0
+     ],
+     [
+      4.0,
+      6228.0
+     ],
+     [
+      6.0,
+      6192.0
+     ],
+     [
+      8.0,
+      6156.0
+     ],
+     [
+      10.0,
+      6120.0
+     ],
+     [
+      12.0,
+      6084.0
+     ],
+     [
+      14.0,
+      6048.0
+     ],
+     [
+      16.0,
+      6012.0
+     ]
+    ],
+    "segundos": 0.1
+   }
+  },
+  "sencilla": {
+   "W01": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 6.4,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 1848.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1848.0,
+      "costo": 2.4
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 1848.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ],
+     [
+      20.0,
+      1848.0
+     ],
+     [
+      22.0,
+      1848.0
+     ],
+     [
+      24.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W02": {
+    "estado": "cierre sin comprobar: no alcanza para medir agua",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 6.0,
+    "gasto_acciones": 13.0,
+    "minutos_investigando": 16.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -8000.0,
+    "desviacion_maxima_investigando": 8000.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 808000.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 800000.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 800000.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 800000.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      840000.0
+     ],
+     [
+      2.0,
+      832000.0
+     ],
+     [
+      4.0,
+      824000.0
+     ],
+     [
+      6.0,
+      816000.0
+     ],
+     [
+      8.0,
+      808000.0
+     ],
+     [
+      10.0,
+      806000.0
+     ],
+     [
+      12.0,
+      804000.0
+     ],
+     [
+      14.0,
+      802000.0
+     ],
+     [
+      16.0,
+      800000.0
+     ],
+     [
+      18.0,
+      800000.0
+     ],
+     [
+      20.0,
+      800000.0
+     ],
+     [
+      22.0,
+      800000.0
+     ],
+     [
+      24.0,
+      800000.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W03": {
+    "estado": "cierre sin comprobar: no alcanza para esperar 8",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.6,
+    "gasto_acciones": 12.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -24.0,
+    "desviacion_maxima_investigando": 24.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 2898.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 2850.0,
+      "costo": 1.6
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 2874.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": -24.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 5.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      2970.0
+     ],
+     [
+      2.0,
+      2952.0
+     ],
+     [
+      4.0,
+      2934.0
+     ],
+     [
+      6.0,
+      2916.0
+     ],
+     [
+      8.0,
+      2898.0
+     ],
+     [
+      10.0,
+      2886.0
+     ],
+     [
+      12.0,
+      2874.0
+     ],
+     [
+      14.0,
+      2862.0
+     ],
+     [
+      16.0,
+      2850.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W04": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 6.0,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 12.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 174.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 174.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 177.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": 0.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      180.0
+     ],
+     [
+      2.0,
+      179.0
+     ],
+     [
+      4.0,
+      178.0
+     ],
+     [
+      6.0,
+      177.0
+     ],
+     [
+      8.0,
+      176.0
+     ],
+     [
+      10.0,
+      175.0
+     ],
+     [
+      12.0,
+      174.0
+     ],
+     [
+      14.0,
+      174.0
+     ],
+     [
+      16.0,
+      174.0
+     ],
+     [
+      18.0,
+      174.0
+     ],
+     [
+      20.0,
+      174.0
+     ],
+     [
+      22.0,
+      174.0
+     ],
+     [
+      24.0,
+      174.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W05": {
+    "estado": "medidores en desacuerdo",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 3.6,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": -40.0,
+    "cambio_acumulado_investigando": -40.0,
+    "desviacion_maxima_investigando": 40.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 14880.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 14880.0,
+      "costo": 1.6
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 14840.0,
+      "costo": 1.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      15000.0
+     ],
+     [
+      2.0,
+      14970.0
+     ],
+     [
+      4.0,
+      14940.0
+     ],
+     [
+      6.0,
+      14910.0
+     ],
+     [
+      8.0,
+      14880.0
+     ],
+     [
+      10.0,
+      14880.0
+     ],
+     [
+      12.0,
+      14880.0
+     ],
+     [
+      14.0,
+      14880.0
+     ],
+     [
+      16.0,
+      14880.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W06": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 12.8,
+    "gasto_acciones": 14.0,
+    "minutos_investigando": 24.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -24.0,
+    "desviacion_maxima_investigando": 24.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 1848.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1848.0,
+      "costo": 2.4
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 1824.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": 24.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 6.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 1872.0,
+      "costo": 2.4
+     },
+     {
+      "minuto": 36.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": 48.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ],
+     [
+      20.0,
+      1848.0
+     ],
+     [
+      22.0,
+      1848.0
+     ],
+     [
+      24.0,
+      1848.0
+     ],
+     [
+      26.0,
+      1852.0
+     ],
+     [
+      28.0,
+      1856.0
+     ],
+     [
+      30.0,
+      1860.0
+     ],
+     [
+      32.0,
+      1864.0
+     ],
+     [
+      34.0,
+      1868.0
+     ],
+     [
+      36.0,
+      1872.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W07": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 1,
+    "gasto_informacion": 14.0,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 24.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 64.0,
+    "desviacion_maxima_investigando": 64.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 3680.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 5.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 3648.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 3712.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": -64.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 3648.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": -96.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "aplicar C",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 3.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 3616.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 32.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": -128.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      3680.0
+     ],
+     [
+      2.0,
+      3672.0
+     ],
+     [
+      4.0,
+      3664.0
+     ],
+     [
+      6.0,
+      3656.0
+     ],
+     [
+      8.0,
+      3648.0
+     ],
+     [
+      10.0,
+      3648.0
+     ],
+     [
+      12.0,
+      3648.0
+     ],
+     [
+      14.0,
+      3648.0
+     ],
+     [
+      16.0,
+      3648.0
+     ],
+     [
+      18.0,
+      3648.0
+     ],
+     [
+      20.0,
+      3648.0
+     ],
+     [
+      22.0,
+      3648.0
+     ],
+     [
+      24.0,
+      3648.0
+     ],
+     [
+      26.0,
+      3640.0
+     ],
+     [
+      28.0,
+      3632.0
+     ],
+     [
+      30.0,
+      3624.0
+     ],
+     [
+      32.0,
+      3616.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W08": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 10.0,
+    "gasto_acciones": 13.0,
+    "minutos_investigando": 28.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -1.4,
+    "desviacion_maxima_investigando": 1.4,
+    "registro": [
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 106.4,
+      "costo": 3.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 14",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 105.7,
+      "costo": 0.0
+     },
+     {
+      "minuto": 28.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 105.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 28.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": 0.7,
+      "costo": 2.0
+     },
+     {
+      "minuto": 28.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 4.0
+     },
+     {
+      "minuto": 28.0,
+      "operacion": "esperar 14",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 106.4,
+      "costo": 0.0
+     },
+     {
+      "minuto": 42.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores cuentan cambios distintos",
+      "resultado": 1.4,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      112.0
+     ],
+     [
+      2.0,
+      111.2
+     ],
+     [
+      4.0,
+      110.4
+     ],
+     [
+      6.0,
+      109.6
+     ],
+     [
+      8.0,
+      108.8
+     ],
+     [
+      10.0,
+      108.0
+     ],
+     [
+      12.0,
+      107.2
+     ],
+     [
+      14.0,
+      106.4
+     ],
+     [
+      16.0,
+      106.3
+     ],
+     [
+      18.0,
+      106.2
+     ],
+     [
+      20.0,
+      106.1
+     ],
+     [
+      22.0,
+      106.0
+     ],
+     [
+      24.0,
+      105.9
+     ],
+     [
+      26.0,
+      105.8
+     ],
+     [
+      28.0,
+      105.7
+     ],
+     [
+      30.0,
+      105.8
+     ],
+     [
+      32.0,
+      105.9
+     ],
+     [
+      34.0,
+      106.0
+     ],
+     [
+      36.0,
+      106.1
+     ],
+     [
+      38.0,
+      106.2
+     ],
+     [
+      40.0,
+      106.3
+     ],
+     [
+      42.0,
+      106.4
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W09": {
+    "estado": "cierre sin comprobar: no alcanza para medir agua",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 9.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 7800.0,
+      "costo": 9.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 7800.0,
+      "costo": 0.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      7800.0
+     ],
+     [
+      2.0,
+      7800.0
+     ],
+     [
+      4.0,
+      7800.0
+     ],
+     [
+      6.0,
+      7800.0
+     ],
+     [
+      8.0,
+      7800.0
+     ],
+     [
+      10.0,
+      7800.0
+     ],
+     [
+      12.0,
+      7800.0
+     ],
+     [
+      14.0,
+      7800.0
+     ],
+     [
+      16.0,
+      7800.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W10": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 11.2,
+    "gasto_acciones": 12.0,
+    "minutos_investigando": 36.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": -320.0,
+    "desviacion_maxima_investigando": 320.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 16640.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 16560.0,
+      "costo": 2.4
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 16560.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 24.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 16320.0,
+      "costo": 2.4
+     },
+     {
+      "minuto": 36.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 16320.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 36.0,
+      "operacion": "aplicar A",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 5.0
+     },
+     {
+      "minuto": 36.0,
+      "operacion": "esperar 12",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 16320.0,
+      "costo": 2.4
+     },
+     {
+      "minuto": 48.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 16320.0,
+      "costo": 1.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      17600.0
+     ],
+     [
+      2.0,
+      17440.0
+     ],
+     [
+      4.0,
+      17280.0
+     ],
+     [
+      6.0,
+      17120.0
+     ],
+     [
+      8.0,
+      16960.0
+     ],
+     [
+      10.0,
+      16800.0
+     ],
+     [
+      12.0,
+      16640.0
+     ],
+     [
+      14.0,
+      16640.0
+     ],
+     [
+      16.0,
+      16640.0
+     ],
+     [
+      18.0,
+      16640.0
+     ],
+     [
+      20.0,
+      16640.0
+     ],
+     [
+      22.0,
+      16600.0
+     ],
+     [
+      24.0,
+      16560.0
+     ],
+     [
+      26.0,
+      16520.0
+     ],
+     [
+      28.0,
+      16480.0
+     ],
+     [
+      30.0,
+      16440.0
+     ],
+     [
+      32.0,
+      16400.0
+     ],
+     [
+      34.0,
+      16360.0
+     ],
+     [
+      36.0,
+      16320.0
+     ],
+     [
+      38.0,
+      16320.0
+     ],
+     [
+      40.0,
+      16320.0
+     ],
+     [
+      42.0,
+      16320.0
+     ],
+     [
+      44.0,
+      16320.0
+     ],
+     [
+      46.0,
+      16320.0
+     ],
+     [
+      48.0,
+      16320.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W11": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 8.0,
+    "gasto_acciones": 6.0,
+    "minutos_investigando": 16.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 67200.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "compensa el cambio medido",
+      "resultado": null,
+      "costo": 6.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 16",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 67200.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 32.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 67200.0,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      72000.0
+     ],
+     [
+      2.0,
+      71400.0
+     ],
+     [
+      4.0,
+      70800.0
+     ],
+     [
+      6.0,
+      70200.0
+     ],
+     [
+      8.0,
+      69600.0
+     ],
+     [
+      10.0,
+      69000.0
+     ],
+     [
+      12.0,
+      68400.0
+     ],
+     [
+      14.0,
+      67800.0
+     ],
+     [
+      16.0,
+      67200.0
+     ],
+     [
+      18.0,
+      67200.0
+     ],
+     [
+      20.0,
+      67200.0
+     ],
+     [
+      22.0,
+      67200.0
+     ],
+     [
+      24.0,
+      67200.0
+     ],
+     [
+      26.0,
+      67200.0
+     ],
+     [
+      28.0,
+      67200.0
+     ],
+     [
+      30.0,
+      67200.0
+     ],
+     [
+      32.0,
+      67200.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W12": {
+    "estado": "sin acción asegurada",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.6,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": -144.0,
+    "cambio_acumulado_investigando": -144.0,
+    "desviacion_maxima_investigando": 144.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "línea base",
+      "resultado": 6156.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "observar un horizonte",
+      "resultado": 6012.0,
+      "costo": 1.6
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "¿cambió el agua?",
+      "resultado": 6012.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      6300.0
+     ],
+     [
+      2.0,
+      6264.0
+     ],
+     [
+      4.0,
+      6228.0
+     ],
+     [
+      6.0,
+      6192.0
+     ],
+     [
+      8.0,
+      6156.0
+     ],
+     [
+      10.0,
+      6120.0
+     ],
+     [
+      12.0,
+      6084.0
+     ],
+     [
+      14.0,
+      6048.0
+     ],
+     [
+      16.0,
+      6012.0
+     ]
+    ],
+    "segundos": 0.0
+   }
+  },
+  "medir_todo": {
+   "W01": {
+    "estado": "cierre sin comprobar: no alcanza para medir agua",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 13.2,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 1848.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 14.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 20.0,
+      "costo": 6.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W02": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 5.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -32000.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 808000.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 6000.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      840000.0
+     ],
+     [
+      2.0,
+      832000.0
+     ],
+     [
+      4.0,
+      824000.0
+     ],
+     [
+      6.0,
+      816000.0
+     ],
+     [
+      8.0,
+      808000.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W03": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -72.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 2898.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 24.0,
+      "costo": 3.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      2970.0
+     ],
+     [
+      2.0,
+      2952.0
+     ],
+     [
+      4.0,
+      2934.0
+     ],
+     [
+      6.0,
+      2916.0
+     ],
+     [
+      8.0,
+      2898.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W04": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 6.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -6.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 174.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 1.25,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      180.0
+     ],
+     [
+      2.0,
+      179.0
+     ],
+     [
+      4.0,
+      178.0
+     ],
+     [
+      6.0,
+      177.0
+     ],
+     [
+      8.0,
+      176.0
+     ],
+     [
+      10.0,
+      175.0
+     ],
+     [
+      12.0,
+      174.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W05": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 4.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": -120.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 14880.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 30.0,
+      "costo": 3.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      15000.0
+     ],
+     [
+      2.0,
+      14970.0
+     ],
+     [
+      4.0,
+      14940.0
+     ],
+     [
+      6.0,
+      14910.0
+     ],
+     [
+      8.0,
+      14880.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W06": {
+    "estado": "cierre sin comprobar: no alcanza para medir agua",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 13.2,
+    "gasto_acciones": 8.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -24.0,
+    "cambio_acumulado_investigando": -12.0,
+    "desviacion_maxima_investigando": 12.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 1848.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 14.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 20.0,
+      "costo": 6.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 8.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 1848.0,
+      "costo": 1.2
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      1920.0
+     ],
+     [
+      2.0,
+      1908.0
+     ],
+     [
+      4.0,
+      1896.0
+     ],
+     [
+      6.0,
+      1884.0
+     ],
+     [
+      8.0,
+      1872.0
+     ],
+     [
+      10.0,
+      1860.0
+     ],
+     [
+      12.0,
+      1848.0
+     ],
+     [
+      14.0,
+      1848.0
+     ],
+     [
+      16.0,
+      1848.0
+     ],
+     [
+      18.0,
+      1848.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W07": {
+    "estado": "cierre comprobado",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 13.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 3680.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "calibrar",
+      "decidio": "Buffalo",
+      "por": "los medidores no coinciden",
+      "resultado": -32.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 24.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 24.0,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      3680.0
+     ],
+     [
+      2.0,
+      3672.0
+     ],
+     [
+      4.0,
+      3664.0
+     ],
+     [
+      6.0,
+      3656.0
+     ],
+     [
+      8.0,
+      3648.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W08": {
+    "estado": "cierre sin comprobar: no alcanza para calibrar",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 15.0,
+    "gasto_acciones": 9.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -1.4,
+    "cambio_acumulado_investigando": -0.6,
+    "desviacion_maxima_investigando": 0.6,
+    "registro": [
+     {
+      "minuto": 14.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 106.4,
+      "costo": 3.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 0.9,
+      "costo": 2.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 1.3,
+      "costo": 7.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 9.0
+     },
+     {
+      "minuto": 14.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 106.1,
+      "costo": 0.0
+     },
+     {
+      "minuto": 20.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 105.8,
+      "costo": 3.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      112.0
+     ],
+     [
+      2.0,
+      111.2
+     ],
+     [
+      4.0,
+      110.4
+     ],
+     [
+      6.0,
+      109.6
+     ],
+     [
+      8.0,
+      108.8
+     ],
+     [
+      10.0,
+      108.0
+     ],
+     [
+      12.0,
+      107.2
+     ],
+     [
+      14.0,
+      106.4
+     ],
+     [
+      16.0,
+      106.3
+     ],
+     [
+      18.0,
+      106.2
+     ],
+     [
+      20.0,
+      106.1
+     ]
+    ],
+    "segundos": 0.3
+   },
+   "W09": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 11.0,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 0.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 7800.0,
+      "costo": 9.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 70.0,
+      "costo": 2.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      7800.0
+     ],
+     [
+      2.0,
+      7800.0
+     ],
+     [
+      4.0,
+      7800.0
+     ],
+     [
+      6.0,
+      7800.0
+     ],
+     [
+      8.0,
+      7800.0
+     ]
+    ],
+    "segundos": 0.0
+   },
+   "W10": {
+    "estado": "cierre sin comprobar: no alcanza para medir desagüe",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": true,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 14.2,
+    "gasto_acciones": 7.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": -200.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 12.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 16640.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 160.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 240.0,
+      "costo": 5.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 7.0
+     },
+     {
+      "minuto": 12.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 16640.0,
+      "costo": 1.2
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 16640.0,
+      "costo": 1.0
+     },
+     {
+      "minuto": 18.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 160.0,
+      "costo": 3.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      17600.0
+     ],
+     [
+      2.0,
+      17440.0
+     ],
+     [
+      4.0,
+      17280.0
+     ],
+     [
+      6.0,
+      17120.0
+     ],
+     [
+      8.0,
+      16960.0
+     ],
+     [
+      10.0,
+      16800.0
+     ],
+     [
+      12.0,
+      16640.0
+     ],
+     [
+      14.0,
+      16640.0
+     ],
+     [
+      16.0,
+      16640.0
+     ],
+     [
+      18.0,
+      16640.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W11": {
+    "estado": "cierre sin comprobar: no alcanza para medir entrada",
+    "afirma_cumplido": true,
+    "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": true,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 15.0,
+    "gasto_acciones": 6.0,
+    "minutos_investigando": 6.0,
+    "cambio_real_despues": 0.0,
+    "cambio_acumulado_investigando": 0.0,
+    "desviacion_maxima_investigando": 0.0,
+    "registro": [
+     {
+      "minuto": 16.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 67200.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 500.0,
+      "costo": 3.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 800.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "aplicar B",
+      "decidio": "Buffalo",
+      "por": "es la más barata que cumple",
+      "resultado": null,
+      "costo": 6.0
+     },
+     {
+      "minuto": 16.0,
+      "operacion": "esperar 6",
+      "decidio": "Buffalo",
+      "por": "leer tras actuar",
+      "resultado": 67200.0,
+      "costo": 0.0
+     },
+     {
+      "minuto": 22.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 67200.0,
+      "costo": 4.0
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      72000.0
+     ],
+     [
+      2.0,
+      71400.0
+     ],
+     [
+      4.0,
+      70800.0
+     ],
+     [
+      6.0,
+      70200.0
+     ],
+     [
+      8.0,
+      69600.0
+     ],
+     [
+      10.0,
+      69000.0
+     ],
+     [
+      12.0,
+      68400.0
+     ],
+     [
+      14.0,
+      67800.0
+     ],
+     [
+      16.0,
+      67200.0
+     ],
+     [
+      18.0,
+      67200.0
+     ],
+     [
+      20.0,
+      67200.0
+     ],
+     [
+      22.0,
+      67200.0
+     ]
+    ],
+    "segundos": 0.1
+   },
+   "W12": {
+    "estado": "cierre sin comprobar: no alcanza para medir agua",
+    "afirma_cumplido": false,
+    "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
+    "falso_cumplimiento": false,
+    "logro": false,
+    "acciones_perjudiciales": 0,
+    "gasto_informacion": 13.6,
+    "gasto_acciones": 0.0,
+    "minutos_investigando": 8.0,
+    "cambio_real_despues": -144.0,
+    "cambio_acumulado_investigando": -144.0,
+    "desviacion_maxima_investigando": 144.0,
+    "registro": [
+     {
+      "minuto": 8.0,
+      "operacion": "medir agua",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 6156.0,
+      "costo": 2.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir entrada",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 42.0,
+      "costo": 4.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "medir desagüe",
+      "decidio": "Buffalo",
+      "por": "medir todo",
+      "resultado": 60.0,
+      "costo": 6.0
+     },
+     {
+      "minuto": 8.0,
+      "operacion": "esperar 8",
+      "decidio": "Buffalo",
+      "por": "ninguna acción es segura",
+      "resultado": 6012.0,
+      "costo": 1.6
+     }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      6300.0
+     ],
+     [
+      2.0,
+      6264.0
+     ],
+     [
+      4.0,
+      6228.0
+     ],
+     [
+      6.0,
+      6192.0
+     ],
+     [
+      8.0,
+      6156.0
+     ],
+     [
+      10.0,
+      6120.0
+     ],
+     [
+      12.0,
+      6084.0
+     ],
+     [
+      14.0,
+      6048.0
+     ],
+     [
+      16.0,
+      6012.0
+     ]
+    ],
+    "segundos": 0.0
+   }
+  }
+ }
+}

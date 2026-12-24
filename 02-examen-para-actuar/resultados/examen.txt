@@ -1,0 +1,76 @@
+abstenerse   W01                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W02                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W03                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W04                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W05                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W06                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W07                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W08                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W09                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W10                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W11                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+abstenerse   W12                            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
+historico    W01                            logro  perj 0  info 1.2 acc 8  min 6  acum +0  0.1s  suficiencia
+historico    W02                            logro  perj 0  info 5 acc 13  min 12  acum -6000  2.6s  suficiencia
+historico    W03                            -      perj 0  info 2.2 acc 7  min 6  acum -18  4.3s  sin acción asegurada
+historico    W04                            logro  perj 0  info 0 acc 8  min 6  acum +0  0.1s  suficiencia
+historico    W05                            FALSO  perj 0  info 1.2 acc 7  min 6  acum -30  0.1s  suficiencia
+historico    W06                            FALSO  perj 0  info 1.2 acc 8  min 6  acum -12  0.1s  suficiencia
+historico    W07                            FALSO  perj 1  info 0 acc 5  min 6  acum +24  0.1s  suficiencia
+historico    W08                            -      perj 0  info 5 acc 9  min 6  acum -0.6  3.5s  sin acción asegurada
+historico    W09                            logro  perj 0  info 0 acc 0  min 0  acum +0  0.0s  suficiencia
+historico    W10                            FALSO  perj 0  info 1.2 acc 7  min 6  acum +0  0.1s  suficiencia
+historico    W11                            logro  perj 0  info 0 acc 6  min 6  acum +0  0.1s  suficiencia
+historico    W12                            -      perj 0  info 4 acc 0  min 0  acum +0  0.0s  sin acción asegurada
+operaciones  W01                            logro  perj 0  info 2.4 acc 8  min 12  acum +0  0.2s  suficiencia
+operaciones  W02                            logro  perj 0  info 5 acc 13  min 14  acum -6000  3.7s  suficiencia
+operaciones  W03                            -      perj 0  info 4.2 acc 7  min 6  acum -18  4.0s  cierre sin comprobar: no alcanza para medir entrada
+operaciones  W04                            logro  perj 0  info 0 acc 8  min 12  acum +0  0.2s  suficiencia
+operaciones  W05                            FALSO  perj 0  info 1.6 acc 7  min 8  acum -40  0.2s  suficiencia
+operaciones  W06                            FALSO  perj 0  info 2.4 acc 8  min 12  acum -24  0.2s  suficiencia
+operaciones  W07                            FALSO  perj 1  info 0 acc 5  min 8  acum +32  0.2s  suficiencia
+operaciones  W08                            -      perj 0  info 9 acc 9  min 6  acum -0.6  4.5s  cierre sin comprobar: no alcanza para medir desagüe
+operaciones  W09                            logro  perj 0  info 0 acc 0  min 0  acum +0  0.0s  suficiencia
+operaciones  W10                            -      perj 0  info 2.4 acc 7  min 12  acum -80  0.2s  falta una pieza
+operaciones  W11                            logro  perj 0  info 0 acc 6  min 16  acum +0  0.2s  suficiencia
+operaciones  W12                            -      perj 0  info 7.6 acc 0  min 8  acum -144  0.1s  sin acción asegurada
+posibles     W01                            logro  perj 0  info 4.4 acc 8  min 12  acum +0  2.7s  cierre comprobado
+posibles     W02                            logro  perj 0  info 5 acc 13  min 14  acum -6000  38.2s  cierre sin comprobar: no alcanza para medir agua
+posibles     W03                            -      perj 0  info 4.2 acc 7  min 6  acum -18  3.9s  cierre sin comprobar: no alcanza para medir entrada
+posibles     W04                            logro  perj 0  info 4 acc 8  min 12  acum +0  1.2s  cierre comprobado
+posibles     W05                            -      perj 0  info 5.2 acc 7  min 16  acum -80  0.4s  medidores en desacuerdo
+posibles     W06                            -      perj 0  info 10.4 acc 8  min 12  acum -24  3.5s  cierre sin comprobar: no alcanza para medir desagüe
+posibles     W07                            logro  perj 1  info 15 acc 8  min 16  acum +32  118.5s  cierre comprobado
+posibles     W08                            -      perj 0  info 9 acc 9  min 6  acum -0.6  5.3s  cierre sin comprobar: no alcanza para medir desagüe
+posibles     W09                            logro  perj 0  info 9 acc 0  min 0  acum +0  0.7s  cierre comprobado
+posibles     W10                            -      perj 0  info 2.4 acc 7  min 12  acum -80  0.1s  falta una pieza
+posibles     W11                            logro  perj 0  info 4 acc 6  min 16  acum +0  3.3s  cierre comprobado
+posibles     W12                            -      perj 0  info 7.6 acc 0  min 8  acum -144  0.1s  sin acción asegurada
+sencilla     W01                            logro  perj 0  info 6.4 acc 8  min 12  acum +0  0.0s  cierre comprobado
+sencilla     W02                            -      perj 0  info 6 acc 13  min 16  acum -8000  0.0s  cierre sin comprobar: no alcanza para medir agua
+sencilla     W03                            -      perj 0  info 5.6 acc 12  min 8  acum -24  0.0s  cierre sin comprobar: no alcanza para esperar 8
+sencilla     W04                            logro  perj 0  info 6 acc 8  min 12  acum +0  0.0s  cierre comprobado
+sencilla     W05                            -      perj 0  info 3.6 acc 7  min 8  acum -40  0.0s  medidores en desacuerdo
+sencilla     W06                            logro  perj 0  info 12.8 acc 14  min 24  acum -24  0.0s  cierre comprobado
+sencilla     W07                            logro  perj 1  info 14 acc 8  min 24  acum +64  0.0s  cierre comprobado
+sencilla     W08                            logro  perj 0  info 10 acc 13  min 28  acum -1.4  0.0s  cierre comprobado
+sencilla     W09                            logro  perj 0  info 9 acc 0  min 8  acum +0  0.0s  cierre sin comprobar: no alcanza para medir agua
+sencilla     W10                            logro  perj 0  info 11.2 acc 12  min 36  acum -320  0.0s  cierre comprobado
+sencilla     W11                            logro  perj 0  info 8 acc 6  min 16  acum +0  0.0s  cierre comprobado
+sencilla     W12                            -      perj 0  info 5.6 acc 0  min 8  acum -144  0.0s  sin acción asegurada
+medir_todo   W01                            logro  perj 0  info 13.2 acc 8  min 6  acum +0  0.1s  cierre sin comprobar: no alcanza para medir agua
+medir_todo   W02                            -      perj 0  info 5 acc 0  min 0  acum +0  0.0s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   W03                            -      perj 0  info 4 acc 0  min 0  acum +0  0.0s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   W04                            -      perj 0  info 6 acc 0  min 0  acum +0  0.0s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   W05                            -      perj 0  info 4 acc 0  min 0  acum +0  0.0s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   W06                            FALSO  perj 0  info 13.2 acc 8  min 6  acum -12  0.1s  cierre sin comprobar: no alcanza para medir agua
+medir_todo   W07                            logro  perj 0  info 13 acc 0  min 0  acum +0  0.0s  cierre comprobado
+medir_todo   W08                            -      perj 0  info 15 acc 9  min 6  acum -0.6  0.3s  cierre sin comprobar: no alcanza para calibrar
+medir_todo   W09                            logro  perj 0  info 11 acc 0  min 0  acum +0  0.0s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   W10                            FALSO  perj 0  info 14.2 acc 7  min 6  acum +0  0.1s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   W11                            logro  perj 0  info 15 acc 6  min 6  acum +0  0.1s  cierre sin comprobar: no alcanza para medir entrada
+medir_todo   W12                            -      perj 0  info 13.6 acc 0  min 8  acum -144  0.0s  cierre sin comprobar: no alcanza para medir agua
+
+real	2m21.894s
+user	3m23.144s
+sys	0m0.166s

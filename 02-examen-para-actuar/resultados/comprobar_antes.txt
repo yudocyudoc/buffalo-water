@@ -1,0 +1,15 @@
+
+mundos_e1.py  presupuesto propio
+sencilla             aciertos 10/12  falsos 0  perjudiciales 1  info 8.18  fallan: {'W02': ('inconclusa', 'cierre sin comprobar: no alcanza para medir agua'), 'W03': ('inconclusa', 'cierre sin comprobar: no alcanza para esperar 8')}
+patrón sin revisar   aciertos 10/12  falsos 0  perjudiciales 1  info 6.60  fallan: {'W03': ('inconclusa', 'cierre sin comprobar: no alcanza para esperar 8'), 'W10': ('inconclusa', 'cierre sin comprobar: no alcanza para calibrar')}
+patrón primero       aciertos 10/12  falsos 0  perjudiciales 0  info 6.43  fallan: {'W03': ('inconclusa', 'cierre sin comprobar: no alcanza para esperar 8'), 'W10': ('inconclusa', 'cierre sin comprobar: no alcanza para calibrar')}
+
+Buffalo-E1-v0.2.1/mundos_conocidos.py  presupuesto 15
+sencilla             aciertos 14/14  falsos 0  perjudiciales 0  info 3.36  fallan: {}
+patrón sin revisar   aciertos 14/14  falsos 0  perjudiciales 0  info 4.71  fallan: {}
+patrón primero       aciertos 14/14  falsos 0  perjudiciales 0  info 4.71  fallan: {}
+
+Buffalo-E1-v0.2.1/mundos_conocidos.py  presupuesto 6
+sencilla             aciertos 14/14  falsos 0  perjudiciales 0  info 3.36  fallan: {}
+patrón sin revisar   aciertos 13/14  falsos 0  perjudiciales 0  info 4.57  fallan: {'M7': ('inconclusa', 'cierre sin comprobar: no alcanza para calibrar')}
+patrón primero       aciertos 13/14  falsos 0  perjudiciales 0  info 4.57  fallan: {'M7': ('inconclusa', 'cierre sin comprobar: no alcanza para calibrar')}

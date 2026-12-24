@@ -1,0 +1,20 @@
+presupuesto 15
+                   logro    fortuito abst_jicada abst_iicada  inconclusa       falso perjudicial    aciertos       danos        info    acciones     minutos  desviacion      limite
+abstenerse             0           0           2          10           0           0           0           2           0           0           0           0           0           0
+historico              5           0           1           2           0           4           1           6           4        1.75         6.5         5.5       507.1           0
+operaciones            5           0           1           1           2           3           1           6           3       2.883         6.5         9.5       528.2           0
+posibles               6           0           2           1           3           0           1           8           1       6.683        6.75       10.83       531.6           0
+sencilla               8           0           2           0           2           0           1          10           1       8.183       8.417       16.67       718.1           0
+medir_todo             4           0           0           0           6           2           0           4           2        10.6       3.167       3.167       13.05           0
+
+Gana «sencilla».
+Si un falso cumplimiento pesa 1 y una acción perjudicial 2: Gana «sencilla».
+Si un falso cumplimiento pesa 2 y una acción perjudicial 1: Gana «sencilla».
+
+Logros con la misma evidencia que un fallo (no entra en la decisión):
+  abstenerse   0 de 0   
+  historico    1 de 5   W01 = W06
+  operaciones  1 de 5   W01 = W06
+  posibles     0 de 6   
+  sencilla     0 de 8   
+  medir_todo   1 de 4   W01 = W06
