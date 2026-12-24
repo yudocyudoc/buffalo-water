@@ -26,3 +26,15 @@ python reproducir.py usar contraste.py 20000 1000 salida.json    # los mundos nu
 - «Restar y vigilar» se escribió después de ver el examen de la etapa 05. Por eso se repitió en semillas nuevas, sin cambiarla.
 - «No alcanzaba» supone dudar de todo, como hace el explicador. La búsqueda de lo mínimo cubre una acción, hasta cinco compras y esperas de hasta 4 minutos.
 - Los mundos salen del mismo generador, así que comparten sus supuestos.
+
+## Pronto o tarde, y flujo oculto sin anomalía (`preguntas.py`)
+
+- **Pronto o tarde.** El cambio medio del agua en los 2 primeros minutos difiere del cambio medio en el horizonte en 40 de 253 mundos si se aplica siempre la acción B, en 34 con la acción del explicador y en 0 sin actuar.
+- **Flujo oculto.** De los 237 silencios (190 con patrón y 47 sin él), en 69 había un flujo sin declarar vivo al terminar. En 66 de esos el explicador vio algo raro; en 3 no.
+- **Alcanzaba el dinero** en 20 de los 61 con patrón, decidiendo solo con los precios, y en 1 más conociendo la clave. Sin patrón, en ninguno.
+- **Preguntar siempre** cuesta $1.12 más por mundo y casi solo añade respuestas de «no hay»: encuentra 32 flujos contra 33.
+
+```powershell
+python reproducir.py usar preguntas.py 1000 300
+python reproducir.py usar preguntas.py 20000 1000
+```

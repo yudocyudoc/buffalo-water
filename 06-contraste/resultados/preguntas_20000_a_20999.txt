@@ -1,0 +1,41 @@
+1000 mundos, 879 con patrón
+
+== 1. PRONTO Y TARDE (mundos con patrón donde difiere el cambio del agua)
+  acción del explicador        {'media 0-2 contra media del horizonte': 104, 'media 0-2 contra los dos últimos minutos': 103, 'algún cambio después del minuto 2': 95, 'algún cambio en el horizonte': 104}
+  acción según la pendiente    {'media 0-2 contra media del horizonte': 100, 'media 0-2 contra los dos últimos minutos': 99, 'algún cambio después del minuto 2': 91, 'algún cambio en el horizonte': 100}
+  siempre B                    {'media 0-2 contra media del horizonte': 130, 'media 0-2 contra los dos últimos minutos': 129, 'algún cambio después del minuto 2': 117, 'algún cambio en el horizonte': 130}
+  sin actuar                   {'media 0-2 contra media del horizonte': 0, 'media 0-2 contra los dos últimos minutos': 0, 'algún cambio después del minuto 2': 0, 'algún cambio en el horizonte': 0}
+  Explicador donde difieren y actuó (104):
+     qué acaba de ocurrir {'acierta': 74, 'calla': 30}
+     qué ocurre ahora {'FALSO': 5, 'acierta': 38, 'acierta, sin comprobar hasta el final': 13, 'calla': 48}
+     llegó al final del horizonte 83; afirmó bien el agua en todos sus tramos 49
+     lo último que afirmó, ¿sigue igual otro horizonte? {False: 7, None: 48, True: 49}
+  Explicador donde no difieren y actuó (641):
+     qué acaba de ocurrir {'acierta': 629, 'calla': 12}
+     qué ocurre ahora {'acierta': 509, 'acierta, sin comprobar hasta el final': 116, 'calla': 16}
+     llegó al final del horizonte 587; afirmó bien el agua en todos sus tramos 586
+     lo último que afirmó, ¿sigue igual otro horizonte? {None: 16, True: 625}
+
+== 2. FLUJO OCULTO
+  con patrón: silencios 637 | flujo programado 284, en el lapso juzgado 217, vivo alguna vez 221, vivo al terminar 221
+    programado pero nunca vivo: 63, sin haber actuado 58
+    SÍ había al terminar (221): vio algo raro / no 213 / 8 | alcanzaba sin la clave 49, y de esos sin nada raro 4 | alcanzaba solo con la clave 1 | lo afirmó en un tramo anterior 10
+    NO había al terminar (416): vio algo raro / no 174 / 242 | alcanzaba sin la clave 145, y de esos sin nada raro 124 | alcanzaba solo con la clave 2 | lo afirmó en un tramo anterior 1
+    con flujo vivo, sin nada raro: [(20397, 6, 14.4, False), (20415, 20, 15.0, True), (20488, 10, 11.0, False), (20549, 10, 14.4, False), (20579, 6, 13.0, False), (20652, 15, 12.0, True), (20791, 15, 10.0, True), (20985, 15, 9.0, True)]
+  sin patrón: silencios 121 | flujo programado 43, en el lapso juzgado 21, vivo alguna vez 21, vivo al terminar 21
+    programado pero nunca vivo: 22, sin haber actuado 22
+    SÍ había al terminar (21): vio algo raro / no 20 / 1 | alcanzaba sin la clave 0, y de esos sin nada raro 0 | alcanzaba solo con la clave 0 | lo afirmó en un tramo anterior 0
+    NO había al terminar (100): vio algo raro / no 71 / 29 | alcanzaba sin la clave 0, y de esos sin nada raro 0 | alcanzaba solo con la clave 0 | lo afirmó en un tramo anterior 0
+    con flujo vivo, sin nada raro: [(20258, 10, 11.4, False)]
+  flujo vivo sin nada raro, en todos los mundos: 9 de 365 | preguntando siempre lo encuentra en: [20415, 20652, 20791, 20985]
+
+== 3. INVESTIGAR SIEMPRE (flujo sin declarar: acierta / calla / falso; agua: acierta / falso)
+  con patrón explicador                        242 / 637 /  0 | agua  815 /  0 | había  340, encontró  123 | gasto   9.42 | minutos  11.5
+  con patrón explicador que pregunta siempre   374 / 505 /  0 | agua  815 /  0 | había  338, encontró  125 | gasto  10.66 | minutos  11.5
+  con patrón restar y vigilar                  394 / 485 /  0 | agua  825 /  0 | había  342, encontró  133 | gasto  10.60 | minutos  11.2
+  con patrón restar al terminar                422 / 457 /  0 | agua  422 /  0 | había  164, encontró  164 | gasto   9.59 | minutos  11.6
+  con patrón según los precios                 436 / 443 /  0 | agua  833 /  0 | había  340, encontró  172 | gasto   9.78 | minutos  11.3
+  sin patrón explicador                          0 / 121 /  0 | agua    0 /  0 | había   21, encontró    0 | gasto   5.41 | minutos  12.1
+  sin patrón explicador que pregunta siempre     0 / 121 /  0 | agua    0 /  0 | había   21, encontró    0 | gasto   5.41 | minutos  12.1
+  sin patrón creer a los dos medidores          27 /  94 /  0 | agua    0 /  0 | había    6, encontró    2 | gasto   9.55 | minutos  12.3
+  sin nada raro y con patrón: 250 | medir los dos flujos cuesta en promedio 8.54 | alcanzaba lo que sobró en 95 | con flujo vivo 8
