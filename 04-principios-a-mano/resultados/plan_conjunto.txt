@@ -1,0 +1,75 @@
+
+== W06 esperando 2
+   calibrar en t=12: 1848 (error 0)   gasto 2
+   esperar 2 lectura 1848.0
+   calibrar en t=14: 1844 (error 4)   gasto 4.4
+   9 explicaciones; las 7 de 2 falla(s): ['el medidor tiene un error fijo; el medidor se desvía desde el principio', 'la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-2.0, -2.0)} real -2.0 gasto 4.4
+      ('entrada',) $4 separa 0 de 36 pares | alcanza
+      ('desagüe',) $6 separa 0 de 36 pares | alcanza
+      ('entrada', 'desagüe') $10 separa 14 de 36 pares | alcanza
+   entrada en t=14: 14   gasto 8.4
+   desagüe en t=14: 14   gasto 14.4
+   31 explicaciones; las 2 de 2 falla(s): ['la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-2.0, -2.0)} real -2.0 gasto 14.4
+
+== W06 esperando 12
+   calibrar en t=12: 1848 (error 0)   gasto 2
+   esperar 12 lectura 1848.0
+   calibrar en t=24: 1824 (error 24)   gasto 6.4
+   9 explicaciones; las 7 de 2 falla(s): ['el medidor tiene un error fijo; el medidor se desvía desde el principio', 'la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-2.0, -2.0)} real -2.0 gasto 6.4
+      ('entrada',) $4 separa 0 de 36 pares | alcanza
+      ('desagüe',) $6 separa 0 de 36 pares | alcanza
+      ('entrada', 'desagüe') $10 separa 14 de 36 pares | NO alcanza
+
+== W08 esperando 2
+   calibrar en t=14: 106.4 (error 0)   gasto 2
+   esperar 2 lectura 106.3
+   calibrar en t=16: 106.2 (error 0.1)   gasto 4
+   17 explicaciones; las 6 de 2 falla(s): ['la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-0.1, -0.1)} real -0.1 gasto 4.0
+      ('entrada',) $2 separa 0 de 136 pares | alcanza
+      ('desagüe',) $7 separa 0 de 136 pares | alcanza
+      ('entrada', 'desagüe') $9 separa 56 de 136 pares | alcanza
+   entrada en t=16: 0.9   gasto 6
+   desagüe en t=16: 0.9   gasto 13
+   55 explicaciones; las 2 de 2 falla(s): ['la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-0.1, -0.1)} real -0.1 gasto 13.0
+
+== W08 esperando 14
+   calibrar en t=14: 106.4 (error 0)   gasto 2
+   esperar 14 lectura 105.7
+   calibrar en t=28: 105 (error 0.7)   gasto 4
+   17 explicaciones; las 6 de 2 falla(s): ['la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)', '«desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-0.1, -0.1)} real -0.1 gasto 4.0
+      ('entrada',) $2 separa 0 de 136 pares | alcanza
+      ('desagüe',) $7 separa 0 de 136 pares | alcanza
+      ('entrada', 'desagüe') $9 separa 56 de 136 pares | alcanza
+   entrada en t=28: 0.9   gasto 6
+   desagüe en t=28: 0.9   gasto 13
+   55 explicaciones; las 2 de 2 falla(s): ['la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)', 'el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)']
+   balance {(-0.1, -0.1)} real -0.1 gasto 13.0
+
+== W10 esperando 2
+   calibrar en t=12: 16640 (error 0)   gasto 2
+   esperar 2 lectura 16640.0
+   calibrar en t=14: 16640 (error 0)   gasto 4.4
+   1 explicaciones; las 1 de 0 falla(s): ['nada fuera de lo previsto']
+   balance {(0.0, 0.0)} real 0.0 gasto 4.4
+   todo normal: nada que explicar todavía
+
+== W10 esperando 12
+   calibrar en t=12: 16640 (error 0)   gasto 2
+   ** la pendiente cambia en el minuto 20: se parte el tramo
+   esperar 12 lectura 16560.0
+   calibrar en t=24: 16560 (error 0)   gasto 6.4
+   27 explicaciones; las 3 de 1 falla(s): ['«desagüe» cambió por su cuenta (tramo 3)', '«entrada» cambió por su cuenta (tramo 3)', '«otra salida» apareció por su cuenta (tramo 3)']
+   balance {(-6.666666666666667, -6.666666666666667), (-20.0, -20.0)} real -20.0 gasto 6.4
+      ('entrada',) $3 separa 0 de 351 pares | alcanza
+      ('desagüe',) $5 separa 0 de 351 pares | alcanza
+      ('entrada', 'desagüe') $8 separa 205 de 351 pares | alcanza
+   entrada en t=24: 160   gasto 9.4
+   desagüe en t=24: 160   gasto 14.4
+   119 explicaciones; las 1 de 1 falla(s): ['«otra salida» apareció por su cuenta (tramo 3)']
+   balance {(0.0, 100.0), (0.0, 4140.0), (0.0, 0.0), (-6.666666666666667, -6.666666666666667), (-20.0, -20.0)} real -20.0 gasto 14.4

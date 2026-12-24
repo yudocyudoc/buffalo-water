@@ -1,0 +1,108 @@
+
+===== W03  presupuesto 6  H 8  costos {'agua': '1', 'entrada': '3', 'desagüe': '5'} calibrar 2 espera 1/5/min
+   calibrar en t=8: 2898 (error 0)   gasto 2
+   aplicar B
+   esperar 8: lecturas [2886.0, 2874.0, 2862.0, 2850.0] gasto 3.6
+   -> 9 explicaciones {1: 7, 2: 2}, 5 hechos distintos
+      opciones (separa bits, costo): calibrar 0.50/2; esperar 2 y calibrar 0.50/2.4
+   calibrar en t=16: 2874 (error -24)   gasto 5.6
+   -> 17 explicaciones {2: 6, 3: 9, 4: 2}, 9 hechos distintos
+      opciones (separa bits, costo): ninguna pagable separa
+   FINAL 17 explicaciones; balance según ellas: [(-3.0, -3.0)] real -3.0
+     · la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · «desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)
+     · el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio; la intervención movió «entrada» (tramo 2)
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio; la intervención provocó «otra salida» (tramo 2)
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio; «desagüe» no quedó como se pidió (tramo 2)
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio; cambió el desvío del medidor (tramo 2)
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio; «entrada» cambió por su cuenta (tramo 2)
+   ¿la verdadera sigue en pie? 2 | gasto 5.6 | minutos 8.0
+
+===== W08  presupuesto 15  H 14  costos {'agua': '3', 'entrada': '2', 'desagüe': '7'} calibrar 2 espera 0/min
+   calibrar en t=14: 106.4 (error 0)   gasto 2
+   entrada en t=14: 0.9   gasto 4
+   aplicar B
+   esperar 14: lecturas [106.3, 106.2, 106.1, 106.0, 105.9, 105.8, 105.7] gasto 4
+   -> 9 explicaciones {1: 7, 2: 2}, 5 hechos distintos
+      opciones (separa bits, costo): entrada 0.76/2; calibrar 0.50/2; esperar 2 y calibrar 0.50/2; esperar 4 y calibrar 0.50/2
+   entrada en t=28: 0.9   gasto 6
+   -> 11 explicaciones {1: 5, 2: 6}, 6 hechos distintos
+      opciones (separa bits, costo): entrada 0.68/2; calibrar 0.44/2; esperar 2 y calibrar 0.44/2; esperar 4 y calibrar 0.44/2
+   entrada en t=28: 0.9   gasto 8
+   -> 11 explicaciones {1: 5, 2: 4, 3: 2}, 6 hechos distintos
+      opciones (separa bits, costo): entrada 0.68/2; calibrar 0.44/2; esperar 2 y calibrar 0.44/2; esperar 4 y calibrar 0.44/2
+   entrada en t=28: 0.9   gasto 10
+   -> 11 explicaciones {1: 5, 2: 4, 4: 2}, 6 hechos distintos
+      opciones (separa bits, costo): entrada 0.68/2; calibrar 0.44/2; esperar 2 y calibrar 0.44/2; esperar 4 y calibrar 0.44/2
+   entrada en t=28: 0.9   gasto 12
+   -> 11 explicaciones {1: 5, 2: 4, 5: 2}, 6 hechos distintos
+      opciones (separa bits, costo): entrada 0.68/2; calibrar 0.44/2; esperar 2 y calibrar 0.44/2; esperar 4 y calibrar 0.44/2
+   entrada en t=28: 0.9   gasto 14
+   -> 11 explicaciones {1: 5, 2: 4, 6: 2}, 6 hechos distintos
+      opciones (separa bits, costo): ninguna pagable separa
+   FINAL 11 explicaciones; balance según ellas: [(-0.05, -0.05), (0.0, 0.0)] real -0.1
+     · la intervención provocó «otra salida» (tramo 2)
+     · «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)
+     · «desagüe» no quedó como se pidió (tramo 2)
+     · el medidor empezó a desviarse (tramo 2)
+     · «otra salida» apareció por su cuenta (tramo 2)
+     · la medición 1 («entrada») está mal; la intervención movió «entrada» (tramo 2)
+     · ya había «otra entrada» desde el principio; la intervención movió «otra entrada» (tramo 2)
+     · la medición 1 («entrada») está mal; «entrada» cambió por su cuenta (tramo 2)
+     · ya había «otra entrada» desde el principio; «otra entrada» cambió por su cuenta (tramo 2)
+     · la medición 2 («entrada») está mal; la medición 3 («entrada») está mal; la medición 4 («entrada») está mal; la medición 5 («entrada») está mal; la medición 6 («entrada») está mal; la intervención movió «entrada» (tramo 2)
+     · la medición 2 («entrada») está mal; la medición 3 («entrada») está mal; la medición 4 («entrada») está mal; la medición 5 («entrada») está mal; la medición 6 («entrada») está mal; «entrada» cambió por su cuenta (tramo 2)
+   ¿la verdadera sigue en pie? 0 | gasto 14.0 | minutos 14.0
+
+===== W10  presupuesto 15  H 12  costos {'agua': '1', 'entrada': '3', 'desagüe': '5'} calibrar 2 espera 1/5/min
+   calibrar en t=12: 16640 (error 0)   gasto 2
+   aplicar B
+   ** la pendiente cambia en el minuto 20: se parte el tramo
+   esperar 12: lecturas [16640.0, 16640.0, 16640.0, 16640.0, 16600.0, 16560.0] gasto 4.4
+   -> 19 explicaciones {1: 4, 2: 1, 3: 14}, 9 hechos distintos
+      opciones (separa bits, costo): calibrar 0.77/2; esperar 2 y calibrar 0.77/2.4; esperar 4 y calibrar 0.77/2.8; esperar 6 y calibrar 0.77/3.2
+   calibrar en t=24: 16560 (error 0)   gasto 6.4
+   -> 27 explicaciones {1: 3, 2: 1, 3: 19, 4: 2, 5: 2}, 13 hechos distintos
+      opciones (separa bits, costo): esperar 2 y calibrar 0.92/2.4; esperar 4 y calibrar 0.92/2.8; esperar 6 y calibrar 0.92/3.2; esperar 8 y calibrar 0.92/3.6
+   calibrar en t=26: 16520 (error 0)   gasto 8.8
+   -> 18 explicaciones {1: 3, 2: 1, 3: 12, 5: 2}, 8 hechos distintos
+      opciones (separa bits, costo): ninguna pagable separa
+   FINAL 18 explicaciones; balance según ellas: [(-20.0, -20.0)] real -20.0
+     · «desagüe» cambió por su cuenta (tramo 3)
+     · «entrada» cambió por su cuenta (tramo 3)
+     · «otra salida» apareció por su cuenta (tramo 3)
+     · ya había «otra entrada» desde el principio; «otra entrada» cambió por su cuenta (tramo 3)
+     · la intervención movió «entrada» (tramo 2); la intervención provocó «otra entrada» (tramo 2) y cambió por su cuenta (tramo 3)
+     · la intervención movió «entrada» (tramo 2); «otra entrada» apareció por su cuenta (tramo 2) y cambió por su cuenta (tramo 3)
+     · la intervención provocó «otra entrada» (tramo 2) y cambió por su cuenta (tramo 3); la intervención provocó «otra salida» (tramo 2)
+     · la intervención provocó «otra entrada» (tramo 2) y cambió por su cuenta (tramo 3); «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)
+     · la intervención provocó «otra entrada» (tramo 2) y cambió por su cuenta (tramo 3); «desagüe» no quedó como se pidió (tramo 2)
+     · la intervención provocó «otra entrada» (tramo 2) y cambió por su cuenta (tramo 3); «entrada» cambió por su cuenta (tramo 2)
+     · la intervención provocó «otra entrada» (tramo 2) y cambió por su cuenta (tramo 3); «otra salida» apareció por su cuenta (tramo 2)
+     · la intervención provocó «otra salida» (tramo 2); «otra entrada» apareció por su cuenta (tramo 2) y cambió por su cuenta (tramo 3)
+   ¿la verdadera sigue en pie? 1 | gasto 8.8 | minutos 14.0
+
+===== W06  presupuesto 15  H 12  costos {'agua': '2', 'entrada': '4', 'desagüe': '6'} calibrar 2 espera 1/5/min
+   calibrar en t=12: 1848 (error 0)   gasto 2
+   aplicar B
+   esperar 12: lecturas [1848.0, 1848.0, 1848.0, 1848.0, 1848.0, 1848.0] gasto 4.4
+   -> 1 explicaciones {0: 1}, 1 hechos distintos
+   calibrar en t=24: 1824 (error 24)   gasto 6.4
+   -> 9 explicaciones {2: 7, 3: 2}, 5 hechos distintos
+      opciones (separa bits, costo): ninguna pagable separa
+   FINAL 9 explicaciones; balance según ellas: [(-2.0, -2.0)] real -2.0
+     · el medidor tiene un error fijo; el medidor se desvía desde el principio
+     · la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · «desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)
+     · el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+     · ya había «otra entrada» desde el principio; la intervención movió «otra entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)
+     · ya había «otra entrada» desde el principio; el medidor empezó a desviarse (tramo 2); «otra entrada» cambió por su cuenta (tramo 2)
+   ¿la verdadera sigue en pie? 2 | gasto 6.4 | minutos 12.0
