@@ -12,7 +12,7 @@ COB-01  [examen] si cambia algo que el informe afirma, cambia la nota
   ejemplo: semilla 1002, cambio del agua, tramo anterior. {"tramo": 0}
 
 SIM-01  [examen] la nota no depende del nombre de quien se examina
-  CONTRAEJEMPLO: 255 de 900 casos, en 176 mundos
+  CONTRAEJEMPLO: 255 de 1200 casos, en 176 mundos
         0 de 255   cambio del agua: misma nota
         9 de 9     cambio del agua: «no afirma» con su nombre, «FALSO» con el del anterior
        36 de 36    cambio del agua: «no afirma» con su nombre, «acierta» con el del anterior
@@ -23,6 +23,7 @@ SIM-01  [examen] la nota no depende del nombre de quien se examina
         8 de 8     flujo sin declarar: «acierta» con su nombre, «no afirma» con el del anterior
        11 de 11    flujo sin declarar: «no afirma» con su nombre, «FALSO» con el del anterior
       146 de 146   flujo sin declarar: «no afirma» con su nombre, «acierta» con el del anterior
+        0 de 300   los dos reciben el mismo dinero
   ejemplo: semilla 1001, cambio del agua: «no afirma» con su nombre, «acierta» con el del anterior. 
 
 EVI-01  [examen] dos preguntas con la misma nota en todos los mundos no son dos pruebas
@@ -55,6 +56,31 @@ TIE-01  [examen] lo que acaba de pasar, lo que pasa y lo que se mantiene se cali
         6 de 6     contesta una: todo el horizonte
         0 de 190   las tres coinciden
   ejemplo: semilla 1003, calla. {"acaba de pasar (2 minutos)": 0.0, "pasa al cerrar": -3.0, "todo el horizonte": -1.3125, "afirma": null}
+
+JUE-01  [examen] el evaluador pone la nota correcta a respuestas cuya verdad se conoce
+  sin contraejemplo: 0 de 3960 casos
+        0 de 900   callar se califica «no afirma»
+        0 de 360   el signo cambiado se califica «FALSO»
+        0 de 900   la verdad se califica «acierta»
+        0 de 900   un poco de menos se califica «FALSO»
+        0 de 900   una unidad de más se califica «FALSO»
+
+FAL-01  [programa] lo afirmado es cierto en el lapso que dice haber comprobado
+  sin contraejemplo: 0 de 571 casos
+        0 de 50    cambio del agua, tramo anterior
+        0 de 208   cambio del agua, último tramo
+        0 de 50    deriva del medidor, tramo anterior
+        0 de 208   deriva del medidor, último tramo
+        0 de 55    flujo sin declarar, último tramo
+
+TXT-01  [programa] lo que se lee en el informe es lo que se calculó y lo que se hizo
+  sin contraejemplo: 0 de 1737 casos
+        0 de 566   acción aplicada
+        0 de 258   cambio del agua: sentido y cantidad
+        0 de 258   deriva del medidor: sentido y cantidad
+        0 de 55    flujo sin declarar: sentido y cantidad
+        0 de 300   gasto
+        0 de 300   lo que no pudo saber
 
 SOS-01  [programa] lo afirmado es cierto en todos los mundos que dan los mismos datos
   CONTRAEJEMPLO: 24 de 571 casos, en 24 mundos
@@ -96,4 +122,3 @@ PER-01  [programa] un error de 0,01 en un instrumento no cambia una conclusión 
         8 de 8     patrón: deriva del medidor: dice que lo hay, o hacia dónde va, y es falso
         0 de 33    patrón: sin cambio de conclusión
   ejemplo: semilla 1000, lecturas: anuncia un cambio oculto que no anunciaba con datos exactos. 
-

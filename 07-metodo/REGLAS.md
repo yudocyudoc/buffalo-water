@@ -7,16 +7,19 @@ Cada regla protege una propiedad general. Ninguna menciona una semilla ni un err
 | Regla | Propiedad | Cómo busca el contraejemplo | Cuándo se equivoca | Origen |
 | --- | --- | --- | --- | --- |
 | COB-01 | Si cambia algo que el informe afirma, cambia la nota | Altera o quita una afirmación cada vez y vuelve a calificar | Señala también lo que se deja sin nota a propósito y se declara | Nueva; la idea de universo declarado viene de `soporte.py` |
-| SIM-01 | La nota no depende del nombre | Presenta el mismo programa por las dos puertas del evaluador | Si las reglas distintas son deliberadas, hay que publicar las dos tablas | ID-01 |
+| SIM-01 | La nota no depende del nombre | Presenta el mismo programa por las dos puertas del evaluador, y mira si reciben el mismo dinero | Si las reglas distintas son deliberadas, hay que publicar las dos tablas | ID-01 |
 | EVI-01 | Dos preguntas con la misma nota siempre son una prueba | Compara las notas mundo a mundo | Pueden coincidir por casualidad con pocos mundos | EVI-01, propuesta y sin programar |
 | RIV-01 | Ningún rival más simple iguala al programa | Corre «restar» y «confiado» con la misma bolsa | «Restar» responde solo por 2 minutos: ganar ahí no es ganar en el horizonte | Nueva |
 | GEN-01 | Cada supuesto del sorteo falla en algún mundo | Cuenta en cuántos mundos se rompe cada uno | Solo conoce seis supuestos, escritos a mano | PRE-01 |
+| JUE-01 | El evaluador pone la nota correcta a respuestas de verdad conocida | Le da la verdad, dos cifras falsas, el signo cambiado y un silencio | Solo prueba el último tramo, que es el que hoy se califica | Nueva, tras la primera prueba |
 | TIE-01 | Lo que acaba de pasar, lo que pasa y lo que se mantiene se califican aparte | Compara las tres respuestas en el mismo mundo | Solo mira el agua. «Se mantiene» es aquí el promedio del horizonte | Nueva, por la observación de GPT |
 
 ## Sobre el programa
 
 | Regla | Propiedad | Cómo busca el contraejemplo | Cuándo se equivoca | Origen |
 | --- | --- | --- | --- | --- |
+| FAL-01 | Lo afirmado es cierto en el lapso que dice haber comprobado | Compara el promedio con la historia, en todos los tramos | Necesita la clave: solo sirve en mundos simulados | Nueva, tras la primera prueba |
+| TXT-01 | Lo que se lee es lo que se calculó y lo que se hizo | Compara la frase, el gasto y la acción con los datos y el registro | Conoce la redacción actual; otra puede dar una falsa alarma | Nueva, tras la primera prueba |
 | SOS-01 | Lo afirmado es cierto en todos los mundos que dan los mismos datos | Busca todos los mundos del sorteo compatibles con lo observado, sin muestrear | Trata igual un mundo raro que uno probable. No dice que la afirmación sea falsa, sino que no está probada | LIM-01, propuesta y sin programar |
 | RIT-01 | Un ritmo «por minuto» es cierto en cada minuto | Compara con la historia minuto a minuto | Si el informe dijera «en promedio», no aplicaría | Nueva |
 | ALC-01 | Lo afirmado dice hasta cuándo se comprobó | Mira la frase escrita cuando el tramo sigue después de lo comprobado | Reconoce una sola redacción del límite | ALC-01, propuesta y sin programar |
@@ -37,3 +40,5 @@ Cada regla protege una propiedad general. Ninguna menciona una semilla ni un err
 4. Córrela en un programa que no usaste para escribirla.
 
 Así apareció ya un error del propio linter. COB-01 solo alteraba el valor, y una afirmación que ya era falsa sigue siendo falsa al alterarla. El evaluador de control lo delató; ahora la regla también prueba a quitarla.
+
+Y antes de darla por buena: mete el error a propósito en `errores_a_proposito.py`, junto con un cambio correcto parecido, y fija la lista antes de correr.
