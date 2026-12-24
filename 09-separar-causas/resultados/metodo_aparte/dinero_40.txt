@@ -1,0 +1,60 @@
+
+CAUSAS DE LA LISTA · 2000 mundos · $40
+                       bien    mal  varias  ninguna  quedan  gasto   predice: bien  mal  no sabe
+restar                    —      —       —        —       —                  58.8%
+mirar                 17.7%   0.0%   82.3%     0.0%     7.4    8.1           22.9%  0.0%  77.1%
+guion                 33.2%   0.0%   66.8%     0.0%     3.4   22.6           57.8%  0.0%  42.2%
+plan                  53.0%   0.0%   46.9%     0.0%     3.2   24.1           74.0%  0.0%  26.0%
+azar                  51.3%   0.0%   48.7%     0.0%     2.3   30.2           76.0%  0.0%  24.0%
+activo                71.8%   0.0%   28.2%     0.0%     1.5   20.4           82.9%  0.0%  17.1%
+activo y comprueba    71.8%   0.0%   28.2%     0.0%     1.5   34.8           87.5%  0.0%  12.5%
+
+FUERA DE LA LISTA: agujero en la pared · 500 mundos · $40
+                       bien    mal  varias  ninguna  quedan  gasto   predice: bien  mal  no sabe
+restar                    —      —       —        —       —                  69.0%
+mirar                  0.0%   0.0%  100.0%     0.0%    13.5   11.1            2.5%  0.6%  96.9%
+guion                  0.0%   0.0%  100.0%     0.0%     9.6   27.1           16.0%  2.7%  81.3%
+plan                   0.0%   0.0%   93.2%     6.8%     7.3   29.9           26.5%  6.2%  67.3%
+azar                   0.0%   5.6%   29.8%    64.6%     1.8   29.5           14.6%  7.2%  78.2%
+activo                 0.0%  11.6%    8.2%    80.2%     0.4   22.4            7.1%  8.8%  84.1%
+activo y comprueba     0.0%   0.2%    8.2%    91.6%     0.3   23.9            4.3%  1.5%  94.1%
+
+FUERA DE LA LISTA: a ratos · 500 mundos · $40
+                       bien    mal  varias  ninguna  quedan  gasto   predice: bien  mal  no sabe
+restar                    —      —       —        —       —                  30.0%
+mirar                  0.0%   0.0%   26.2%    73.8%     3.2    6.5            3.0%  3.0%  94.0%
+guion                  0.0%  39.6%    0.0%    60.4%     0.4   17.0           11.6% 26.0%  62.5%
+plan                   0.0%   4.0%   17.2%    78.8%     2.7   25.2            2.7%  4.6%  92.7%
+azar                   0.0%   8.6%    0.0%    91.4%     0.1   17.3            2.8%  5.7%  91.5%
+activo                 0.0%   1.6%    0.0%    98.4%     0.0    9.4            0.6%  1.0%  98.4%
+activo y comprueba     0.0%   0.4%    0.0%    99.6%     0.0    9.7            0.3%  0.1%  99.6%
+
+FUERA DE LA LISTA: va creciendo · 500 mundos · $40
+                       bien    mal  varias  ninguna  quedan  gasto   predice: bien  mal  no sabe
+restar                    —      —       —        —       —                   0.9%
+mirar                  0.0%   0.0%   32.6%    67.4%     4.0    8.4            0.2%  7.8%  92.0%
+guion                  0.0%  14.6%    7.6%    77.8%     0.4   26.5            0.1% 22.1%  77.8%
+plan                   0.0%   9.0%   39.8%    51.2%     3.5   29.4            0.1% 33.1%  66.9%
+azar                   0.0%   8.6%    0.4%    91.0%     0.1   25.8            0.0%  8.8%  91.2%
+activo                 0.0%   8.4%    1.8%    89.8%     0.1   15.3            0.1% 10.1%  89.8%
+activo y comprueba     0.0%   0.0%    1.8%    98.2%     0.0   16.4            0.0%  1.8%  98.2%
+
+FUERA DE LA LISTA: cuadrado del nivel · 500 mundos · $40
+                       bien    mal  varias  ninguna  quedan  gasto   predice: bien  mal  no sabe
+restar                    —      —       —        —       —                  20.7%
+mirar                  0.0%   0.0%  100.0%     0.0%    13.5   11.0            2.3%  0.9%  96.8%
+guion                  0.0%   1.4%   81.0%    17.6%     6.8   27.1           14.0%  6.2%  79.8%
+plan                   0.0%   3.2%   17.2%    79.6%     3.0   19.9            1.2%  2.0%  96.7%
+azar                   0.0%  16.6%    9.4%    74.0%     0.7   24.1            9.4% 10.8%  79.8%
+activo                 0.0%  38.8%    9.0%    52.2%     0.7   22.7           21.5% 21.8%  56.7%
+activo y comprueba     0.0%   5.6%    9.0%    85.4%     0.3   27.2            7.7%  4.7%  87.6%
+
+FUERA DE LA LISTA: tres causas · 500 mundos · $40
+                       bien    mal  varias  ninguna  quedan  gasto   predice: bien  mal  no sabe
+restar                    —      —       —        —       —                  31.1%
+mirar                  0.0%   0.0%   58.0%    42.0%     3.8    6.1            0.3%  0.0%  99.7%
+guion                  0.0%  20.4%   27.0%    52.6%     0.9   16.9           17.1%  7.4%  75.5%
+plan                   0.0%  17.6%   17.6%    64.8%     1.0   17.8           13.3%  7.0%  79.7%
+azar                   0.0%  19.8%   12.6%    67.6%     0.5   19.7           16.4%  6.4%  77.2%
+activo                 0.0%  30.2%    7.4%    62.4%     0.5   12.5           21.2%  7.5%  71.4%
+activo y comprueba     0.0%   8.4%    7.4%    84.2%     0.2   17.5            7.9%  2.3%  89.8%
