@@ -16,7 +16,7 @@ E2, R = "02-examen-para-actuar", "resultados"
 def taller():
     """Una carpeta con todos los programas juntos, como cuando se escribieron."""
     t = Path(tempfile.mkdtemp(prefix="buffalo-water-"))
-    for etapa in sorted(RAIZ.glob("0*-*")):
+    for etapa in sorted(RAIZ.glob("[0-9]*-*")):
         for p in etapa.glob("*.py"): shutil.copy(p, t)
     for datos in (f"{E2}/clave_e1.json", f"03-explicar/{R}/explicaciones.json", f"05-explicador/{R}/desarrollo.json"): shutil.copy(RAIZ / datos, t)
     shutil.copytree(RAIZ / E2 / "paquete", t / "Buffalo-E1-v0.2.1"); return t
