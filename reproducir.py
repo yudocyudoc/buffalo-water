@@ -23,7 +23,7 @@ def taller():
 
 
 def entorno():
-    rutas = [str(RAIZ / "herramientas" / "windows"), os.environ.get("PYTHONPATH", "")]
+    rutas = [str(RAIZ), str(RAIZ / "herramientas" / "windows"), os.environ.get("PYTHONPATH", "")]
     return {**os.environ, "BUFFALO_LAB": str(RAIZ), "PYTHONPATH": os.pathsep.join(filter(None, rutas)), "PYTHONUTF8": "1", "PYTHONDONTWRITEBYTECODE": "1"}
 
 
@@ -56,7 +56,7 @@ def pasan(orden, donde="."):
 
 
 def pruebas_del_nucleo(t):
-    subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-t", ".", "-p", "test_nivel0*.py"], cwd=RAIZ, env=entorno(), check=True, capture_output=True); return True
+    return ejecutar(RAIZ, ["-m", "unittest", *(f"tests.{p.stem}" for p in sorted((RAIZ / "tests").glob("test_nivel0*.py")))]) is not None
 
 
 P, S = "Buffalo-E1-v0.2.1", f"{E2}/paquete/salidas"

@@ -4,5 +4,5 @@ import signal
 
 if not hasattr(signal, "SIGALRM"):
     _original = signal.signal
-    signal.SIGALRM, signal.alarm = "SIGALRM", lambda segundos: 0
-    signal.signal = lambda cual, que: None if cual == "SIGALRM" else _original(cual, que)
+    signal.SIGALRM, signal.alarm = 14, lambda segundos: 0
+    signal.signal = lambda cual, que: None if cual == 14 else _original(cual, que)
