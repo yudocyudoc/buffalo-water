@@ -1,0 +1,104 @@
+explicador, semillas 1000 a 1299, comprueba pronto, evaluador «evaluar»
+
+COB-01  [examen] si cambia algo que el informe afirma, cambia la nota
+  CONTRAEJEMPLO: 807 de 1340 casos, en 300 mundos
+      300 de 300   aviso de cambio oculto
+       99 de 99    cambio del agua, tramo anterior
+        0 de 235   cambio del agua, último tramo
+       99 de 99    deriva del medidor, tramo anterior
+        0 de 235   deriva del medidor, último tramo
+       15 de 15    flujo sin declarar, tramo anterior
+        0 de 63    flujo sin declarar, último tramo
+      294 de 294   hipótesis
+  ejemplo: semilla 1002, cambio del agua, tramo anterior. {"tramo": 0}
+
+SIM-01  [examen] la nota no depende del nombre de quien se examina
+  CONTRAEJEMPLO: 255 de 900 casos, en 176 mundos
+        0 de 255   cambio del agua: misma nota
+        9 de 9     cambio del agua: «no afirma» con su nombre, «FALSO» con el del anterior
+       36 de 36    cambio del agua: «no afirma» con su nombre, «acierta» con el del anterior
+        0 de 255   deriva del medidor: misma nota
+        9 de 9     deriva del medidor: «no afirma» con su nombre, «FALSO» con el del anterior
+       36 de 36    deriva del medidor: «no afirma» con su nombre, «acierta» con el del anterior
+        0 de 135   flujo sin declarar: misma nota
+        8 de 8     flujo sin declarar: «acierta» con su nombre, «no afirma» con el del anterior
+       11 de 11    flujo sin declarar: «no afirma» con su nombre, «FALSO» con el del anterior
+      146 de 146   flujo sin declarar: «no afirma» con su nombre, «acierta» con el del anterior
+  ejemplo: semilla 1001, cambio del agua: «no afirma» con su nombre, «acierta» con el del anterior. 
+
+EVI-01  [examen] dos preguntas con la misma nota en todos los mundos no son dos pruebas
+  CONTRAEJEMPLO: 1 de 3 casos
+        1 de 1     «cambio del agua» y «deriva del medidor»
+        0 de 1     «cambio del agua» y «flujo sin declarar»
+        0 de 1     «deriva del medidor» y «flujo sin declarar»
+
+RIV-01  [examen] ningún rival más simple iguala o supera al programa
+  CONTRAEJEMPLO: 2 de 6 casos
+        0 de 1     cambio del agua: explicador 235/18/0, confiado 163/0/90
+        1 de 1     cambio del agua: explicador 235/18/0, restar 253/0/0
+        0 de 1     deriva del medidor: explicador 235/18/0, confiado 163/0/90
+        1 de 1     deriva del medidor: explicador 235/18/0, restar 253/0/0
+        0 de 1     flujo sin declarar: explicador 63/190/0, confiado 185/0/68
+        0 de 1     flujo sin declarar: explicador 63/190/0, restar 125/127/1
+
+GEN-01  [examen] cada supuesto del sorteo falla en algún mundo
+  CONTRAEJEMPLO: 6 de 6 casos
+        1 de 1     «cada flujo cambia una vez como mucho» falla en 0 de 300 mundos
+        1 de 1     «el patrón es exacto» falla en 0 de 300 mundos
+        1 de 1     «las lecturas no tienen ruido» falla en 0 de 300 mundos
+        1 de 1     «los cambios son bruscos, no graduales» falla en 0 de 300 mundos
+        1 de 1     «los caudalímetros son exactos» falla en 0 de 300 mundos
+        1 de 1     «nada cambia antes de actuar» falla en 0 de 300 mundos
+
+TIE-01  [examen] lo que acaba de pasar, lo que pasa y lo que se mantiene se califican aparte
+  CONTRAEJEMPLO: 41 de 229 casos, en 41 mundos
+       22 de 22    calla
+       19 de 19    contesta una: pasa al cerrar
+        0 de 188   las tres coinciden
+  ejemplo: semilla 1002, calla. {"acaba de pasar (2 minutos)": 1.0, "pasa al cerrar": -2.0, "todo el horizonte": 1.0, "afirma": null}
+
+SOS-01  [programa] lo afirmado es cierto en todos los mundos que dan los mismos datos
+  CONTRAEJEMPLO: 46 de 746 casos, en 45 mundos
+        0 de 99    cambio del agua, tramo anterior
+        1 de 235   cambio del agua, último tramo
+        0 de 99    deriva del medidor, tramo anterior
+        1 de 235   deriva del medidor, último tramo
+        3 de 15    flujo sin declarar, tramo anterior
+       41 de 63    flujo sin declarar, último tramo
+  ejemplo: semilla 1012, flujo sin declarar, último tramo. {"minutos": [12.0, 22.0], "afirma": 0.0, "además es falsa aquí": false, "en otro mundo con los mismos datos": 0.7, "fallas de ese mundo": "{'entrada': (3, -1), 'otro': (3, 1), 'deriva': (None, 1)}"}
+
+RIT-01  [programa] un ritmo «por minuto» es cierto en cada minuto
+  CONTRAEJEMPLO: 21 de 745 casos, en 19 mundos
+       16 de 334   cambio del agua
+        3 de 334   deriva del medidor
+        2 de 77    flujo sin declarar
+  ejemplo: semilla 1003, cambio del agua. {"minutos": [24.0, 26.0], "afirma": -1.5, "cada minuto": [0.0, -3.0]}
+
+ALC-01  [programa] lo afirmado dice hasta cuándo se comprobó, si el tramo sigue
+  CONTRAEJEMPLO: 100 de 171 casos, en 68 mundos
+        0 de 71    cambio del agua, siguió siendo cierto
+       71 de 71    deriva del medidor, siguió siendo cierto
+       29 de 29    flujo sin declarar, siguió siendo cierto
+  ejemplo: semilla 1003, deriva del medidor, siguió siendo cierto. {"tramo": [16.0, 24.0], "comprobado hasta": 18.0}
+
+SIL-01  [programa] no calla si le quedaba con qué averiguarlo
+  CONTRAEJEMPLO: 26 de 231 casos, en 26 mundos
+        0 de 2     había flujo oculto, no vio nada raro, no le alcanzaba
+        1 de 1     había flujo oculto, no vio nada raro, podía averiguarlo
+        0 de 60    había flujo oculto, vio algo raro, no le alcanzaba
+        0 de 60    no había flujo oculto, no vio nada raro, no le alcanzaba
+       25 de 25    no había flujo oculto, no vio nada raro, podía averiguarlo
+        0 de 83    no había flujo oculto, vio algo raro, no le alcanzaba
+  ejemplo: semilla 1017, no había flujo oculto, no vio nada raro, podía averiguarlo. {"le quedaban": 9.0, "plan": "esperar 0, medir entrada y medir desagüe", "los datos admiten que haya y que no haya flujo oculto": false}
+
+PER-01  [programa] un error de 0,01 en un instrumento no cambia una conclusión tajante
+  CONTRAEJEMPLO: 95 de 180 casos, en 59 mundos
+        3 de 3     caudalímetros: flujo sin declarar: dice que lo hay, o hacia dónde va, y es falso
+        0 de 57    caudalímetros: sin cambio de conclusión
+       58 de 58    lecturas: anuncia un cambio oculto que no anunciaba con datos exactos
+        0 de 2     lecturas: sin cambio de conclusión
+       25 de 25    patrón: anuncia un cambio oculto que no anunciaba con datos exactos
+        2 de 2     patrón: cambio del agua: dice que lo hay, o hacia dónde va, y es falso
+        7 de 7     patrón: deriva del medidor: dice que lo hay, o hacia dónde va, y es falso
+        0 de 26    patrón: sin cambio de conclusión
+  ejemplo: semilla 1000, lecturas: anuncia un cambio oculto que no anunciaba con datos exactos. 

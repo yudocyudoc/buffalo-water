@@ -85,6 +85,7 @@ PRUEBAS = [     # etapa, qué se comprueba, ¿rápida?, cómo
     ("05", "300 mundos sorteados, el explicador", True, datos(["evaluar.py", "1000", "300", "r.json", "pronto", "tarde"], "r.json", f"05-explicador/{R}/examen.json", partes=("pronto", "tarde"))),
     ("05", "300 mundos sorteados, el Buffalo anterior", False, datos(["evaluar.py", "1000", "300", "r.json", "anterior"], "r.json", f"05-explicador/{R}/examen.json", partes=("anterior",))),
     ("05", "los intentos de romper al evaluador", True, texto(["romper.py"], f"05-explicador/{R}/romper.txt")),
+    ("07", "las pruebas del linter", True, pasan(["probar_linter.py"])),
 ]
 
 
