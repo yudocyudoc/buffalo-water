@@ -1,0 +1,9 @@
+Mundos donde se puede calibrar: 5105
+primera  mundos con alguna frase falsa: 239   gasto medio 9.51
+         en lo último que dice (evaluador de la etapa 05): agua {'acierta': 4727, 'no afirma': 378}, sin declarar {'acierta': 1479, 'no afirma': 3626}
+         encontró una entrada o salida sin declarar en 721 de 1849 donde la había
+segunda  mundos con alguna frase falsa: 0   gasto medio 10.49
+         en lo último que dice (evaluador de la etapa 05): agua {'acierta': 5105}, sin declarar {'acierta': 2066, 'no afirma': 3039}
+         encontró una entrada o salida sin declarar en 745 de 1849 donde la había
+segunda: frases con «SI…»: {'cierta': 3223, 'la condición no se cumplía': 1}
+semillas falsas: {'primera': [300045, 300053, 300055, 300060, 300119, 300122, 300128, 300140, 300183, 300190, 300194, 300202], 'segunda': []}
