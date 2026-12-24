@@ -25,7 +25,7 @@ Solo hace falta Python 3.11 o posterior.
 ```powershell
 git clone https://github.com/yudocyudoc/buffalo-water.git
 cd buffalo-water
-python reproducir.py            # lo rápido: 16 comprobaciones en unos minutos
+python reproducir.py            # lo rápido: 17 comprobaciones en unos minutos
 python reproducir.py todo       # todo, cerca de una hora
 ```
 

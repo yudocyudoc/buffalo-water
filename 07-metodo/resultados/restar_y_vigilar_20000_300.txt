@@ -1,0 +1,19 @@
+vigilar, semillas 20000 a 20299
+
+SOS-01  [programa] lo afirmado es cierto en todos los mundos que dan los mismos datos
+  CONTRAEJEMPLO: 80 de 615 casos, en 79 mundos
+        1 de 244   cambio del agua, último tramo
+        1 de 244   deriva del medidor, último tramo
+       78 de 127   flujo sin declarar, último tramo
+  ejemplo: semilla 20001, flujo sin declarar, último tramo. {"minutos": [12.0, 14.0], "afirma": 1.0, "además es falsa aquí": false, "en otro mundo con los mismos datos": 0.5, "fallas de ese mundo": "{'entrada': (1, -1), 'ajuste': (0, -1), 'otro': (1, 1)}"}
+
+RIT-01  [programa] un ritmo «por minuto» es cierto en cada minuto
+  CONTRAEJEMPLO: 3 de 615 casos, en 1 mundos
+        1 de 244   cambio del agua
+        1 de 244   deriva del medidor
+        1 de 127   flujo sin declarar
+  ejemplo: semilla 20252, cambio del agua. {"minutos": [12.0, 14.0], "afirma": -1.5, "cada minuto": [0.0, -3.0]}
+
+ALC-01  [programa] lo afirmado dice hasta cuándo se comprobó, si el tramo sigue
+  SIN CASOS: 0 de 0 casos
+

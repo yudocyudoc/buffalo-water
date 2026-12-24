@@ -1,0 +1,75 @@
+Revisión del PR 2 (commit 7d760ff) con las reglas del commit 47bd7e9, sin cambiarlas.
+
+== revisar_08.py 400000 1000
+Semillas 400000 a 400999, 859 mundos con patrón
+
+             falsa(minuto) falsa(prom.) contesta flujo lo encuentra min. agua min. flujo ritmo de ahora  gasto  sobra
+explicador              28            2            270          118       81%        24%            819   9.41   3.40
+segunda                 71            0            363          120       84%        33%            811  10.49   2.32
+vigilar                  2            0            404          116       77%        38%            815  10.74   2.07
+restar                  12            2            447          117      100%        52%            849   8.43   4.38
+había flujo oculto en 293
+
+El mundo real falta entre los compatibles en 0
+mide: 3494 frases, falsas 0, sin apoyo 0
+si: 545 frases, falsas 0, sin apoyo 59, falsas con la condición cumplida [], sin apoyo si se olvida el SI 157
+   ejemplos: [(400040, [14, 16, -1.0, "{'entrada': (2, 1), 'ajuste': (0, 1), 'otro': (2, -1)}"]), (400053, [10, 12, 0.0, "{'entrada': (2, 1), 'ajuste': (0, -1), 'otro': (0, 1), 'deriva': (2, -1)}"]), (400060, [14, 16, 0.0, "{'entrada': (2, 1), 'ajuste': (0, 1), 'otro': (0, 1), 'deriva': (2, -1)}"])]
+oculto: 20 frases, falsas 0, sin apoyo 0
+
+Silencios sobre el flujo: {('no le alcanzaba al cerrar', 'no había'): 329, ('no le alcanzaba al cerrar', 'había'): 167}
+Hipótesis: {('nada raro', 'está la cierta'): 272, ('varias', 'está la cierta'): 340, ('una', 'está la cierta'): 192, ('varias', 'no está la cierta'): 25, ('nada raro', 'no está la cierta'): 5, ('se contradice, no da ninguna', 'no está la cierta'): 20, ('una', 'no está la cierta'): 5}
+
+== borde_08.py
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió +2, +1 por minuto en promedio
+  SI nada cambió dentro de ese lapso: hay una entrada sin declarar de 1 por minuto
+Entre el minuto 10 y el 16:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió +6, +1 por minuto en promedio
+  SI nada cambió dentro de ese lapso: hay una entrada sin declarar de 1 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la medición 1 («entrada») está mal; el medidor empezó a desviarse (tramo 2) | la medición 2 («desagüe») está mal; el medidor empezó a desviarse (tramo 2) | ya había «otra entrada» desde el principio; el medidor empezó a desviarse (tramo 2)
+
+La verdad, minutos 8 a 11 (entrada, desagüe, flujo sin declarar): [(8, 5, 5, 0), (9, 5, 5, 0), (10, 4, 5, 1), (11, 4, 5, 1)]
+
+Qué anota el evaluador de la 08 en mundos del sorteo:
+  1714297: frases falsas [], SI… {'falsa y la condición se cumplía': 1}
+  2203093: frases falsas [], SI… {'falsa y la condición se cumplía': 1, 'cierta': 1}
+  5189244: frases falsas [], SI… {'falsa y la condición se cumplía': 1, 'cierta': 1}
+  5920177: frases falsas [], SI… {'falsa y la condición se cumplía': 1}
+  5966835: frases falsas [], SI… {'falsa y la condición se cumplía': 1, 'cierta': 1}
+  6337264: frases falsas [], SI… {'falsa y la condición se cumplía': 1, 'cierta': 1}
+
+== La primera versión en las semillas del PR 2 (300000 a 305999, 5,105 mundos), con las dos varas
+frases falsas leídas «por minuto»: 239 mundos. Las mismas frases leídas «en promedio»: 25 mundos.
+
+== El evaluador nuevo, alterando el informe a propósito (semillas 410000 a 410029; guion no guardado)
+MEDIDO agua +1                                     casos   60  la nota se mueve   60  la cuenta como falsa   60
+MEDIDO medidor +1                                  casos   60  la nota se mueve   60  la cuenta como falsa   60
+«algo pudo cambiar» al revés                       casos   60  la nota se mueve    0  la cuenta como falsa    0
+SUPONGO inventado                                  casos   26  la nota se mueve    0  la cuenta como falsa    0
+calla todo menos el primer lapso y no lo dice      casos   23  la nota se mueve   23  la cuenta como falsa    0
+inventa un cambio oculto                           casos   26  la nota se mueve   26  la cuenta como falsa   26
+SI +1                                              casos   18  la nota se mueve   18  la cuenta como falsa    0
+
+== Imprecisión de 0,01 por canal (semillas 420000 a 420059; guion no guardado; corrió junto a otra prueba)
+('caudalímetros', 'SI: flujo sin declarar con sentido falso') 6
+('caudalímetros', 'bien') 46
+('caudalímetros contesta flujo', 'exacto False, impreciso False') 30
+('caudalímetros contesta flujo', 'exacto True, impreciso True') 22
+('lecturas', 'MEDIDO: cambio del agua con sentido falso') 1
+('lecturas', 'bien') 8
+('lecturas', 'no terminó en 20 s') 43
+('lecturas contesta flujo', 'exacto False, impreciso False') 2
+('lecturas contesta flujo', 'exacto False, impreciso True') 1
+('lecturas contesta flujo', 'exacto True, impreciso False') 1
+('lecturas contesta flujo', 'exacto True, impreciso True') 5
+('patrón', 'MEDIDO: cambio del agua con sentido falso') 11
+('patrón', 'MEDIDO: deriva del medidor con sentido falso') 32
+('patrón', 'SI: flujo sin declarar con sentido falso') 4
+('patrón', 'anuncia cambio oculto inexistente') 23
+('patrón', 'bien') 13
+('patrón contesta flujo', 'exacto False, impreciso False') 28
+('patrón contesta flujo', 'exacto False, impreciso True') 2
+('patrón contesta flujo', 'exacto True, impreciso False') 13
+('patrón contesta flujo', 'exacto True, impreciso True') 9
