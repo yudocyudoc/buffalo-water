@@ -1,0 +1,61 @@
+Lo mínimo que fija la entrada o salida sin declarar ('calibrar', 'agua', 'entrada', 'desagüe') y minutos de espera: [((2, 0, 1, 1), 2)]
+
+Mundos donde se puede calibrar: 879
+
+                        pregunta               acierta no afirma FALSO cierto al final
+explicador              cambio del agua            815        64     0             808
+explicador              deriva del medidor         815        64     0             810
+explicador              flujo sin declarar         242       637     0             241
+                        había flujo sin declarar en 340; lo encontró en 123
+                        mundos 879, gasto medio 9.42, minutos comprobados 11.3
+restar, 2 minutos       cambio del agua            879         0     0             776
+restar, 2 minutos       deriva del medidor         879         0     0             827
+restar, 2 minutos       flujo sin declarar         445       434     0             408
+                        había flujo sin declarar en 271; lo encontró en 140
+                        mundos 879, gasto medio 8.33, minutos comprobados 2.0
+restar y vigilar        cambio del agua            825        54     0             816
+restar y vigilar        deriva del medidor         825        54     0             819
+restar y vigilar        flujo sin declarar         394       485     0             390
+                        había flujo sin declarar en 342; lo encontró en 133
+                        mundos 879, gasto medio 10.60, minutos comprobados 9.3
+restar, horizonte       cambio del agua            838        41     0             739
+restar, horizonte       deriva del medidor         838        41     0             786
+restar, horizonte       flujo sin declarar         411       457    11             377
+                        había flujo sin declarar en 334; lo encontró en 160
+                        mundos 879, gasto medio 8.63, minutos comprobados 11.4
+restar, acción propia   cambio del agua            879         0     0             780
+restar, acción propia   deriva del medidor         879         0     0             827
+restar, acción propia   flujo sin declarar         445       434     0             408
+                        había flujo sin declarar en 258; lo encontró en 130
+                        mundos 879, gasto medio 8.33, minutos comprobados 2.0
+regla de la etapa 02    cambio del agua            639       230    10             464
+regla de la etapa 02    deriva del medidor         639       230    10             632
+regla de la etapa 02    flujo sin declarar           0       879     0               0
+                        había flujo sin declarar en 339; lo encontró en 0
+                        mundos 879, gasto medio 7.68, minutos comprobados 12.0
+creer al medidor        cambio del agua            515         0   364             447
+creer al medidor        deriva del medidor         515         0   364             470
+creer al medidor        flujo sin declarar         608         0   271             530
+                        había flujo sin declarar en 271; lo encontró en 0
+                        mundos 879, gasto medio 0.13, minutos comprobados 2.0
+
+Calla sobre la entrada o salida sin declarar en 637: {'no alcanzaba': 434, 'con otra elección': 203}
+  por bolsa: {6: {'no alcanzaba': 204}, 10: {'no alcanzaba': 214, 'con otra elección': 20}, 15: {'con otra elección': 99, 'no alcanzaba': 16}, 20: {'con otra elección': 84}}
+  y también alcanzaba para contestarlo en el último tramo: 202 | lo había afirmado en un tramo anterior, por motivo: {'vio algo raro y no lo resolvió': 28}
+  con otra elección, «restar, 2 minutos» contestó: {'acierta': 203}
+  por qué calló ahí: {'no vio nada raro y no preguntó': 134, 'vio algo raro y no lo resolvió': 54, 'algo cambió sin verse': 15}
+  de esos, había flujo sin declarar: 19 | cuando no vio nada raro: [20415, 20652, 20791, 20985]
+  dinero que sobró, por motivo: {'algo cambió sin verse': 7.08, 'no vio nada raro y no preguntó': 10.09, 'vio algo raro y no lo resolvió': 2.74}
+  en un tramo anterior sí lo afirmó: 28 y, de los que tenían otra elección, 28
+  con otra elección, «restar y vigilar» contestó: {'acierta': 156, 'no afirma': 47}
+  falsos de restar: []
+
+Acierta en 242: dice que no hay en 119 y que sí hay en 123
+Bolsas donde alcanzaba: 445 de 879
+Hipótesis más simples: {(0, False): 27, (1, False): 16, (1, True): 432, (2, False): 1, (2, True): 94, (3, False): 1, (3, True): 24, (4, False): 5, (4, True): 44, (5, False): 34, (5, True): 201} (cuántas, ¿está la cierta?; 5 = cinco o más; 0 = cambio oculto)
+Mundos donde vio algo raro: 629 | una sola hipótesis y es la cierta: 190 | un solo relato de los hechos y es el cierto: 328 | la cierta no está: 76
+  de esos relatos únicos y ciertos, solo fallaba un medidor en 170
+  un solo relato de los hechos, pero falso: [20085, 20134, 20252, 20397, 20415, 20488, 20549, 20565, 20579, 20652, 20708, 20741, 20791, 20867, 20935, 20985, 20993]
+  donde vio algo raro, «restar y vigilar» deja medidos agua, medidor, flujos y flujo sin declarar en 260 de 629
+Entrada o salida sin declarar, explicador contra «restar y vigilar» en el mismo mundo: {('acierta', 'acierta'): 238, ('no afirma', 'no afirma'): 481, ('no afirma', 'acierta'): 156, ('acierta', 'no afirma'): 4}
+Qué hace el agua, lo mismo: {('acierta', 'acierta'): 808, ('no afirma', 'no afirma'): 47, ('no afirma', 'acierta'): 17, ('acierta', 'no afirma'): 7}
