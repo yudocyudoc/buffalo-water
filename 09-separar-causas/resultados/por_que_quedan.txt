@@ -1,0 +1,5 @@
+bloqueado: nada       1520 mundos, resuelve  87.7%   lo que más se confunde: [('entrada / toma fija+entrada', 63), ('desagüe / toma fija+desagüe', 48)]
+bloqueado: entrada     124 mundos, resuelve  43.5%   lo que más se confunde: [('fuga+entrada / fuga+toma fija', 13), ('entrada+medidor + / toma fija+medidor +', 12)]
+bloqueado: desagüe     122 mundos, resuelve  43.4%   lo que más se confunde: [('fuga / fuga+desagüe / fuga+toma fija', 10), ('fuga+desagüe / fuga+toma fija', 10)]
+bloqueado: nivel       111 mundos, resuelve  41.4%   lo que más se confunde: [('fuga / toma fija / fuga+toma fija', 15), ('fuga+desagüe / toma fija+desagüe', 9)]
+bloqueado: calibrar    123 mundos, resuelve  38.2%   lo que más se confunde: [('fuga+medidor - / fuga+toma fija', 11), ('medidor - / toma fija / toma fija+medidor + / toma fija+medidor -', 10)]
