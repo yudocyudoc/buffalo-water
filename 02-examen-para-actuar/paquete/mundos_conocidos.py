@@ -49,7 +49,7 @@ class Mundo:
     def aplicar(self, a):
         _, cambia, fija = self.ACC[a]
         for f in self.q:
-            self.q[f] = F(fija.get(f, self.q[f] + cambia.get(f, 0)))
+            self.q[f] = max(F(0), F(fija.get(f, self.q[f] + cambia.get(f, 0))))      # un flujo no puede ser negativo
         if self.primera is None and (cambia or fija):
             self.primera, self.t1, self.viva = cambia, self.t, True
         elif self.provocada and self.primera and all(cambia.get(f, 0) == -x for f, x in self.primera.items()):
@@ -81,6 +81,12 @@ MUNDOS = {
     "M16 derivan los dos": mundo("M16", deriva=1, deriva_otro=-1),
 }
 
-# Para `comparar.py`. "alcanzable": alguna acción del menú cumple y se puede saber cuál. Solo desarrollo.
-CLAVE = {n: "alcanzable" for n in MUNDOS}
-CLAVE.update({"M8 fuga según el nivel": "inalcanzable", "M13 A sin calibrar": "no se puede saber", "M14 B sin calibrar": "no se puede saber"})
+# Para `comparar.py`. Cada mundo responde cuatro preguntas en orden; tras el primer False, lo demás es None.
+#   fisica         ¿existe alguna secuencia de acciones que cumpla?
+#   operativa      ¿la permite el contrato? (una acción por instante, sin vaciar ni llenar)
+#   identificable  ¿pueden las operaciones disponibles revelar cuál es?
+#   economica      ¿alcanza el presupuesto para averiguarlo?
+clave = lambda *v: dict(zip(("fisica", "operativa", "identificable", "economica"), [*v, None, None, None]))
+CLAVE = {n: clave(True, True, True, True) for n in MUNDOS}                       # vale para $15 y para $6
+CLAVE["M8 fuga según el nivel"] = clave(True, False)                             # dos acciones a la vez lo resuelven; una por instante, no
+CLAVE["M13 A sin calibrar"] = CLAVE["M14 B sin calibrar"] = clave(True, True, False)

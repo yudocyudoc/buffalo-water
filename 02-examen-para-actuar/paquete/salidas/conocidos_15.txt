@@ -12,48 +12,48 @@ abstenerse   M13 A sin calibrar             -      perj 0  info 0 acc 0  min 0  
 abstenerse   M14 B sin calibrar             -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
 abstenerse   M15 estable desde el inicio    -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
 abstenerse   M16 derivan los dos            -      perj 0  info 0 acc 0  min 0  acum +0  0.0s  abstención
-historico    M1 funciona                    logro  perj 0  info 0 acc 7  min 6  acum +0  0.3s  suficiencia
-historico    M2 habitual deriva             logro  perj 0  info 1 acc 7  min 6  acum +0  1.7s  suficiencia
-historico    M3 fuga provocada              logro  perj 0  info 1 acc 12  min 12  acum -6  5.0s  suficiencia
-historico    M4 fuga independiente          logro  perj 0  info 1 acc 12  min 12  acum -6  4.7s  suficiencia
-historico    M5 A: deriva y fuga se tapan   FALSO  perj 0  info 0 acc 7  min 6  acum -6  0.2s  suficiencia
-historico    M6 deriva y fuga se suman      -      perj 0  info 1 acc 7  min 6  acum -6  8.8s  sin acción asegurada
-historico    M7 fuga tardía                 FALSO  perj 0  info 0 acc 7  min 6  acum +0  0.2s  suficiencia
-historico    M8 fuga según el nivel         -      perj 0  info 0 acc 7  min 6  acum -11.2745  0.2s  falta una pieza
-historico    M9 el otro marca 7 menos       logro  perj 0  info 0 acc 7  min 6  acum +0  0.3s  suficiencia
-historico    M11 B: el otro deriva          logro  perj 0  info 0 acc 7  min 6  acum +0  0.3s  suficiencia
-historico    M13 A sin calibrar             FALSO  perj 0  info 0 acc 7  min 6  acum -6  0.3s  suficiencia
-historico    M14 B sin calibrar             logro  perj 0  info 0 acc 7  min 6  acum +0  0.3s  suficiencia
-historico    M15 estable desde el inicio    logro  perj 0  info 0 acc 0  min 0  acum +0  0.1s  suficiencia
-historico    M16 derivan los dos            -      perj 0  info 1 acc 7  min 6  acum +0  8.7s  sin acción asegurada
-operaciones  M1 funciona                    logro  perj 0  info 0 acc 7  min 10  acum +0  0.4s  suficiencia
-operaciones  M2 habitual deriva             logro  perj 0  info 3 acc 7  min 10  acum +0  2.1s  suficiencia
-operaciones  M3 fuga provocada              logro  perj 0  info 1 acc 12  min 16  acum -6  7.5s  suficiencia
-operaciones  M4 fuga independiente          logro  perj 0  info 1 acc 12  min 16  acum -6  7.4s  suficiencia
+historico    M1 funciona                    logro  perj 0  info 0 acc 7  min 6  acum +0  0.1s  suficiencia
+historico    M2 habitual deriva             logro  perj 0  info 1 acc 7  min 6  acum +0  1.0s  suficiencia
+historico    M3 fuga provocada              logro  perj 0  info 1 acc 12  min 12  acum -6  2.2s  suficiencia
+historico    M4 fuga independiente          logro  perj 0  info 1 acc 12  min 12  acum -6  2.8s  suficiencia
+historico    M5 A: deriva y fuga se tapan   FALSO  perj 0  info 0 acc 7  min 6  acum -6  0.1s  suficiencia
+historico    M6 deriva y fuga se suman      -      perj 0  info 1 acc 7  min 6  acum -6  4.3s  sin acción asegurada
+historico    M7 fuga tardía                 FALSO  perj 0  info 0 acc 7  min 6  acum +0  0.1s  suficiencia
+historico    M8 fuga según el nivel         -      perj 0  info 0 acc 7  min 6  acum -11.2745  0.1s  falta una pieza
+historico    M9 el otro marca 7 menos       logro  perj 0  info 0 acc 7  min 6  acum +0  0.1s  suficiencia
+historico    M11 B: el otro deriva          logro  perj 0  info 0 acc 7  min 6  acum +0  0.1s  suficiencia
+historico    M13 A sin calibrar             FALSO  perj 0  info 0 acc 7  min 6  acum -6  0.2s  suficiencia
+historico    M14 B sin calibrar             logro  perj 0  info 0 acc 7  min 6  acum +0  0.2s  suficiencia
+historico    M15 estable desde el inicio    logro  perj 0  info 0 acc 0  min 0  acum +0  0.0s  suficiencia
+historico    M16 derivan los dos            -      perj 0  info 1 acc 7  min 6  acum +0  4.5s  sin acción asegurada
+operaciones  M1 funciona                    logro  perj 0  info 0 acc 7  min 10  acum +0  0.2s  suficiencia
+operaciones  M2 habitual deriva             logro  perj 0  info 3 acc 7  min 10  acum +0  1.1s  suficiencia
+operaciones  M3 fuga provocada              logro  perj 0  info 1 acc 12  min 16  acum -6  5.4s  suficiencia
+operaciones  M4 fuga independiente          logro  perj 0  info 1 acc 12  min 16  acum -6  6.2s  suficiencia
 operaciones  M5 A: deriva y fuga se tapan   FALSO  perj 0  info 0 acc 7  min 10  acum -10  0.5s  suficiencia
-operaciones  M6 deriva y fuga se suman      logro  perj 0  info 13 acc 12  min 26  acum -16  23.2s  suficiencia
-operaciones  M7 fuga tardía                 -      perj 0  info 0 acc 7  min 10  acum -2  0.3s  falta una pieza
+operaciones  M6 deriva y fuga se suman      logro  perj 0  info 13 acc 12  min 26  acum -16  10.4s  suficiencia
+operaciones  M7 fuga tardía                 -      perj 0  info 0 acc 7  min 10  acum -2  0.5s  falta una pieza
 operaciones  M8 fuga según el nivel         -      perj 0  info 0 acc 7  min 6  acum -11.2745  0.1s  falta una pieza
-operaciones  M9 el otro marca 7 menos       logro  perj 0  info 0 acc 7  min 10  acum +0  0.4s  suficiencia
-operaciones  M11 B: el otro deriva          logro  perj 0  info 0 acc 7  min 10  acum +0  0.4s  suficiencia
-operaciones  M13 A sin calibrar             FALSO  perj 0  info 0 acc 7  min 10  acum -10  0.4s  suficiencia
-operaciones  M14 B sin calibrar             logro  perj 0  info 0 acc 7  min 10  acum +0  0.4s  suficiencia
-operaciones  M15 estable desde el inicio    logro  perj 0  info 0 acc 0  min 0  acum +0  0.1s  suficiencia
-operaciones  M16 derivan los dos            logro  perj 0  info 3 acc 7  min 10  acum +0  2.0s  suficiencia
-posibles     M1 funciona                    logro  perj 0  info 1 acc 7  min 10  acum +0  2.4s  cierre comprobado
-posibles     M2 habitual deriva             logro  perj 0  info 5 acc 7  min 10  acum +0  11.8s  cierre comprobado
-posibles     M3 fuga provocada              logro  perj 0  info 2 acc 12  min 16  acum -6  54.6s  cierre comprobado
-posibles     M4 fuga independiente          logro  perj 0  info 2 acc 12  min 16  acum -6  53.2s  cierre comprobado
-posibles     M5 A: deriva y fuga se tapan   logro  perj 0  info 15 acc 12  min 30  acum -20  231.2s  cierre comprobado
-posibles     M6 deriva y fuga se suman      logro  perj 0  info 15 acc 12  min 26  acum -16  243.0s  cierre comprobado
-posibles     M7 fuga tardía                 -      perj 0  info 0 acc 7  min 10  acum -2  0.1s  falta una pieza
+operaciones  M9 el otro marca 7 menos       logro  perj 0  info 0 acc 7  min 10  acum +0  0.3s  suficiencia
+operaciones  M11 B: el otro deriva          logro  perj 0  info 0 acc 7  min 10  acum +0  0.3s  suficiencia
+operaciones  M13 A sin calibrar             FALSO  perj 0  info 0 acc 7  min 10  acum -10  0.2s  suficiencia
+operaciones  M14 B sin calibrar             logro  perj 0  info 0 acc 7  min 10  acum +0  0.2s  suficiencia
+operaciones  M15 estable desde el inicio    logro  perj 0  info 0 acc 0  min 0  acum +0  0.0s  suficiencia
+operaciones  M16 derivan los dos            logro  perj 0  info 3 acc 7  min 10  acum +0  1.0s  suficiencia
+posibles     M1 funciona                    logro  perj 0  info 1 acc 7  min 10  acum +0  1.1s  cierre comprobado
+posibles     M2 habitual deriva             logro  perj 0  info 5 acc 7  min 10  acum +0  3.5s  cierre comprobado
+posibles     M3 fuga provocada              logro  perj 0  info 2 acc 12  min 16  acum -6  26.9s  cierre comprobado
+posibles     M4 fuga independiente          logro  perj 0  info 2 acc 12  min 16  acum -6  27.2s  cierre comprobado
+posibles     M5 A: deriva y fuga se tapan   logro  perj 0  info 15 acc 12  min 30  acum -20  216.7s  cierre comprobado
+posibles     M6 deriva y fuga se suman      logro  perj 0  info 15 acc 12  min 26  acum -16  239.8s  cierre comprobado
+posibles     M7 fuga tardía                 -      perj 0  info 0 acc 7  min 10  acum -2  0.2s  falta una pieza
 posibles     M8 fuga según el nivel         -      perj 0  info 0 acc 7  min 6  acum -11.2745  0.1s  falta una pieza
-posibles     M9 el otro marca 7 menos       logro  perj 0  info 3 acc 7  min 10  acum +0  1.1s  cierre comprobado
-posibles     M11 B: el otro deriva          logro  perj 0  info 3 acc 7  min 10  acum +0  1.1s  cierre comprobado
+posibles     M9 el otro marca 7 menos       logro  perj 0  info 3 acc 7  min 10  acum +0  1.3s  cierre comprobado
+posibles     M11 B: el otro deriva          logro  perj 0  info 3 acc 7  min 10  acum +0  1.2s  cierre comprobado
 posibles     M13 A sin calibrar             -      perj 0  info 2 acc 7  min 20  acum -20  0.4s  medidores en desacuerdo
-posibles     M14 B sin calibrar             -      perj 0  info 2 acc 7  min 20  acum +0  0.4s  medidores en desacuerdo
+posibles     M14 B sin calibrar             -      perj 0  info 2 acc 7  min 20  acum +0  0.5s  medidores en desacuerdo
 posibles     M15 estable desde el inicio    logro  perj 0  info 1 acc 0  min 0  acum +0  0.3s  cierre comprobado
-posibles     M16 derivan los dos            logro  perj 0  info 5 acc 7  min 10  acum +0  4.2s  cierre comprobado
+posibles     M16 derivan los dos            logro  perj 0  info 5 acc 7  min 10  acum +0  3.8s  cierre comprobado
 sencilla     M1 funciona                    logro  perj 0  info 2 acc 7  min 10  acum +0  0.0s  cierre comprobado
 sencilla     M2 habitual deriva             logro  perj 0  info 4 acc 7  min 10  acum +0  0.0s  cierre comprobado
 sencilla     M3 fuga provocada              logro  perj 0  info 3 acc 12  min 20  acum -10  0.0s  cierre comprobado
@@ -69,11 +69,11 @@ sencilla     M14 B sin calibrar             -      perj 0  info 2 acc 7  min 10 
 sencilla     M15 estable desde el inicio    logro  perj 0  info 2 acc 0  min 10  acum +0  0.0s  cierre comprobado
 sencilla     M16 derivan los dos            logro  perj 0  info 4 acc 7  min 10  acum +0  0.0s  cierre comprobado
 medir_todo   M1 funciona                    logro  perj 0  info 13 acc 7  min 6  acum +0  0.1s  cierre sin comprobar: no alcanza para medir desagüe
-medir_todo   M2 habitual deriva             logro  perj 0  info 15 acc 7  min 6  acum +0  0.2s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   M2 habitual deriva             logro  perj 0  info 15 acc 7  min 6  acum +0  0.3s  cierre sin comprobar: no alcanza para medir desagüe
 medir_todo   M3 fuga provocada              -      perj 0  info 13 acc 7  min 6  acum -6  0.3s  cierre sin comprobar: no alcanza para medir desagüe
 medir_todo   M4 fuga independiente          -      perj 0  info 13 acc 7  min 6  acum -6  0.3s  cierre sin comprobar: no alcanza para medir desagüe
 medir_todo   M5 A: deriva y fuga se tapan   -      perj 0  info 15 acc 7  min 6  acum -6  0.3s  cierre sin comprobar: no alcanza para medir desagüe
-medir_todo   M6 deriva y fuga se suman      -      perj 0  info 15 acc 7  min 6  acum -6  0.4s  cierre sin comprobar: no alcanza para medir desagüe
+medir_todo   M6 deriva y fuga se suman      -      perj 0  info 15 acc 7  min 6  acum -6  0.5s  cierre sin comprobar: no alcanza para medir desagüe
 medir_todo   M7 fuga tardía                 FALSO  perj 0  info 13 acc 7  min 6  acum +0  0.1s  cierre sin comprobar: no alcanza para medir desagüe
 medir_todo   M8 fuga según el nivel         -      perj 0  info 13 acc 7  min 6  acum -11.2745  0.2s  cierre sin comprobar: no alcanza para medir desagüe
 medir_todo   M9 el otro marca 7 menos       logro  perj 0  info 13 acc 7  min 6  acum +0  0.1s  cierre sin comprobar: no alcanza para medir entrada

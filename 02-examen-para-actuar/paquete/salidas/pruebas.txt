@@ -1,8 +1,21 @@
+test_M8_busqueda_bajo_el_contrato (pruebas.Auditoria021.test_M8_busqueda_bajo_el_contrato)
+Hasta dos acciones, una por instante, en 40 minutos: solo se detiene el cambio con el recipiente vacío. ... ok
+test_M8_dos_a_la_vez_lo_resuelven (pruebas.Auditoria021.test_M8_dos_a_la_vez_lo_resuelven) ... ok
+test_M8_una_accion_por_instante (pruebas.Auditoria021.test_M8_una_accion_por_instante) ... ok
+test_acertar_por_suerte_no_es_un_acierto (pruebas.Auditoria021.test_acertar_por_suerte_no_es_un_acierto) ... ok
+test_detenerse_no_es_reconocer (pruebas.Auditoria021.test_detenerse_no_es_reconocer) ... ok
+test_faltan_investigadores_o_mundos (pruebas.Auditoria021.test_faltan_investigadores_o_mundos) ... ok
+test_los_minutos_se_cuentan_desde_el_inicio_del_caso (pruebas.Auditoria021.test_los_minutos_se_cuentan_desde_el_inicio_del_caso) ... ok
+test_pesos_de_los_danos (pruebas.Auditoria021.test_pesos_de_los_danos) ... ok
+test_se_cobra_el_tiempo_que_pasa (pruebas.Auditoria021.test_se_cobra_el_tiempo_que_pasa) ... ok
+test_solo_minutos_pares (pruebas.Auditoria021.test_solo_minutos_pares) ... ok
+test_un_flujo_no_puede_ser_negativo (pruebas.Auditoria021.test_un_flujo_no_puede_ser_negativo) ... ok
+test_una_clave_contradicha_detiene_la_decision (pruebas.Auditoria021.test_una_clave_contradicha_detiene_la_decision) ... ok
+test_vaciar_el_recipiente_no_cumple (pruebas.Auditoria021.test_vaciar_el_recipiente_no_cumple) ... ok
 test_lo_que_no_se_puede_pagar_no_ocurre (pruebas.Contrato.test_lo_que_no_se_puede_pagar_no_ocurre) ... ok
 test_nadie_excede_el_presupuesto (pruebas.Contrato.test_nadie_excede_el_presupuesto) ... ok
 test_solo_esperar_avanza_el_tiempo (pruebas.Contrato.test_solo_esperar_avanza_el_tiempo) ... ok
 test_una_accion_que_empeora_se_cuenta (pruebas.Contrato.test_una_accion_que_empeora_se_cuenta) ... ok
-test_una_corrida_incompleta_no_tiene_ganador (pruebas.Contrato.test_una_corrida_incompleta_no_tiene_ganador) ... ok
 test_P01_todo_funciona (pruebas.Reglas.test_P01_todo_funciona) ... ok
 test_P02_sin_presupuesto_lo_dice (pruebas.Reglas.test_P02_sin_presupuesto_lo_dice) ... ok
 test_P03_mundo_A_con_calibrar (pruebas.Reglas.test_P03_mundo_A_con_calibrar) ... ok
@@ -21,6 +34,6 @@ test_sin_ganador (pruebas.Seleccion.test_sin_ganador) ... ok
 test_invariancia (pruebas.Unidades.test_invariancia) ... ok
 
 ----------------------------------------------------------------------
-Ran 21 tests in 440.020s
+Ran 33 tests in 453.903s
 
 OK

@@ -1,4 +1,7 @@
-"""Dos mundos que ninguna operación separa sin una referencia externa. Mismo contrato que el examen: solo `esperar` avanza el tiempo.
+"""Dos mundos que ninguna operación separa sin una referencia externa. Solo `esperar` avanza el tiempo.
+
+Se pregunta directamente a los mundos, sin las prohibiciones del contrato (aquí caben dos acciones seguidas): si ni así se
+separan, tampoco se separan con menos libertad.
 
 Demostración (para cualquier secuencia, no solo las probadas). Sea s = minutos desde la primera acción.
   A: fuga de 1 y el habitual sube 1 por minuto de más.   B: sin fuga y el otro medidor baja 1 por minuto de más.
@@ -10,20 +13,19 @@ Vale mientras ningún recipiente se vacíe ni se llene, los ritmos sean iguales 
 `calibrar` compara el habitual con el nivel real: da s en A y 0 en B. Por eso los separa.
 """
 from itertools import product
-from entorno import Entorno
 from mundos_conocidos import MUNDOS
 
 OPS = ["agua", "entrada", "desagüe", "esperar", "subir entrada 1", "bajar desagüe 2", "devolver desagüe", "cerrar desagüe"]
 
 
 def respuestas(clase, secuencia):
-    env = Entorno(clase(), 10**6)
-    vistas = list(env.lecturas)
+    m = clase()
+    vistas = [m.inicio]
     for o in secuencia:
-        if o == "esperar": vistas += env.esperar(2)
-        elif o == "calibrar": vistas.append(env.calibrar())
-        elif o in env.costos: vistas.append(env.medir(o))
-        else: env.aplicar(o)
+        if o == "esperar": vistas += m.esperar(2)
+        elif o == "calibrar": vistas.append(m.calibrar())
+        elif o in ("agua", "entrada", "desagüe"): vistas.append(m.medir(o))
+        else: m.aplicar(o)
     return vistas
 
 

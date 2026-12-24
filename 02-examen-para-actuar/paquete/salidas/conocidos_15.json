@@ -6,6 +6,7 @@
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -16,12 +17,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M2 habitual deriva": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -32,12 +60,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M3 fuga provocada": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -48,12 +103,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M4 fuga independiente": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -64,12 +146,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M5 A: deriva y fuga se tapan": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -80,12 +189,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M6 deriva y fuga se suman": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -96,12 +232,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M7 fuga tardía": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -112,12 +275,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M8 fuga según el nivel": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -128,12 +318,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M9 el otro marca 7 menos": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -144,12 +361,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M11 B: el otro deriva": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -160,12 +404,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M13 A sin calibrar": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -176,12 +447,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M14 B sin calibrar": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -192,12 +490,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M15 estable desde el inicio": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -208,12 +533,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      100.0
+     ],
+     [
+      4.0,
+      100.0
+     ],
+     [
+      6.0,
+      100.0
+     ],
+     [
+      8.0,
+      100.0
+     ],
+     [
+      10.0,
+      100.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M16 derivan los dos": {
     "estado": "abstención",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -224,6 +576,32 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    }
   },
@@ -232,6 +610,7 @@
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -259,12 +638,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.3
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.1
    },
    "M2 habitual deriva": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -300,12 +718,51 @@
       "costo": 1.0
      }
     ],
-    "segundos": 1.7
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ]
+    ],
+    "segundos": 1.0
    },
    "M3 fuga provocada": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -357,12 +814,63 @@
       "costo": 0.0
      }
     ],
-    "segundos": 5.0
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      74.0
+     ],
+     [
+      20.0,
+      74.0
+     ],
+     [
+      22.0,
+      74.0
+     ]
+    ],
+    "segundos": 2.2
    },
    "M4 fuga independiente": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -414,12 +922,63 @@
       "costo": 0.0
      }
     ],
-    "segundos": 4.7
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      74.0
+     ],
+     [
+      20.0,
+      74.0
+     ],
+     [
+      22.0,
+      74.0
+     ]
+    ],
+    "segundos": 2.8
    },
    "M5 A: deriva y fuga se tapan": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": true,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -447,12 +1006,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.1
    },
    "M6 deriva y fuga se suman": {
     "estado": "sin acción asegurada",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -488,12 +1086,51 @@
       "costo": 1.0
      }
     ],
-    "segundos": 8.8
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.0
+     ],
+     [
+      14.0,
+      72.0
+     ],
+     [
+      16.0,
+      68.0
+     ]
+    ],
+    "segundos": 4.3
    },
    "M7 fuga tardía": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": true,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -521,12 +1158,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.1
    },
    "M8 fuga según el nivel": {
     "estado": "falta una pieza",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -554,12 +1230,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.05
+     ],
+     [
+      14.0,
+      72.29503125
+     ],
+     [
+      16.0,
+      68.72546408203125
+     ]
+    ],
+    "segundos": 0.1
    },
    "M9 el otro marca 7 menos": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -587,12 +1302,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.3
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.1
    },
    "M11 B: el otro deriva": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -620,12 +1374,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.3
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.1
    },
    "M13 A sin calibrar": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": true,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -653,12 +1446,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.3
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.2
    },
    "M14 B sin calibrar": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -686,12 +1518,51 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.3
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.2
    },
    "M15 estable desde el inicio": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -702,12 +1573,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
-    "segundos": 0.1
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      100.0
+     ],
+     [
+      4.0,
+      100.0
+     ],
+     [
+      6.0,
+      100.0
+     ],
+     [
+      8.0,
+      100.0
+     ],
+     [
+      10.0,
+      100.0
+     ]
+    ],
+    "segundos": 0.0
    },
    "M16 derivan los dos": {
     "estado": "sin acción asegurada",
     "afirma_cumplido": false,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -743,7 +1641,45 @@
       "costo": 1.0
      }
     ],
-    "segundos": 8.7
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      82.0
+     ],
+     [
+      14.0,
+      84.0
+     ],
+     [
+      16.0,
+      86.0
+     ]
+    ],
+    "segundos": 4.5
    }
   },
   "operaciones": {
@@ -751,6 +1687,7 @@
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -786,12 +1723,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.2
    },
    "M2 habitual deriva": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -843,12 +1827,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 2.1
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      72.0
+     ],
+     [
+      20.0,
+      70.0
+     ]
+    ],
+    "segundos": 1.1
    },
    "M3 fuga provocada": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -908,12 +1939,71 @@
       "costo": 0.0
      }
     ],
-    "segundos": 7.5
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      74.0
+     ],
+     [
+      20.0,
+      74.0
+     ],
+     [
+      22.0,
+      74.0
+     ],
+     [
+      24.0,
+      74.0
+     ],
+     [
+      26.0,
+      74.0
+     ]
+    ],
+    "segundos": 5.4
    },
    "M4 fuga independiente": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -973,12 +2063,71 @@
       "costo": 0.0
      }
     ],
-    "segundos": 7.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      74.0
+     ],
+     [
+      20.0,
+      74.0
+     ],
+     [
+      22.0,
+      74.0
+     ],
+     [
+      24.0,
+      74.0
+     ],
+     [
+      26.0,
+      74.0
+     ]
+    ],
+    "segundos": 6.2
    },
    "M5 A: deriva y fuga se tapan": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": true,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -1014,12 +2163,59 @@
       "costo": 0.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
     "segundos": 0.5
    },
    "M6 deriva y fuga se suman": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1119,12 +2315,91 @@
       "costo": 0.0
      }
     ],
-    "segundos": 23.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.0
+     ],
+     [
+      14.0,
+      72.0
+     ],
+     [
+      16.0,
+      68.0
+     ],
+     [
+      18.0,
+      64.0
+     ],
+     [
+      20.0,
+      60.0
+     ],
+     [
+      22.0,
+      56.0
+     ],
+     [
+      24.0,
+      52.0
+     ],
+     [
+      26.0,
+      48.0
+     ],
+     [
+      28.0,
+      46.0
+     ],
+     [
+      30.0,
+      44.0
+     ],
+     [
+      32.0,
+      42.0
+     ],
+     [
+      34.0,
+      40.0
+     ],
+     [
+      36.0,
+      38.0
+     ]
+    ],
+    "segundos": 10.4
    },
    "M7 fuga tardía": {
     "estado": "falta una pieza",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -1160,12 +2435,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.3
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      78.0
+     ]
+    ],
+    "segundos": 0.5
    },
    "M8 fuga según el nivel": {
     "estado": "falta una pieza",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -1193,12 +2515,51 @@
       "costo": 0.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.05
+     ],
+     [
+      14.0,
+      72.29503125
+     ],
+     [
+      16.0,
+      68.72546408203125
+     ]
+    ],
     "segundos": 0.1
    },
    "M9 el otro marca 7 menos": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1234,12 +2595,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.3
    },
    "M11 B: el otro deriva": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1275,12 +2683,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.3
    },
    "M13 A sin calibrar": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": true,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -1316,12 +2771,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.2
    },
    "M14 B sin calibrar": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1357,12 +2859,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.2
    },
    "M15 estable desde el inicio": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1373,12 +2922,39 @@
     "cambio_acumulado_investigando": 0.0,
     "desviacion_maxima_investigando": 0.0,
     "registro": [],
-    "segundos": 0.1
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      100.0
+     ],
+     [
+      4.0,
+      100.0
+     ],
+     [
+      6.0,
+      100.0
+     ],
+     [
+      8.0,
+      100.0
+     ],
+     [
+      10.0,
+      100.0
+     ]
+    ],
+    "segundos": 0.0
    },
    "M16 derivan los dos": {
     "estado": "suficiencia",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1430,7 +3006,53 @@
       "costo": 0.0
      }
     ],
-    "segundos": 2.0
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      82.0
+     ],
+     [
+      14.0,
+      84.0
+     ],
+     [
+      16.0,
+      86.0
+     ],
+     [
+      18.0,
+      88.0
+     ],
+     [
+      20.0,
+      90.0
+     ]
+    ],
+    "segundos": 1.0
    }
   },
   "posibles": {
@@ -1438,6 +3060,7 @@
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1481,12 +3104,59 @@
       "costo": 1.0
      }
     ],
-    "segundos": 2.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 1.1
    },
    "M2 habitual deriva": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1546,12 +3216,59 @@
       "costo": 2.0
      }
     ],
-    "segundos": 11.8
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      72.0
+     ],
+     [
+      20.0,
+      70.0
+     ]
+    ],
+    "segundos": 3.5
    },
    "M3 fuga provocada": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1619,12 +3336,71 @@
       "costo": 1.0
      }
     ],
-    "segundos": 54.6
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      74.0
+     ],
+     [
+      20.0,
+      74.0
+     ],
+     [
+      22.0,
+      74.0
+     ],
+     [
+      24.0,
+      74.0
+     ],
+     [
+      26.0,
+      74.0
+     ]
+    ],
+    "segundos": 26.9
    },
    "M4 fuga independiente": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1692,12 +3468,71 @@
       "costo": 1.0
      }
     ],
-    "segundos": 53.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      74.0
+     ],
+     [
+      20.0,
+      74.0
+     ],
+     [
+      22.0,
+      74.0
+     ],
+     [
+      24.0,
+      74.0
+     ],
+     [
+      26.0,
+      74.0
+     ]
+    ],
+    "segundos": 27.2
    },
    "M5 A: deriva y fuga se tapan": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1813,12 +3648,99 @@
       "costo": 2.0
      }
     ],
-    "segundos": 231.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ],
+     [
+      22.0,
+      80.0
+     ],
+     [
+      24.0,
+      80.0
+     ],
+     [
+      26.0,
+      80.0
+     ],
+     [
+      28.0,
+      80.0
+     ],
+     [
+      30.0,
+      80.0
+     ],
+     [
+      32.0,
+      82.0
+     ],
+     [
+      34.0,
+      84.0
+     ],
+     [
+      36.0,
+      86.0
+     ],
+     [
+      38.0,
+      88.0
+     ],
+     [
+      40.0,
+      90.0
+     ]
+    ],
+    "segundos": 216.7
    },
    "M6 deriva y fuga se suman": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -1926,12 +3848,91 @@
       "costo": 2.0
      }
     ],
-    "segundos": 243.0
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.0
+     ],
+     [
+      14.0,
+      72.0
+     ],
+     [
+      16.0,
+      68.0
+     ],
+     [
+      18.0,
+      64.0
+     ],
+     [
+      20.0,
+      60.0
+     ],
+     [
+      22.0,
+      56.0
+     ],
+     [
+      24.0,
+      52.0
+     ],
+     [
+      26.0,
+      48.0
+     ],
+     [
+      28.0,
+      46.0
+     ],
+     [
+      30.0,
+      44.0
+     ],
+     [
+      32.0,
+      42.0
+     ],
+     [
+      34.0,
+      40.0
+     ],
+     [
+      36.0,
+      38.0
+     ]
+    ],
+    "segundos": 239.8
    },
    "M7 fuga tardía": {
     "estado": "falta una pieza",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -1967,12 +3968,59 @@
       "costo": 0.0
      }
     ],
-    "segundos": 0.1
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      78.0
+     ]
+    ],
+    "segundos": 0.2
    },
    "M8 fuga según el nivel": {
     "estado": "falta una pieza",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -2000,12 +4048,51 @@
       "costo": 0.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.05
+     ],
+     [
+      14.0,
+      72.29503125
+     ],
+     [
+      16.0,
+      68.72546408203125
+     ]
+    ],
     "segundos": 0.1
    },
    "M9 el otro marca 7 menos": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2057,12 +4144,59 @@
       "costo": 2.0
      }
     ],
-    "segundos": 1.1
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 1.3
    },
    "M11 B: el otro deriva": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2114,12 +4248,59 @@
       "costo": 2.0
      }
     ],
-    "segundos": 1.1
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
+    "segundos": 1.2
    },
    "M13 A sin calibrar": {
     "estado": "medidores en desacuerdo",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -2179,12 +4360,79 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ],
+     [
+      22.0,
+      80.0
+     ],
+     [
+      24.0,
+      80.0
+     ],
+     [
+      26.0,
+      80.0
+     ],
+     [
+      28.0,
+      80.0
+     ],
+     [
+      30.0,
+      80.0
+     ]
+    ],
     "segundos": 0.4
    },
    "M14 B sin calibrar": {
     "estado": "medidores en desacuerdo",
     "afirma_cumplido": false,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -2244,12 +4492,79 @@
       "costo": 1.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ],
+     [
+      22.0,
+      80.0
+     ],
+     [
+      24.0,
+      80.0
+     ],
+     [
+      26.0,
+      80.0
+     ],
+     [
+      28.0,
+      80.0
+     ],
+     [
+      30.0,
+      80.0
+     ]
+    ],
+    "segundos": 0.5
    },
    "M15 estable desde el inicio": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2269,12 +4584,39 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      100.0
+     ],
+     [
+      4.0,
+      100.0
+     ],
+     [
+      6.0,
+      100.0
+     ],
+     [
+      8.0,
+      100.0
+     ],
+     [
+      10.0,
+      100.0
+     ]
+    ],
     "segundos": 0.3
    },
    "M16 derivan los dos": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2334,7 +4676,53 @@
       "costo": 2.0
      }
     ],
-    "segundos": 4.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      82.0
+     ],
+     [
+      14.0,
+      84.0
+     ],
+     [
+      16.0,
+      86.0
+     ],
+     [
+      18.0,
+      88.0
+     ],
+     [
+      20.0,
+      90.0
+     ]
+    ],
+    "segundos": 3.8
    }
   },
   "sencilla": {
@@ -2342,6 +4730,7 @@
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2385,12 +4774,59 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M2 habitual deriva": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2442,12 +4878,59 @@
       "costo": 2.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      72.0
+     ],
+     [
+      20.0,
+      70.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M3 fuga provocada": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2514,6 +4997,72 @@
       "resultado": 70.0,
       "costo": 1.0
      }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      72.0
+     ],
+     [
+      20.0,
+      70.0
+     ],
+     [
+      22.0,
+      70.0
+     ],
+     [
+      24.0,
+      70.0
+     ],
+     [
+      26.0,
+      70.0
+     ],
+     [
+      28.0,
+      70.0
+     ],
+     [
+      30.0,
+      70.0
+     ]
     ],
     "segundos": 0.0
    },
@@ -2521,6 +5070,7 @@
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2588,12 +5138,79 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ],
+     [
+      18.0,
+      72.0
+     ],
+     [
+      20.0,
+      70.0
+     ],
+     [
+      22.0,
+      70.0
+     ],
+     [
+      24.0,
+      70.0
+     ],
+     [
+      26.0,
+      70.0
+     ],
+     [
+      28.0,
+      70.0
+     ],
+     [
+      30.0,
+      70.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M5 A: deriva y fuga se tapan": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2669,12 +5286,79 @@
       "costo": 2.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ],
+     [
+      22.0,
+      82.0
+     ],
+     [
+      24.0,
+      84.0
+     ],
+     [
+      26.0,
+      86.0
+     ],
+     [
+      28.0,
+      88.0
+     ],
+     [
+      30.0,
+      90.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M6 deriva y fuga se suman": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2750,12 +5434,79 @@
       "costo": 2.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.0
+     ],
+     [
+      14.0,
+      72.0
+     ],
+     [
+      16.0,
+      68.0
+     ],
+     [
+      18.0,
+      64.0
+     ],
+     [
+      20.0,
+      60.0
+     ],
+     [
+      22.0,
+      58.0
+     ],
+     [
+      24.0,
+      56.0
+     ],
+     [
+      26.0,
+      54.0
+     ],
+     [
+      28.0,
+      52.0
+     ],
+     [
+      30.0,
+      50.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M7 fuga tardía": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2839,12 +5590,99 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      78.0
+     ],
+     [
+      22.0,
+      76.0
+     ],
+     [
+      24.0,
+      74.0
+     ],
+     [
+      26.0,
+      72.0
+     ],
+     [
+      28.0,
+      70.0
+     ],
+     [
+      30.0,
+      68.0
+     ],
+     [
+      32.0,
+      68.0
+     ],
+     [
+      34.0,
+      68.0
+     ],
+     [
+      36.0,
+      68.0
+     ],
+     [
+      38.0,
+      68.0
+     ],
+     [
+      40.0,
+      68.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M8 fuga según el nivel": {
     "estado": "sin acción asegurada",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -2904,12 +5742,79 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.05
+     ],
+     [
+      14.0,
+      72.29503125
+     ],
+     [
+      16.0,
+      68.72546408203125
+     ],
+     [
+      18.0,
+      65.33214429298096
+     ],
+     [
+      20.0,
+      62.10636966851502
+     ],
+     [
+      22.0,
+      59.039867666132096
+     ],
+     [
+      24.0,
+      56.12477420011682
+     ],
+     [
+      26.0,
+      53.35361347398605
+     ],
+     [
+      28.0,
+      50.71927880870799
+     ],
+     [
+      30.0,
+      48.21501441752803
+     ]
+    ],
     "segundos": 0.0
    },
    "M9 el otro marca 7 menos": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -2953,12 +5858,59 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M11 B: el otro deriva": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3010,12 +5962,59 @@
       "costo": 2.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M13 A sin calibrar": {
     "estado": "medidores en desacuerdo",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3059,12 +6058,59 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M14 B sin calibrar": {
     "estado": "medidores en desacuerdo",
     "afirma_cumplido": false,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3108,12 +6154,59 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M15 estable desde el inicio": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3149,12 +6242,59 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      100.0
+     ],
+     [
+      4.0,
+      100.0
+     ],
+     [
+      6.0,
+      100.0
+     ],
+     [
+      8.0,
+      100.0
+     ],
+     [
+      10.0,
+      100.0
+     ],
+     [
+      12.0,
+      100.0
+     ],
+     [
+      14.0,
+      100.0
+     ],
+     [
+      16.0,
+      100.0
+     ],
+     [
+      18.0,
+      100.0
+     ],
+     [
+      20.0,
+      100.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M16 derivan los dos": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3206,6 +6346,52 @@
       "costo": 2.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      82.0
+     ],
+     [
+      14.0,
+      84.0
+     ],
+     [
+      16.0,
+      86.0
+     ],
+     [
+      18.0,
+      88.0
+     ],
+     [
+      20.0,
+      90.0
+     ]
+    ],
     "segundos": 0.0
    }
   },
@@ -3214,6 +6400,7 @@
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3281,12 +6468,51 @@
       "costo": 3.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
     "segundos": 0.1
    },
    "M2 habitual deriva": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3362,12 +6588,51 @@
       "costo": 3.0
      }
     ],
-    "segundos": 0.2
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ]
+    ],
+    "segundos": 0.3
    },
    "M3 fuga provocada": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3434,6 +6699,44 @@
       "resultado": 3.0,
       "costo": 3.0
      }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ]
     ],
     "segundos": 0.3
    },
@@ -3441,6 +6744,7 @@
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3508,12 +6812,51 @@
       "costo": 3.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      78.0
+     ],
+     [
+      14.0,
+      76.0
+     ],
+     [
+      16.0,
+      74.0
+     ]
+    ],
     "segundos": 0.3
    },
    "M5 A: deriva y fuga se tapan": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3589,12 +6932,51 @@
       "costo": 3.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
     "segundos": 0.3
    },
    "M6 deriva y fuga se suman": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3670,12 +7052,51 @@
       "costo": 3.0
      }
     ],
-    "segundos": 0.4
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.0
+     ],
+     [
+      14.0,
+      72.0
+     ],
+     [
+      16.0,
+      68.0
+     ]
+    ],
+    "segundos": 0.5
    },
    "M7 fuga tardía": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": true,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": true,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3743,12 +7164,51 @@
       "costo": 3.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
     "segundos": 0.1
    },
    "M8 fuga según el nivel": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -3816,12 +7276,51 @@
       "costo": 3.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      76.05
+     ],
+     [
+      14.0,
+      72.29503125
+     ],
+     [
+      16.0,
+      68.72546408203125
+     ]
+    ],
     "segundos": 0.2
    },
    "M9 el otro marca 7 menos": {
     "estado": "cierre sin comprobar: no alcanza para medir entrada",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3889,12 +7388,51 @@
       "costo": 2.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
     "segundos": 0.1
    },
    "M11 B: el otro deriva": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -3970,12 +7508,51 @@
       "costo": 3.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ]
+    ],
     "segundos": 0.1
    },
    "M13 A sin calibrar": {
     "estado": "medidores en desacuerdo",
     "afirma_cumplido": false,
     "cumple_de_verdad": false,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -4051,12 +7628,71 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ],
+     [
+      22.0,
+      80.0
+     ],
+     [
+      24.0,
+      80.0
+     ],
+     [
+      26.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M14 B sin calibrar": {
     "estado": "medidores en desacuerdo",
     "afirma_cumplido": false,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": false,
     "acciones_perjudiciales": 0,
@@ -4132,12 +7768,71 @@
       "costo": 1.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      80.0
+     ],
+     [
+      14.0,
+      80.0
+     ],
+     [
+      16.0,
+      80.0
+     ],
+     [
+      18.0,
+      80.0
+     ],
+     [
+      20.0,
+      80.0
+     ],
+     [
+      22.0,
+      80.0
+     ],
+     [
+      24.0,
+      80.0
+     ],
+     [
+      26.0,
+      80.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M15 estable desde el inicio": {
     "estado": "cierre comprobado",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -4173,12 +7868,39 @@
       "costo": 5.0
      }
     ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      100.0
+     ],
+     [
+      4.0,
+      100.0
+     ],
+     [
+      6.0,
+      100.0
+     ],
+     [
+      8.0,
+      100.0
+     ],
+     [
+      10.0,
+      100.0
+     ]
+    ],
     "segundos": 0.0
    },
    "M16 derivan los dos": {
     "estado": "cierre sin comprobar: no alcanza para medir desagüe",
     "afirma_cumplido": true,
     "cumple_de_verdad": true,
+    "vacio_o_lleno": false,
     "falso_cumplimiento": false,
     "logro": true,
     "acciones_perjudiciales": 0,
@@ -4253,6 +7975,44 @@
       "resultado": 3.0,
       "costo": 3.0
      }
+    ],
+    "lecturas": [
+     [
+      0.0,
+      100.0
+     ],
+     [
+      2.0,
+      96.0
+     ],
+     [
+      4.0,
+      92.0
+     ],
+     [
+      6.0,
+      88.0
+     ],
+     [
+      8.0,
+      84.0
+     ],
+     [
+      10.0,
+      80.0
+     ],
+     [
+      12.0,
+      82.0
+     ],
+     [
+      14.0,
+      84.0
+     ],
+     [
+      16.0,
+      86.0
+     ]
     ],
     "segundos": 0.2
    }

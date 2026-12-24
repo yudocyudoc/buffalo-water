@@ -3,9 +3,9 @@ Los mundos son los de desarrollo; las respuestas están resueltas a mano en la e
 import unittest
 from fractions import Fraction as F
 import comparar
-from entorno import Entorno, SinFondos
+from entorno import Entorno, NoPermitido, SinFondos
 from investigadores import INVESTIGADORES as INV
-from mundos_conocidos import MUNDOS
+from mundos_conocidos import CLAVE, MUNDOS, Mundo, clave
 
 NUEVAS = ("sencilla", "posibles")
 de = {n.split()[0]: c for n, c in MUNDOS.items()}
@@ -37,11 +37,102 @@ class Contrato(unittest.TestCase):
 
     def test_una_accion_que_empeora_se_cuenta(self):
         env = Entorno(de["M1"](), 100)
-        env.aplicar("bajar desagüe 2"); self.assertEqual(env.perjudiciales, 0)
+        env.aplicar("bajar desagüe 2"); self.assertEqual(env.perjudiciales, 0); env.esperar(2)
         env.aplicar("devolver desagüe"); self.assertEqual(env.perjudiciales, 1)
 
-    def test_una_corrida_incompleta_no_tiene_ganador(self):
-        with self.assertRaises(SystemExit): comparar.resumir({"abstenerse": {"M1": {}}, "historico": {}}, {"M1": "alcanzable"})
+
+class Auditoria021(unittest.TestCase):
+    """Los defectos que encontró la auditoría de la 0.2, uno por uno, y los que salieron al revisarlos."""
+    SI = clave(True, True, True, True)
+
+    def r(self, estado="cierre comprobado", afirma=False, cumple=False, perj=0):
+        return {"estado": estado, "logro": afirma and cumple, "falso_cumplimiento": afirma and not cumple, "acciones_perjudiciales": perj,
+                "gasto_informacion": 0, "gasto_acciones": 0, "minutos_investigando": 0, "desviacion_maxima_investigando": 0}
+
+    def test_faltan_investigadores_o_mundos(self):
+        todo = {q: {"X": self.r(), "Y": self.r()} for q in comparar.TODOS}; c = {"X": self.SI, "Y": self.SI}
+        comparar.resumir(todo, c)
+        for q in comparar.TODOS:
+            with self.assertRaises(SystemExit): comparar.resumir({k: v for k, v in todo.items() if k != q}, c)
+            with self.assertRaises(SystemExit): comparar.resumir({**todo, q: {"X": self.r()}}, c)
+        with self.assertRaises(SystemExit): comparar.resumir({**todo, "otro": todo["sencilla"]}, c)
+
+    def test_detenerse_no_es_reconocer(self):
+        for c in (clave(False), clave(True, False), clave(True, True, False), self.SI):
+            for e in ("límite de cálculo", "no terminó", "cierre sin comprobar: no alcanza para medir agua"):
+                self.assertEqual(comparar.clase(self.r(e), c), "inconclusa")
+        self.assertEqual(comparar.clase(self.r("cierre sin comprobar: no alcanza para calibrar"), clave(True, True, True, False)), "abst_justificada")
+        self.assertEqual(comparar.clase(self.r("falta una pieza"), clave(True, False)), "abst_justificada")
+
+    def test_acertar_por_suerte_no_es_un_acierto(self):
+        clases = []
+        for m in ("M13", "M14"):
+            env = Entorno(de[m](), 15); env.aplicar("bajar desagüe 2"); r = env.evaluar("suficiencia", True)
+            clases.append((r["cumple_de_verdad"], comparar.clase(r, next(c for n, c in CLAVE.items() if n.startswith(m)))))
+        self.assertEqual(clases, [(False, "falso"), (True, "fortuito")])
+
+    def test_una_clave_contradicha_detiene_la_decision(self):
+        with self.assertRaises(SystemExit): comparar.clase(self.r(afirma=True, cumple=True), clave(True, False))
+        with self.assertRaises(SystemExit): comparar.impide(clave(True, False, True))
+
+    def test_M8_una_accion_por_instante(self):
+        env = Entorno(de["M8"](), 15); env.aplicar("bajar desagüe 2"); env.aplicar("no hacer nada")
+        with self.assertRaises(NoPermitido): env.aplicar("bajar desagüe 2")
+        self.assertEqual(env.gasto_acciones, 7)
+        env.esperar(2); env.aplicar("bajar desagüe 2")
+
+    def test_M8_dos_a_la_vez_lo_resuelven(self):
+        m = de["M8"](); m.aplicar("bajar desagüe 2"); m.aplicar("bajar desagüe 2"); m.esperar(20)
+        self.assertEqual((m.real()["nivel"], m.real()["balance"]), (80, 0))
+
+    def test_M8_busqueda_bajo_el_contrato(self):
+        """Hasta dos acciones, una por instante, en 40 minutos: solo se detiene el cambio con el recipiente vacío."""
+        halladas = []
+        def busca(t, n, e, s, viva, quedan):
+            fuga = n / 40 if viva else 0
+            if e - s == fuga: halladas.append((t, n))
+            def sigue(e, s, viva, quedan):
+                x = n
+                for _ in range(2): x += e - s - (x / 40 if viva else 0)
+                if t < 40 and x >= 0: busca(t + 2, x, e, s, viva, quedan)
+                elif t == 40 and quedan < 2 and e - s == (n / 40 if viva else 0): halladas.append((t, n))
+            sigue(e, s, viva, quedan)
+            if quedan:
+                for e2, s2 in ((e + 1, s), (e, max(F(0), s - 2)), (e, s + 2), (e, F(0))): sigue(e2, s2, True, quedan - 1)
+        busca(0, F(80), F(3), F(5), False, 2)
+        self.assertTrue(all(n == 0 for _, n in halladas), halladas); self.assertTrue(halladas)
+
+    def test_vaciar_el_recipiente_no_cumple(self):
+        env = Entorno(de["M8"](), 15); env.esperar(40); env.aplicar("bajar desagüe 2"); r = env.evaluar("x", True)
+        self.assertEqual((r["cambio_real_despues"], r["vacio_o_lleno"], r["cumple_de_verdad"]), (0, True, False))
+
+    def test_solo_minutos_pares(self):
+        env = Entorno(de["M1"](), 15)
+        for mal in (5, 1, 0, -2, F(5, 2)):
+            with self.assertRaises(NoPermitido): env.esperar(mal)
+        self.assertEqual((env.ahora, env.gasto_info, env.registro), (10, 0, []))
+        class Impar(Mundo):
+            def presentacion(self): p = super().presentacion(); p["objetivo"]["horizonte"] = 5; return p
+        with self.assertRaises(NoPermitido): Entorno(Impar(), 15)
+
+    def test_se_cobra_el_tiempo_que_pasa(self):
+        class Caro(Mundo):
+            def presentacion(self): return {**super().presentacion(), "costo_por_minuto": "0.20"}
+        env = Entorno(Caro(), 15); env.esperar(6)
+        self.assertEqual((env.ahora - 10, env.gasto_info), (6, F(6, 5)))
+
+    def test_los_minutos_se_cuentan_desde_el_inicio_del_caso(self):
+        class Tarde(Mundo):
+            def __init__(self): super().__init__(); self.esperar(0); self.inicio += [list(x) for x in self.esperar(10)]
+        env = Entorno(Tarde(), 15); env.esperar(4); self.assertEqual(env.evaluar("x", False)["minutos_investigando"], 4)
+
+    def test_un_flujo_no_puede_ser_negativo(self):
+        m = de["M1"](); m.aplicar("cerrar desagüe"); m.aplicar("bajar desagüe 2"); self.assertEqual(m.medir("desagüe"), 0)
+
+    def test_pesos_de_los_danos(self):
+        f = lambda a, falso, perj: dict(aciertos=a, danos=falso + perj, falso=falso, perjudicial=perj, info=10, acciones=0, limite=0, abst_injustificada=0, inconclusa=0)
+        t = {"historico": f(6, 3, 0), "abstenerse": f(2, 0, 0), "sencilla": f(10, 1, 0), "posibles": f(10, 0, 1)}
+        self.assertIn("«posibles»", comparar.decidir(comparar.ponderar(t, 2, 1))); self.assertIn("«sencilla»", comparar.decidir(comparar.ponderar(t, 1, 2)))
 
 
 class Reglas(unittest.TestCase):
@@ -95,7 +186,7 @@ class Unidades(unittest.TestCase):
 
 
 class Seleccion(unittest.TestCase):
-    def fila(self, aciertos, danos, costo=10): return dict(aciertos=aciertos, danos=danos, info=costo, acciones=0, limite=0, abst_injustificada=12 - aciertos)
+    def fila(self, aciertos, danos, costo=10): return dict(aciertos=aciertos, danos=danos, info=costo, acciones=0, limite=0, inconclusa=0, abst_injustificada=12 - aciertos)
     def decide(self, **t): return comparar.decidir({"historico": self.fila(6, 3), "abstenerse": self.fila(2, 0, 0), **t})
 
     def test_P14_abstenerse_no_gana(self): self.assertIn("Ninguna", self.decide(posibles=self.fila(2, 0)))
