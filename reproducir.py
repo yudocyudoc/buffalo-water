@@ -85,6 +85,9 @@ PRUEBAS = [     # etapa, qué se comprueba, ¿rápida?, cómo
     ("05", "300 mundos sorteados, el explicador", True, datos(["evaluar.py", "1000", "300", "r.json", "pronto", "tarde"], "r.json", f"05-explicador/{R}/examen.json", partes=("pronto", "tarde"))),
     ("05", "300 mundos sorteados, el Buffalo anterior", False, datos(["evaluar.py", "1000", "300", "r.json", "anterior"], "r.json", f"05-explicador/{R}/examen.json", partes=("anterior",))),
     ("05", "los intentos de romper al evaluador", True, texto(["romper.py"], f"05-explicador/{R}/romper.txt")),
+    ("08", "los cinco casos que rompían la primera versión", True, texto(["casos_b.py"], f"08-afirmar-lo-medido/{R}/casos.txt")),
+    ("08", "todas las frases, en los mundos del examen", True, texto(["evaluar_b.py", "1000", "300", "s.json"], f"08-afirmar-lo-medido/{R}/semillas_1000_a_1299.txt")),
+    ("08", "todas las frases, en 6,000 mundos nuevos", False, texto(["evaluar_b.py", "300000", "6000", "s.json"], f"08-afirmar-lo-medido/{R}/semillas_300000_a_305999.txt")),
 ]
 
 

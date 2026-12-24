@@ -12,11 +12,14 @@ Aquí está toda la historia, con lo que falló incluido.
 | [02 Examen para actuar](02-examen-para-actuar) | ¿Qué debe comprobar antes de actuar? | Una regla sencilla le gana: 10 de 12 contra 8 |
 | [03 Explicar](03-explicar) | ¿Averigua qué pasó? | 6 de 12 exactas, pero en W06 queda seguro de algo falso |
 | [04 Principios a mano](04-principios-a-mano) | ¿Bastaba con lo que ya sabíamos? | Sí para W06. Las reglas fijadas de antemano fallaron en W08 |
-| [05 Explicador](05-explicador) | ¿Funciona ya programado, en mundos que nadie eligió? | 0 afirmaciones falsas en 300 mundos; el anterior, en 37 |
+| [05 Explicador](05-explicador) | ¿Funciona ya programado, en mundos que nadie eligió? | Mejor que el anterior, pero decía de más: 19 de 253 mundos con alguna frase falsa |
+| [08 Afirmar solo lo medido](08-afirmar-lo-medido) | ¿Se corrige lo que encontraron las revisiones? | Sí: 0 de 5,105 mundos nuevos con frases falsas, contra 239 |
+
+Las etapas 06 (contraste con una regla que solo resta) y 07 (método para buscar errores) están en sus propias ramas.
 
 **Lo aprendido hasta hoy:** separar lo que se **afirma**, lo que se **supone** y lo que conviene **medir**. La explicación más simple es una hipótesis de trabajo, no una conclusión.
 
-**El punto más débil hoy:** todo depende de que el patrón para calibrar sea correcto. Además, el generador de mundos comparte los supuestos del programa, y no se ha probado con ruido.
+**El punto más débil hoy:** una regla que solo calibra y resta contesta igual o mejor *cuánto* cambia todo. Lo que Buffalo debería aportar, nombrar la causa, no se ha examinado. Todo depende también de que el patrón y los caudalímetros sean exactos. Además, el generador de mundos comparte los supuestos del programa, y no se ha probado con ruido.
 
 ## Compruébalo
 
@@ -25,7 +28,7 @@ Solo hace falta Python 3.11 o posterior.
 ```powershell
 git clone https://github.com/yudocyudoc/buffalo-water.git
 cd buffalo-water
-python reproducir.py            # lo rápido: 16 comprobaciones en unos minutos
+python reproducir.py            # lo rápido: 18 comprobaciones en unos minutos
 python reproducir.py todo       # todo, cerca de una hora
 ```
 

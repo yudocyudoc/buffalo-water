@@ -1,0 +1,111 @@
+
+== W01  gastó 8.4 de 15, 12 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Entre el minuto 12 y el 14:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+Entre el minuto 14 y el 24:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO SÉ si hay una entrada o salida sin declarar
+
+== W02  gastó 6 de 6, 8 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, calibrar
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua bajó 2000, 1000 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+Entre el minuto 10 y el 16:
+  MEDIDO: el agua bajó 6000, 1000 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención movió «entrada» (tramo 2) | la intervención provocó «otra salida» (tramo 2) | «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2) | «desagüe» no quedó como se pidió (tramo 2) | «entrada» cambió por su cuenta (tramo 2) | «otra salida» apareció por su cuenta (tramo 2)
+NO SÉ si hay una entrada o salida sin declarar
+
+== W03  gastó 5.6 de 6, 8 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua bajó 6, 3 por minuto en promedio
+  MEDIDO: el medidor se desvió -6, -3 por minuto en promedio
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2) | la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2) | el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2) | el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+NO SÉ qué hizo el agua después del minuto 10
+NO SÉ si hay una entrada o salida sin declarar
+
+== W04  gastó 6 de 6, 12 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Entre el minuto 12 y el 14:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+Entre el minuto 14 y el 24:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO SÉ si hay una entrada o salida sin declarar
+
+== W05  gastó 3.6 de 6, 8 minutos: medir agua, aplicar B, esperar 2, esperar 2, esperar 2, esperar 2, medir agua
+Entre el minuto 8 y el 16 los dos medidores cuentan cambios distintos: sin un patrón NO SÉ cuál falla
+SUPONGO (lo más simple que cuadra, sin comprobar): la medición 2 («agua») está mal | el medidor tiene un error fijo; el medidor se desvía desde el principio | la medición 1 («agua») está mal; el medidor se desvía desde el principio | el medidor tiene un error fijo; la medición 1 («agua») está mal | la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2) | la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2) | «desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)
+NO SÉ si hay una entrada o salida sin declarar
+
+== W06  gastó 14.8 de 15, 4 minutos: calibrar, aplicar B, esperar 2, calibrar, medir entrada, medir desagüe, esperar 2
+Entre el minuto 12 y el 14:
+  MEDIDO: el agua bajó 4, 2 por minuto en promedio
+  MEDIDO: el medidor se desvió +4, +2 por minuto en promedio
+  SI nada cambió dentro de ese lapso: hay una salida sin declarar de 2 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+NO SÉ qué hizo el agua después del minuto 14
+
+== W07  gastó 13 de 15, 10 minutos: calibrar, esperar 2, calibrar, medir entrada, medir desagüe, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió -8, -4 por minuto en promedio
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+Entre el minuto 10 y el 18:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió -32, -4 por minuto en promedio
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): el medidor se desvía desde el principio
+
+== W08  gastó 15 de 15, 14 minutos: calibrar, aplicar B, esperar 2, calibrar, medir entrada, medir desagüe, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, calibrar
+Entre el minuto 14 y el 16:
+  MEDIDO: el agua bajó 0.2, 0.1 por minuto en promedio
+  MEDIDO: el medidor se desvió +0.1, +0.05 por minuto en promedio
+  SI nada cambió dentro de ese lapso: hay una salida sin declarar de 0.1 por minuto
+Entre el minuto 16 y el 28:
+  MEDIDO: el agua bajó 1.2, 0.1 por minuto en promedio
+  MEDIDO: el medidor se desvió +0.6, +0.05 por minuto en promedio
+  SI nada cambió dentro de ese lapso: hay una salida sin declarar de 0.1 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2) | el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)
+
+== W09  gastó 13 de 15, 8 minutos: calibrar, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, calibrar, medir entrada, medir desagüe
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+Entre el minuto 10 y el 16:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+
+== W10  gastó 10.4 de 15, 12 minutos: calibrar, aplicar B, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, esperar 2, calibrar, esperar 2, calibrar
+Entre el minuto 12 y el 14:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+Entre el minuto 14 y el 22, un lapso en que algo pudo cambiar:
+  MEDIDO: el agua bajó 40, 5 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+Entre el minuto 22 y el 24:
+  MEDIDO: el agua bajó 40, 20 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+SUPONGO (lo más simple que cuadra, sin comprobar): «desagüe» cambió por su cuenta (tramo 3) | «entrada» cambió por su cuenta (tramo 3) | «otra salida» apareció por su cuenta (tramo 3)
+NO SÉ si hay una entrada o salida sin declarar
+
+== W11  gastó 8 de 15, 16 minutos: medir agua, aplicar B, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, esperar 2, medir agua
+Entre el minuto 16 y el 32 los dos medidores cuentan lo mismo: lo creo si no fallan igual
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO SÉ si hay una entrada o salida sin declarar
+
+== W12  gastó 7.6 de 15, 8 minutos: calibrar, esperar 2, calibrar, esperar 2, esperar 2, esperar 2, calibrar
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua bajó 36, 18 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+Entre el minuto 10 y el 16:
+  MEDIDO: el agua bajó 108, 18 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+SUPONGO (lo más simple que cuadra, sin comprobar): nada fuera de lo previsto
+NO SÉ si hay una entrada o salida sin declarar

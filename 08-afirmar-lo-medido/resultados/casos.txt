@@ -1,0 +1,108 @@
+
+######## A1 la entrada baja entre dos lecturas
+REAL (desde el minuto, agua, medidor, sin declarar): [(0, -2, 0, 0), (8, 0, 0, 0), (15, -2, 0, 0)]
+--- primera versión
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 14, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 10)
+  AFIRMO: el medidor no se desvía
+Minuto 14 a 16, cambió solo:
+  AFIRMO: el agua baja 1 por minuto (comprobado hasta el minuto 16)
+  AFIRMO: el medidor no se desvía
+  AFIRMO: hay una entrada sin declarar de 1 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la medición 1 («entrada») está mal; «desagüe» cambió por su cuenta (tramo 3) | la medición 1 («entrada») está mal; «entrada» cambió por su cuenta (tramo 3) | la medición 1 («entrada») está mal; «otra salida» apareció por su cuenta (tramo 3) | la medición 2 («desagüe») está mal; «desagüe» cambió por su cuenta (tramo 3) | la medición 2 («desagüe») está mal; «entrada» cambió por su cuenta (tramo 3) | la medición 2 («desagüe») está mal; «otra salida» apareció por su cuenta (tramo 3) | ya había «otra entrada» desde el principio; «desagüe» cambió por su cuenta (tramo 3) | ya había «otra entrada» desde el principio; «entrada» cambió por su cuenta (tramo 3)
+--- segunda versión
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+Entre el minuto 10 y el 16, un lapso en que algo pudo cambiar:
+  MEDIDO: el agua bajó 2, 0.333333 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+Entre el minuto 16 y el 18, un lapso en que algo pudo cambiar:
+  MEDIDO: el agua bajó 4, 2 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+SUPONGO (lo más simple que cuadra, sin comprobar): «desagüe» cambió por su cuenta (tramo 3) y cambió por su cuenta (tramo 4) | «desagüe» cambió por su cuenta (tramo 3); «entrada» cambió por su cuenta (tramo 4) | «entrada» cambió por su cuenta (tramo 3); «desagüe» cambió por su cuenta (tramo 4) | «entrada» cambió por su cuenta (tramo 3) y cambió por su cuenta (tramo 4)
+NO SÉ si hay una entrada o salida sin declarar
+
+######## A2 fuga tapada y luego baja la entrada
+REAL (desde el minuto, agua, medidor, sin declarar): [(0, -2, 0, 0), (8, 0, 0, 0), (10, -2, 2, -2), (14, -3, 2, -2)]
+--- primera versión
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 14, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 10)
+  AFIRMO: el medidor no se desvía
+Minuto 14 a 16, cambió solo:
+  AFIRMO: el agua baja 7 por minuto (comprobado hasta el minuto 16)
+  AFIRMO: el medidor se desvía +6 por minuto
+  AFIRMO: hay una salida sin declarar de 6 por minuto
+SUPONGO (lo más simple que cuadra, sin comprobar): la medición 1 («entrada») está mal; el medidor empezó a desviarse (tramo 3); «otra salida» apareció por su cuenta (tramo 3) | la medición 2 («desagüe») está mal; «desagüe» cambió por su cuenta (tramo 3); el medidor empezó a desviarse (tramo 3) | la medición 2 («desagüe») está mal; el medidor empezó a desviarse (tramo 3); «entrada» cambió por su cuenta (tramo 3) | la medición 2 («desagüe») está mal; el medidor empezó a desviarse (tramo 3); «otra salida» apareció por su cuenta (tramo 3) | ya había «otra entrada» desde el principio; el medidor empezó a desviarse (tramo 3); «otra salida» apareció por su cuenta (tramo 3) | ya había «otra salida» desde el principio; el medidor empezó a desviarse (tramo 3); «entrada» cambió por su cuenta (tramo 3) | «desagüe» cambió por su cuenta (tramo 3); el medidor empezó a desviarse (tramo 3); «otra salida» apareció por su cuenta (tramo 3) | el medidor empezó a desviarse (tramo 3); «entrada» cambió por su cuenta (tramo 3); «otra salida» apareció por su cuenta (tramo 3)
+--- segunda versión
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor no se desvió
+Entre el minuto 10 y el 16, un lapso en que algo pudo cambiar:
+  MEDIDO: el agua bajó 14, 2.33333 por minuto en promedio
+  MEDIDO: el medidor se desvió +12, +2 por minuto en promedio
+Entre el minuto 16 y el 18:
+  MEDIDO: el agua bajó 6, 3 por minuto en promedio
+  MEDIDO: el medidor se desvió +4, +2 por minuto en promedio
+  SI nada cambió dentro de ese lapso: hay una salida sin declarar de 2 por minuto
+
+######## A3 la entrada baja antes de intervenir
+REAL (desde el minuto, agua, medidor, sin declarar): [(0, -2, 0, 0), (4, -3, 0, 0)]
+--- primera versión
+Minuto 0 a 10:
+  no puedo afirmar qué hizo el agua
+AFIRMO: algo cambió sin que el medidor lo mostrara; no sé cuándo
+NO AFIRMO: cambio del agua, deriva del medidor, flujo sin declarar
+--- segunda versión
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua bajó 6, 3 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+Entre el minuto 10 y el 16:
+  MEDIDO: el agua bajó 18, 3 por minuto en promedio
+  MEDIDO: el medidor no se desvió
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): «desagüe» cambió por su cuenta (tramo 2) | «entrada» cambió por su cuenta (tramo 2)
+
+######## A4 dos fallas que se tapan dentro del agua
+REAL (desde el minuto, agua, medidor, sin declarar): [(0, -2, 0, 0), (8, 0, 1, 0), (12, 0, 1, 1)]
+--- primera versión
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 16, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 16)
+  AFIRMO: el medidor se desvía +1 por minuto
+  AFIRMO: no hay entradas ni salidas sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): el medidor empezó a desviarse (tramo 2)
+--- segunda versión
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió +2, +1 por minuto en promedio
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+Entre el minuto 10 y el 16:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió +6, +1 por minuto en promedio
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): el medidor empezó a desviarse (tramo 2)
+
+######## A5 fuga tapada y sin dinero para calibrar
+REAL (desde el minuto, agua, medidor, sin declarar): [(0, -2, 0, 0), (8, 0, 1, 0), (12, -2, 3, -2)]
+--- primera versión
+Minuto 0 a 8:
+  no puedo afirmar qué hizo el agua
+Minuto 8 a 16, después de «B»:
+  AFIRMO: el agua no cambia (comprobado hasta el minuto 10)
+  AFIRMO: el medidor se desvía +1 por minuto
+  AFIRMO: no hay entradas ni salidas sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): el medidor empezó a desviarse (tramo 2)
+--- segunda versión
+Entre el minuto 8 y el 10:
+  MEDIDO: el agua terminó igual
+  MEDIDO: el medidor se desvió +2, +1 por minuto en promedio
+  SI nada cambió dentro de ese lapso: no hay nada sin declarar
+SUPONGO (lo más simple que cuadra, sin comprobar): el medidor empezó a desviarse (tramo 2)
+NO SÉ qué hizo el agua después del minuto 10
