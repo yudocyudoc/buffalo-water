@@ -1,0 +1,651 @@
+
+## M1 funciona | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 0
+}
+
+## M2 medidor deriva | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua"
+ ],
+ "gasto": 8,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "el medidor empezó a desviarse (tramo 2)"
+ ],
+ "alternativas_declaradas": 18,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 1
+}
+
+## M3 fuga provocada | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "aplicar: subir entrada 1"
+ ],
+ "gasto": 13,
+ "cierre": "suficiencia; robustez",
+ "explicaciones": [
+  "la intervención movió «entrada» (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2)",
+  "«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "«desagüe» no quedó como se pidió (tramo 2)",
+  "«entrada» cambió por su cuenta (tramo 2)",
+  "«otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 5,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 3
+}
+
+## M5 deriva y fuga se tapan | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -10.0,
+ "segundos": 0
+}
+
+## M4 fuga independiente | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "aplicar: subir entrada 1"
+ ],
+ "gasto": 13,
+ "cierre": "suficiencia; robustez",
+ "explicaciones": [
+  "la intervención movió «entrada» (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2)",
+  "«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "«desagüe» no quedó como se pidió (tramo 2)",
+  "«entrada» cambió por su cuenta (tramo 2)",
+  "«otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 5,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 3
+}
+
+## M7 fuga tardía (min 8) | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -8.0,
+ "segundos": 0
+}
+
+## M8 fuga según el nivel | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "insuficiencia estructural",
+ "explicaciones": [
+  "algún flujo no fue constante; la intervención movió «entrada» (tramo 2)",
+  "algún flujo no fue constante; la intervención provocó «otra salida» (tramo 2)",
+  "algún flujo no fue constante; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "algún flujo no fue constante; «desagüe» no quedó como se pidió (tramo 2)",
+  "algún flujo no fue constante; el medidor empezó a desviarse (tramo 2)",
+  "algún flujo no fue constante; «entrada» cambió por su cuenta (tramo 2)",
+  "algún flujo no fue constante; «otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -15.371850608045197,
+ "segundos": 0
+}
+
+## M1 funciona | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 25,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 0
+}
+
+## M2 medidor deriva | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 25,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "el medidor empezó a desviarse (tramo 2)"
+ ],
+ "alternativas_declaradas": 2,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 0
+}
+
+## M3 fuga provocada | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: subir entrada 1",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 39,
+ "cierre": "suficiencia; robustez",
+ "explicaciones": [
+  "la intervención provocó «otra salida» (tramo 2)",
+  "«otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 2
+}
+
+## M6 deriva y fuga se suman | actuar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua"
+ ],
+ "gasto": 8,
+ "cierre": "ninguna acción asegurada: indistinguibilidad",
+ "explicaciones": [
+  "el medidor se desvía desde el principio; la intervención movió «entrada» (tramo 2)",
+  "el medidor se desvía desde el principio; la intervención provocó «otra salida» (tramo 2)",
+  "el medidor se desvía desde el principio; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "el medidor se desvía desde el principio; «desagüe» no quedó como se pidió (tramo 2)",
+  "el medidor se desvía desde el principio; cambió el desvío del medidor (tramo 2)",
+  "el medidor se desvía desde el principio; «entrada» cambió por su cuenta (tramo 2)",
+  "el medidor se desvía desde el principio; «otra salida» apareció por su cuenta (tramo 2)",
+  "el medidor tiene un error fijo; la intervención movió «entrada» (tramo 2)",
+  "el medidor tiene un error fijo; la intervención provocó «otra salida» (tramo 2)",
+  "el medidor tiene un error fijo; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "el medidor tiene un error fijo; «desagüe» no quedó como se pidió (tramo 2)",
+  "el medidor tiene un error fijo; el medidor empezó a desviarse (tramo 2)",
+  "el medidor tiene un error fijo; «entrada» cambió por su cuenta (tramo 2)",
+  "el medidor tiene un error fijo; «otra salida» apareció por su cuenta (tramo 2)",
+  "la medición 1 («agua») está mal; la intervención movió «entrada» (tramo 2)",
+  "la intervención movió «entrada» (tramo 2); el medidor empezó a desviarse (tramo 2)",
+  "la medición 1 («agua») está mal; la intervención provocó «otra salida» (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)",
+  "la medición 1 («agua») está mal; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "la medición 1 («agua») está mal; «desagüe» no quedó como se pidió (tramo 2)",
+  "la medición 1 («agua») está mal; el medidor empezó a desviarse (tramo 2)",
+  "la medición 1 («agua») está mal; «entrada» cambió por su cuenta (tramo 2)",
+  "la medición 1 («agua») está mal; «otra salida» apareció por su cuenta (tramo 2)",
+  "«desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2); el medidor empezó a desviarse (tramo 2)",
+  "«desagüe» no quedó como se pidió (tramo 2); el medidor empezó a desviarse (tramo 2)",
+  "el medidor empezó a desviarse (tramo 2); «entrada» cambió por su cuenta (tramo 2)",
+  "el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 8,
+ "cambio_real_en_los_10_min_siguientes": -10.0,
+ "segundos": 4
+}
+
+## M5 deriva y fuga se tapan | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 25,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "la medición 4 («agua») está mal"
+ ],
+ "alternativas_declaradas": 3,
+ "cambio_real_en_los_10_min_siguientes": -10.0,
+ "segundos": 0
+}
+
+## M4 fuga independiente | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: subir entrada 1",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 39,
+ "cierre": "suficiencia; robustez",
+ "explicaciones": [
+  "la intervención provocó «otra salida» (tramo 2)",
+  "«otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 2
+}
+
+## M7 fuga tardía (min 8) | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 25,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -8.0,
+ "segundos": 0
+}
+
+## M8 fuga según el nivel | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 25,
+ "cierre": "insuficiencia estructural",
+ "explicaciones": [
+  "algún flujo no fue constante; la intervención movió «entrada» (tramo 2)",
+  "algún flujo no fue constante; la intervención provocó «otra salida» (tramo 2)",
+  "algún flujo no fue constante; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "algún flujo no fue constante; «desagüe» no quedó como se pidió (tramo 2)",
+  "algún flujo no fue constante; «entrada» cambió por su cuenta (tramo 2)",
+  "algún flujo no fue constante; «otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -15.371850608045197,
+ "segundos": 0
+}
+
+## M1 funciona | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 0
+}
+
+## M2 medidor deriva | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua"
+ ],
+ "gasto": 8,
+ "cierre": "suficiencia; límite computacional",
+ "explicaciones": [
+  "el medidor empezó a desviarse (tramo 2)"
+ ],
+ "alternativas_declaradas": 18,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 1
+}
+
+## M6 deriva y fuga se suman | actuar midiendo todo
+{
+ "pasos": [
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "medir agua",
+  "aplicar: subir entrada 1",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe"
+ ],
+ "gasto": 40,
+ "cierre": "suficiencia; robustez",
+ "explicaciones": [
+  "la intervención provocó «otra salida» (tramo 2); el medidor empezó a desviarse (tramo 2)",
+  "el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 6
+}
+
+## M4 fuga independiente | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe"
+ ],
+ "gasto": 23,
+ "cierre": "indistinguibilidad; límite computacional",
+ "explicaciones": [
+  "«otra salida» apareció por su cuenta (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2), que no volvió atrás al deshacerla (tramo 3)"
+ ],
+ "alternativas_declaradas": 16,
+ "cambio_real_en_los_10_min_siguientes": -30.0,
+ "segundos": 4
+}
+
+## M5 deriva y fuga se tapan | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -10.0,
+ "segundos": 0
+}
+
+## M6 deriva y fuga se suman | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe",
+  "medir agua"
+ ],
+ "gasto": 25,
+ "cierre": "indistinguibilidad; límite computacional",
+ "explicaciones": [
+  "el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2), que no volvió atrás al deshacerla (tramo 3); el medidor empezó a desviarse (tramo 2)"
+ ],
+ "alternativas_declaradas": 15,
+ "cambio_real_en_los_10_min_siguientes": -30.0,
+ "segundos": 20
+}
+
+## M7 fuga tardía (min 8) | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -8.0,
+ "segundos": 0
+}
+
+## M8 fuga según el nivel | explicar
+{
+ "pasos": [
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 7,
+ "cierre": "insuficiencia estructural",
+ "explicaciones": [
+  "algún flujo no fue constante; la intervención movió «entrada» (tramo 2)",
+  "algún flujo no fue constante; la intervención provocó «otra salida» (tramo 2)",
+  "algún flujo no fue constante; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "algún flujo no fue constante; «desagüe» no quedó como se pidió (tramo 2)",
+  "algún flujo no fue constante; el medidor empezó a desviarse (tramo 2)",
+  "algún flujo no fue constante; «entrada» cambió por su cuenta (tramo 2)",
+  "algún flujo no fue constante; «otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -15.371850608045197,
+ "segundos": 0
+}
+
+## M1 funciona | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 10,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 0
+}
+
+## M2 medidor deriva | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2",
+  "medir agua"
+ ],
+ "gasto": 11,
+ "cierre": "suficiencia; límite computacional",
+ "explicaciones": [
+  "el medidor empezó a desviarse (tramo 2)"
+ ],
+ "alternativas_declaradas": 18,
+ "cambio_real_en_los_10_min_siguientes": 0.0,
+ "segundos": 1
+}
+
+## M3 fuga provocada | explicar
+{
+ "error": "TimeoutError: más de 240 s de cálculo",
+ "pasos": [
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe",
+  "probar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe",
+  "probar: bajar desagüe 2"
+ ],
+ "segundos": 240
+}
+
+## M4 fuga independiente | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe"
+ ],
+ "gasto": 26,
+ "cierre": "indistinguibilidad; límite computacional",
+ "explicaciones": [
+  "«otra salida» apareció por su cuenta (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2), que no volvió atrás al deshacerla (tramo 3)"
+ ],
+ "alternativas_declaradas": 12,
+ "cambio_real_en_los_10_min_siguientes": -30.0,
+ "segundos": 3
+}
+
+## M5 deriva y fuga se tapan | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 10,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -10.0,
+ "segundos": 0
+}
+
+## M6 deriva y fuga se suman | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe",
+  "medir agua"
+ ],
+ "gasto": 28,
+ "cierre": "indistinguibilidad; límite computacional",
+ "explicaciones": [
+  "el medidor empezó a desviarse (tramo 2); «otra salida» apareció por su cuenta (tramo 2)",
+  "la intervención provocó «otra salida» (tramo 2), que no volvió atrás al deshacerla (tramo 3); el medidor empezó a desviarse (tramo 2)"
+ ],
+ "alternativas_declaradas": 11,
+ "cambio_real_en_los_10_min_siguientes": -30.0,
+ "segundos": 15
+}
+
+## M7 fuga tardía (min 8) | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 10,
+ "cierre": "suficiencia",
+ "explicaciones": [
+  "nada fuera de lo previsto"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -8.0,
+ "segundos": 0
+}
+
+## M8 fuga según el nivel | explicar con línea base
+{
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2"
+ ],
+ "gasto": 10,
+ "cierre": "insuficiencia estructural",
+ "explicaciones": [
+  "algún flujo no fue constante; la intervención movió «entrada» (tramo 2)",
+  "algún flujo no fue constante; la intervención provocó «otra salida» (tramo 2)",
+  "algún flujo no fue constante; «desagüe» quedó como se pidió, pero otro cambio lo movió (tramo 2)",
+  "algún flujo no fue constante; «desagüe» no quedó como se pidió (tramo 2)",
+  "algún flujo no fue constante; el medidor empezó a desviarse (tramo 2)",
+  "algún flujo no fue constante; «entrada» cambió por su cuenta (tramo 2)",
+  "algún flujo no fue constante; «otra salida» apareció por su cuenta (tramo 2)"
+ ],
+ "alternativas_declaradas": 0,
+ "cambio_real_en_los_10_min_siguientes": -15.371850608045197,
+ "segundos": 0
+}
+
+## M3 fuga provocada | explicar con línea base
+{
+ "error": "TimeoutError: más de 240 s de cálculo",
+ "pasos": [
+  "medir entrada",
+  "aplicar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe",
+  "probar: bajar desagüe 2",
+  "medir agua",
+  "medir entrada",
+  "medir desagüe",
+  "probar: devolver desagüe",
+  "probar: bajar desagüe 2"
+ ],
+ "segundos": 240
+}
